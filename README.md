@@ -2,7 +2,7 @@
 
 图像处理与内容分析课程项目。依据第六讲第 45 页选题，以参考图的 RGB 通道累积分布生成色调模板，通过直方图规定化和强度混合迁移色调。
 
-E01 数值实现、RGB/黑白处理与本地交互网页已完成；已开展有限照片对照、CLAHE 与局部 RGB-HM 扩展实验，最近一次全套 58 项测试通过。当前视觉效果尚未达到用户预期，研究与评价继续进行。
+E01 数值实现、RGB/黑白处理与本地交互网页已完成；已开展有限照片对照、CLAHE 与局部 RGB-HM 扩展实验，最近一次全套 80 项测试通过。当前视觉效果尚未达到用户预期，研究与评价继续进行。
 
 ## 开始
 
@@ -61,3 +61,19 @@ PYTHONPATH=src .venv/bin/python -m filmlab serve --port 8765
 ## 最新窗景输入对照
 
 网页使用用户选定的雨窗咖啡与窗边椅子，旧人物输入已归档。[实验报告](experiments/E02-window-inputs-report.md)记录全局强度扫描、局部HM比较与实际限制；原图、参考及完整结果只留本地，源码仓库不附带第三方素材。
+
+## 多维颜色迁移研究（离线）
+
+```bash
+python -m pip install -e '.[imaging,test,research]'
+PYTHONPATH=src python -m unittest discover -s tests -v
+MPLCONFIGDIR=/tmp/filmlab-mpl PYTHONPATH=src python experiments/color_compare.py outputs/e03-new e03
+```
+
+阶段参数支持 `e03` 至 `e07`，应按顺序验证并运行。入口默认使用已登记的本地窗景、河道和KIRINOMA参考1/4/10；缺失素材需按原登记定位，不下载替代。输出目录必须不存在。统一默认参数见 `configs/color-research.json`，实际参数保存在运行记录及每种模型JSON；数学依据、采样约定和工程变体见 [研究方案](experiments/E03-E07-design.md)。网页仍使用原全局HM。
+
+`filmlab.color_transfer.fit/apply/save_map/load_map` 提供浮点Lab-HM、Reinhard、MKL、IDT及历史RGB-HM适配。`transport.fit_ot` 提供带权代表色EMD/Sinkhorn，`sw_optimize.fit_sw` 提供显式仿射/LUT的SW优化；后两者返回的映射同样通过 `apply` 应用，强度按编码sRGB混合。所有拟合入口支持参考掩膜，随机方法显式使用种子。低阶与迭代映射也可导出，但复用到另一照片不会重新适应该照片的源统计，不保证风格泛化。
+
+可选研究依赖不影响历史标准库/Pillow路径。NumPy解析梯度已实现SW优化，无需安装PyTorch。第三方原图及完整实验产物继续仅留本地。
+
+本轮实际结果见 [E03–E07总报告](experiments/color-research-report.md)：576张强度对照与36张跨图映射已完成，分布匹配改善伴随视觉/结构取舍，尚无跨场景稳定优胜算法。

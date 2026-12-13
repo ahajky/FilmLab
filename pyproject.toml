@@ -13,6 +13,7 @@ dependencies = []
 [project.optional-dependencies]
 imaging = ["Pillow"]
 test = ["pytest"]
+research = ["numpy", "scipy", "scikit-image", "matplotlib", "POT"]
 
 [project.scripts]
 filmlab = "filmlab.cli:main"

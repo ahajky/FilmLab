@@ -1,0 +1,772 @@
+{
+  "root": "outputs/e03-20261213-02",
+  "pairs": 9,
+  "output_count": 144,
+  "commit": "6a2e87335a8f8fd9ef3729a6be579a24e4cf478c",
+  "code_sha256": {
+    "src/filmlab/reference_mask.py": "d12f822f5f7083963bc679970c500deb370a2395e76f8e245627887ca4cac9e8",
+    "src/filmlab/monochrome.py": "041b16037bb9efbf2ee48f5db5474810f8d5b2b164aedb19ce4a04c79801cb79",
+    "src/filmlab/web.py": "d6a227d54e90dfb0df14eafa0a3bcbdee52bb9874bf66a6db23fb098dcb32961",
+    "src/filmlab/local_hm.py": "64e65dfcc008dafffd831fdbabd0bd463a12482c85805e2be746b654d14ee37b",
+    "src/filmlab/image_io.py": "086f9e465537a88c8f06617a4971d819bb35a0b793d80baa6f6bcbd4abc4f851",
+    "src/filmlab/color_transfer.py": "2bb465917c39a0cc571c4acbc8f15e5270990bba0904034f4bb60824fc7002d8",
+    "src/filmlab/transport.py": "88ed78dec76a46dd37ca6f837e5d4a9bafffbb74254dc96367c4343367e33d9e",
+    "src/filmlab/histogram.py": "681ae48161ff6cc22de4c151faf287054070d47221a07c9cba24166ae794a4e6",
+    "src/filmlab/color_metrics.py": "85196aa8ef0079efd52565de61205798e852be3a94d22181e2f3a2d9b8efb9b4",
+    "src/filmlab/__init__.py": "4a6728ba9e396aea6dafd82361aa7c9a5eb6a67ebae29bd4701c2c8f96d104a4",
+    "src/filmlab/e01.py": "c476525311a99758d62415befe1bfcb0c43cc4b66e11cdd44f625a59d476b2f5",
+    "src/filmlab/e02.py": "0f93f83d61750a076aba81c8332c8d45d2d651e09e178910949e7d18e7708d20",
+    "src/filmlab/cli.py": "9a808f50cc9ddf23ca396ddab900641d414a580ec83d3ab5d7f129b513ba4bb0",
+    "src/filmlab/rgb.py": "3176b5395f3bcdfc64b4c0dda1ece3d0009bb369b812c8b32038e14205956d84",
+    "src/filmlab/local_contrast.py": "e5dcfc92d654ebd4b48c530bb70e73c66202a42e7e1ac0d0c0f36fe56de6796b",
+    "src/filmlab/__main__.py": "06d8366ca46b4c7188a9010c28b06269f5e79b4d84041820688cc60d67a4e685",
+    "src/filmlab/sw_optimize.py": "2723d2680f5292df91d3ddefe4de1fa07485f1b79a3c5921a53638c3b07a808a",
+    "tests/test_local_contrast.py": "c1cb33ec86405fa089856945e72bd3d92034fd9fb43973cd01bc594d42713c63",
+    "tests/test_e01.py": "d006fe05c5aa0c4d26edf5ebfc0fa80977f72fca96aa6040a341594a0f68b427",
+    "tests/test_local_hm.py": "3998609ec7f50ed496c47d38e381a9d2bc371ce57f7f1e7a20b5190d4d81bcdc",
+    "tests/test_web.py": "c38b9b24e84f31b40ab996b456ae83dc60de0e7c806ff0cfee4619d108d3aa83",
+    "tests/test_transport_sw.py": "707464593cea4010041752a596a8cf67f9bff44431e5ec46a00c9649d329181e",
+    "tests/test_monochrome.py": "44b1589ff562ffa39da32af7d5220021fdba086008765e6b8d340fc24724554e",
+    "tests/test_reference_mask.py": "afc02c456de05dc7eeb390f9c8ffe347e41aa3f63ba9b6fda1655a9d45135066",
+    "tests/test_rgb.py": "e62b69d95510dfef5244f8a678a91a121d0c0f665103efef5c992db12367e5d9",
+    "tests/test_color_transfer.py": "50dd73c9c99859ff389683ddb551a7461361b9bb4e39ac4086107df24ab2b5e5",
+    "tests/test_histogram.py": "8ea89aaca787f4bfc35da5850f4ad0226aafc5b5ecd780a2da5f3f3360fb87f7",
+    "experiments/e02_cafe_sweep.py": "d8fe5f5a94cfb55e4032bade17c0006acc237ecf91da18444b3be8633444e04a",
+    "experiments/e02_synthetic.py": "7c42dc290a00bc8fd12055f1cdf99dc76b8b894677216f4af25b8ecfd2fbc49a",
+    "experiments/e02_clahe_compare.py": "37c3e9674d2a1dfb2329dee049802aa5aff107a3b8b45d0f65ed0a7d2ada3120",
+    "experiments/summarize_color.py": "ec1639c4b0258fe9689674412bbd7d9ab236d3f9fe90dfb6461882e4959c5111",
+    "experiments/color_compare.py": "c600bb6de4935adb3c2d0d804f8edbbeaeb8ce942d6d9dc2b1c1f03af43f0da6",
+    "experiments/e02_local_hm_compare.py": "75aa7af19c19480c3bfbce4d2e320b2ab55fd5c0febb4833c837bd2e4e385582"
+  },
+  "records": [
+    {
+      "photo": {
+        "id": "40108253",
+        "case": "coffee",
+        "file": "data/inputs/pexels-manolyaizgigezgin-40108253.jpg",
+        "role": "input",
+        "kind": "photo",
+        "author": "Manolya İzgi Gezgin",
+        "source_url": "https://www.pexels.com/photo/cozy-coffee-cup-on-table-by-rainy-window-40108253/",
+        "download_url": "https://images.pexels.com/photos/40108253/pexels-photo-40108253.jpeg?cs=srgb&dl=pexels-manolyaizgigezgin-40108253.jpg&fm=jpg",
+        "license": "Pexels License https://www.pexels.com/license/",
+        "checked_on": "2026-12-13",
+        "sha256": "7014b6f53f03e740002215514644c83697bf455393ce4e04c951123d466ca6ff",
+        "original_size": [
+          6240,
+          4160
+        ],
+        "mode": "RGB",
+        "modification": "none; downloaded bytes preserved",
+        "selection": "user selected candidate 1 and 3; candidate 2 rejected"
+      },
+      "input_sha256": "7014b6f53f03e740002215514644c83697bf455393ce4e04c951123d466ca6ff",
+      "source_processing": {
+        "original_size": [
+          6240,
+          4160
+        ],
+        "original_mode": "RGB",
+        "exif_orientation": 1,
+        "max_edge": 800,
+        "color_policy": "no ICC; assumed sRGB",
+        "oriented_size": [
+          6240,
+          4160
+        ],
+        "working_size": [
+          800,
+          533
+        ],
+        "resampling": "LANCZOS; preserve aspect ratio; no upscaling"
+      },
+      "reference_index": 1,
+      "reference": "data/KIRINOMA/微信图片_20261213181254_105_34.jpg",
+      "reference_sha256": "1fc8422caf83737ec7dc48aed33db4b930177975b7cf9065e4d45725fd6ffe6b",
+      "reference_processing": {
+        "original_size": [
+          1170,
+          1560
+        ],
+        "original_mode": "RGB",
+        "exif_orientation": null,
+        "max_edge": 800,
+        "color_policy": "no ICC; assumed sRGB",
+        "oriented_size": [
+          1170,
+          1560
+        ],
+        "working_size": [
+          600,
+          800
+        ],
+        "resampling": "LANCZOS; preserve aspect ratio; no upscaling"
+      },
+      "mask": {
+        "normalized_boxes": [
+          [
+            0.7,
+            0.92,
+            1.0,
+            1.0
+          ]
+        ],
+        "pixel_boxes_exclusive_end": [
+          [
+            420,
+            736,
+            600,
+            800
+          ]
+        ],
+        "included_pixels": 468480,
+        "excluded_pixels": 11520,
+        "excluded_fraction": 0.02400000000000002,
+        "policy": "binary 255 included/0 excluded; normalized working image after resize; no pixel replacement"
+      }
+    },
+    {
+      "photo": {
+        "id": "40108253",
+        "case": "coffee",
+        "file": "data/inputs/pexels-manolyaizgigezgin-40108253.jpg",
+        "role": "input",
+        "kind": "photo",
+        "author": "Manolya İzgi Gezgin",
+        "source_url": "https://www.pexels.com/photo/cozy-coffee-cup-on-table-by-rainy-window-40108253/",
+        "download_url": "https://images.pexels.com/photos/40108253/pexels-photo-40108253.jpeg?cs=srgb&dl=pexels-manolyaizgigezgin-40108253.jpg&fm=jpg",
+        "license": "Pexels License https://www.pexels.com/license/",
+        "checked_on": "2026-12-13",
+        "sha256": "7014b6f53f03e740002215514644c83697bf455393ce4e04c951123d466ca6ff",
+        "original_size": [
+          6240,
+          4160
+        ],
+        "mode": "RGB",
+        "modification": "none; downloaded bytes preserved",
+        "selection": "user selected candidate 1 and 3; candidate 2 rejected"
+      },
+      "input_sha256": "7014b6f53f03e740002215514644c83697bf455393ce4e04c951123d466ca6ff",
+      "source_processing": {
+        "original_size": [
+          6240,
+          4160
+        ],
+        "original_mode": "RGB",
+        "exif_orientation": 1,
+        "max_edge": 800,
+        "color_policy": "no ICC; assumed sRGB",
+        "oriented_size": [
+          6240,
+          4160
+        ],
+        "working_size": [
+          800,
+          533
+        ],
+        "resampling": "LANCZOS; preserve aspect ratio; no upscaling"
+      },
+      "reference_index": 4,
+      "reference": "data/KIRINOMA/微信图片_20261213181256_108_34.jpg",
+      "reference_sha256": "f9e0beb514b6a571061d8743992e1a8038f5c377b19f12544807b146d107d423",
+      "reference_processing": {
+        "original_size": [
+          872,
+          1164
+        ],
+        "original_mode": "RGB",
+        "exif_orientation": null,
+        "max_edge": 800,
+        "color_policy": "no ICC; assumed sRGB",
+        "oriented_size": [
+          872,
+          1164
+        ],
+        "working_size": [
+          599,
+          800
+        ],
+        "resampling": "LANCZOS; preserve aspect ratio; no upscaling"
+      },
+      "mask": {
+        "normalized_boxes": [
+          [
+            0.7,
+            0.92,
+            1.0,
+            1.0
+          ]
+        ],
+        "pixel_boxes_exclusive_end": [
+          [
+            419,
+            736,
+            599,
+            800
+          ]
+        ],
+        "included_pixels": 467680,
+        "excluded_pixels": 11520,
+        "excluded_fraction": 0.02404006677796322,
+        "policy": "binary 255 included/0 excluded; normalized working image after resize; no pixel replacement"
+      }
+    },
+    {
+      "photo": {
+        "id": "40108253",
+        "case": "coffee",
+        "file": "data/inputs/pexels-manolyaizgigezgin-40108253.jpg",
+        "role": "input",
+        "kind": "photo",
+        "author": "Manolya İzgi Gezgin",
+        "source_url": "https://www.pexels.com/photo/cozy-coffee-cup-on-table-by-rainy-window-40108253/",
+        "download_url": "https://images.pexels.com/photos/40108253/pexels-photo-40108253.jpeg?cs=srgb&dl=pexels-manolyaizgigezgin-40108253.jpg&fm=jpg",
+        "license": "Pexels License https://www.pexels.com/license/",
+        "checked_on": "2026-12-13",
+        "sha256": "7014b6f53f03e740002215514644c83697bf455393ce4e04c951123d466ca6ff",
+        "original_size": [
+          6240,
+          4160
+        ],
+        "mode": "RGB",
+        "modification": "none; downloaded bytes preserved",
+        "selection": "user selected candidate 1 and 3; candidate 2 rejected"
+      },
+      "input_sha256": "7014b6f53f03e740002215514644c83697bf455393ce4e04c951123d466ca6ff",
+      "source_processing": {
+        "original_size": [
+          6240,
+          4160
+        ],
+        "original_mode": "RGB",
+        "exif_orientation": 1,
+        "max_edge": 800,
+        "color_policy": "no ICC; assumed sRGB",
+        "oriented_size": [
+          6240,
+          4160
+        ],
+        "working_size": [
+          800,
+          533
+        ],
+        "resampling": "LANCZOS; preserve aspect ratio; no upscaling"
+      },
+      "reference_index": 10,
+      "reference": "data/KIRINOMA/微信图片_20261213181303_114_34.jpg",
+      "reference_sha256": "8a2268c52a53e14aa64781ccb03644c34d88f115fe6deab91c0ae9db5c2666ba",
+      "reference_processing": {
+        "original_size": [
+          876,
+          1170
+        ],
+        "original_mode": "RGB",
+        "exif_orientation": null,
+        "max_edge": 800,
+        "color_policy": "no ICC; assumed sRGB",
+        "oriented_size": [
+          876,
+          1170
+        ],
+        "working_size": [
+          599,
+          800
+        ],
+        "resampling": "LANCZOS; preserve aspect ratio; no upscaling"
+      },
+      "mask": {
+        "normalized_boxes": [
+          [
+            0.7,
+            0.92,
+            1.0,
+            1.0
+          ]
+        ],
+        "pixel_boxes_exclusive_end": [
+          [
+            419,
+            736,
+            599,
+            800
+          ]
+        ],
+        "included_pixels": 467680,
+        "excluded_pixels": 11520,
+        "excluded_fraction": 0.02404006677796322,
+        "policy": "binary 255 included/0 excluded; normalized working image after resize; no pixel replacement"
+      }
+    },
+    {
+      "photo": {
+        "id": "20432040",
+        "case": "chair",
+        "file": "data/inputs/pexels-mdadilahnaf-20432040.jpg",
+        "role": "input",
+        "kind": "photo",
+        "author": "Adil Ahnaf",
+        "source_url": "https://www.pexels.com/photo/a-chair-sits-in-front-of-a-window-in-a-room-20432040/",
+        "download_url": "https://images.pexels.com/photos/20432040/pexels-photo-20432040.jpeg?cs=srgb&dl=pexels-mdadilahnaf-20432040.jpg&fm=jpg",
+        "license": "Pexels License https://www.pexels.com/license/",
+        "checked_on": "2026-12-13",
+        "sha256": "dbed64ba1a1b9e23ba3332545705fbfeeaef5ac07138b0d6dd7b265c6f8a1f91",
+        "original_size": [
+          4208,
+          3120
+        ],
+        "mode": "RGB",
+        "modification": "none; downloaded bytes preserved",
+        "selection": "user selected candidate 1 and 3; candidate 2 rejected"
+      },
+      "input_sha256": "dbed64ba1a1b9e23ba3332545705fbfeeaef5ac07138b0d6dd7b265c6f8a1f91",
+      "source_processing": {
+        "original_size": [
+          4208,
+          3120
+        ],
+        "original_mode": "RGB",
+        "exif_orientation": 1,
+        "max_edge": 800,
+        "color_policy": "no ICC; assumed sRGB",
+        "oriented_size": [
+          4208,
+          3120
+        ],
+        "working_size": [
+          800,
+          593
+        ],
+        "resampling": "LANCZOS; preserve aspect ratio; no upscaling"
+      },
+      "reference_index": 1,
+      "reference": "data/KIRINOMA/微信图片_20261213181254_105_34.jpg",
+      "reference_sha256": "1fc8422caf83737ec7dc48aed33db4b930177975b7cf9065e4d45725fd6ffe6b",
+      "reference_processing": {
+        "original_size": [
+          1170,
+          1560
+        ],
+        "original_mode": "RGB",
+        "exif_orientation": null,
+        "max_edge": 800,
+        "color_policy": "no ICC; assumed sRGB",
+        "oriented_size": [
+          1170,
+          1560
+        ],
+        "working_size": [
+          600,
+          800
+        ],
+        "resampling": "LANCZOS; preserve aspect ratio; no upscaling"
+      },
+      "mask": {
+        "normalized_boxes": [
+          [
+            0.7,
+            0.92,
+            1.0,
+            1.0
+          ]
+        ],
+        "pixel_boxes_exclusive_end": [
+          [
+            420,
+            736,
+            600,
+            800
+          ]
+        ],
+        "included_pixels": 468480,
+        "excluded_pixels": 11520,
+        "excluded_fraction": 0.02400000000000002,
+        "policy": "binary 255 included/0 excluded; normalized working image after resize; no pixel replacement"
+      }
+    },
+    {
+      "photo": {
+        "id": "20432040",
+        "case": "chair",
+        "file": "data/inputs/pexels-mdadilahnaf-20432040.jpg",
+        "role": "input",
+        "kind": "photo",
+        "author": "Adil Ahnaf",
+        "source_url": "https://www.pexels.com/photo/a-chair-sits-in-front-of-a-window-in-a-room-20432040/",
+        "download_url": "https://images.pexels.com/photos/20432040/pexels-photo-20432040.jpeg?cs=srgb&dl=pexels-mdadilahnaf-20432040.jpg&fm=jpg",
+        "license": "Pexels License https://www.pexels.com/license/",
+        "checked_on": "2026-12-13",
+        "sha256": "dbed64ba1a1b9e23ba3332545705fbfeeaef5ac07138b0d6dd7b265c6f8a1f91",
+        "original_size": [
+          4208,
+          3120
+        ],
+        "mode": "RGB",
+        "modification": "none; downloaded bytes preserved",
+        "selection": "user selected candidate 1 and 3; candidate 2 rejected"
+      },
+      "input_sha256": "dbed64ba1a1b9e23ba3332545705fbfeeaef5ac07138b0d6dd7b265c6f8a1f91",
+      "source_processing": {
+        "original_size": [
+          4208,
+          3120
+        ],
+        "original_mode": "RGB",
+        "exif_orientation": 1,
+        "max_edge": 800,
+        "color_policy": "no ICC; assumed sRGB",
+        "oriented_size": [
+          4208,
+          3120
+        ],
+        "working_size": [
+          800,
+          593
+        ],
+        "resampling": "LANCZOS; preserve aspect ratio; no upscaling"
+      },
+      "reference_index": 4,
+      "reference": "data/KIRINOMA/微信图片_20261213181256_108_34.jpg",
+      "reference_sha256": "f9e0beb514b6a571061d8743992e1a8038f5c377b19f12544807b146d107d423",
+      "reference_processing": {
+        "original_size": [
+          872,
+          1164
+        ],
+        "original_mode": "RGB",
+        "exif_orientation": null,
+        "max_edge": 800,
+        "color_policy": "no ICC; assumed sRGB",
+        "oriented_size": [
+          872,
+          1164
+        ],
+        "working_size": [
+          599,
+          800
+        ],
+        "resampling": "LANCZOS; preserve aspect ratio; no upscaling"
+      },
+      "mask": {
+        "normalized_boxes": [
+          [
+            0.7,
+            0.92,
+            1.0,
+            1.0
+          ]
+        ],
+        "pixel_boxes_exclusive_end": [
+          [
+            419,
+            736,
+            599,
+            800
+          ]
+        ],
+        "included_pixels": 467680,
+        "excluded_pixels": 11520,
+        "excluded_fraction": 0.02404006677796322,
+        "policy": "binary 255 included/0 excluded; normalized working image after resize; no pixel replacement"
+      }
+    },
+    {
+      "photo": {
+        "id": "20432040",
+        "case": "chair",
+        "file": "data/inputs/pexels-mdadilahnaf-20432040.jpg",
+        "role": "input",
+        "kind": "photo",
+        "author": "Adil Ahnaf",
+        "source_url": "https://www.pexels.com/photo/a-chair-sits-in-front-of-a-window-in-a-room-20432040/",
+        "download_url": "https://images.pexels.com/photos/20432040/pexels-photo-20432040.jpeg?cs=srgb&dl=pexels-mdadilahnaf-20432040.jpg&fm=jpg",
+        "license": "Pexels License https://www.pexels.com/license/",
+        "checked_on": "2026-12-13",
+        "sha256": "dbed64ba1a1b9e23ba3332545705fbfeeaef5ac07138b0d6dd7b265c6f8a1f91",
+        "original_size": [
+          4208,
+          3120
+        ],
+        "mode": "RGB",
+        "modification": "none; downloaded bytes preserved",
+        "selection": "user selected candidate 1 and 3; candidate 2 rejected"
+      },
+      "input_sha256": "dbed64ba1a1b9e23ba3332545705fbfeeaef5ac07138b0d6dd7b265c6f8a1f91",
+      "source_processing": {
+        "original_size": [
+          4208,
+          3120
+        ],
+        "original_mode": "RGB",
+        "exif_orientation": 1,
+        "max_edge": 800,
+        "color_policy": "no ICC; assumed sRGB",
+        "oriented_size": [
+          4208,
+          3120
+        ],
+        "working_size": [
+          800,
+          593
+        ],
+        "resampling": "LANCZOS; preserve aspect ratio; no upscaling"
+      },
+      "reference_index": 10,
+      "reference": "data/KIRINOMA/微信图片_20261213181303_114_34.jpg",
+      "reference_sha256": "8a2268c52a53e14aa64781ccb03644c34d88f115fe6deab91c0ae9db5c2666ba",
+      "reference_processing": {
+        "original_size": [
+          876,
+          1170
+        ],
+        "original_mode": "RGB",
+        "exif_orientation": null,
+        "max_edge": 800,
+        "color_policy": "no ICC; assumed sRGB",
+        "oriented_size": [
+          876,
+          1170
+        ],
+        "working_size": [
+          599,
+          800
+        ],
+        "resampling": "LANCZOS; preserve aspect ratio; no upscaling"
+      },
+      "mask": {
+        "normalized_boxes": [
+          [
+            0.7,
+            0.92,
+            1.0,
+            1.0
+          ]
+        ],
+        "pixel_boxes_exclusive_end": [
+          [
+            419,
+            736,
+            599,
+            800
+          ]
+        ],
+        "included_pixels": 467680,
+        "excluded_pixels": 11520,
+        "excluded_fraction": 0.02404006677796322,
+        "policy": "binary 255 included/0 excluded; normalized working image after resize; no pixel replacement"
+      }
+    },
+    {
+      "photo": {
+        "case": "river",
+        "file": "data/inputs/输入图片示例.jpg",
+        "source": "data/README.md; user supplied; license unverified"
+      },
+      "input_sha256": "a28801fb6ae800f4362601bf3d283d65dfb8b929a8418700cdbe1906bdd5b592",
+      "source_processing": {
+        "original_size": [
+          3051,
+          5423
+        ],
+        "original_mode": "RGB",
+        "exif_orientation": null,
+        "max_edge": 800,
+        "color_policy": "embedded ICC converted to sRGB",
+        "oriented_size": [
+          3051,
+          5423
+        ],
+        "working_size": [
+          450,
+          800
+        ],
+        "resampling": "LANCZOS; preserve aspect ratio; no upscaling"
+      },
+      "reference_index": 1,
+      "reference": "data/KIRINOMA/微信图片_20261213181254_105_34.jpg",
+      "reference_sha256": "1fc8422caf83737ec7dc48aed33db4b930177975b7cf9065e4d45725fd6ffe6b",
+      "reference_processing": {
+        "original_size": [
+          1170,
+          1560
+        ],
+        "original_mode": "RGB",
+        "exif_orientation": null,
+        "max_edge": 800,
+        "color_policy": "no ICC; assumed sRGB",
+        "oriented_size": [
+          1170,
+          1560
+        ],
+        "working_size": [
+          600,
+          800
+        ],
+        "resampling": "LANCZOS; preserve aspect ratio; no upscaling"
+      },
+      "mask": {
+        "normalized_boxes": [
+          [
+            0.7,
+            0.92,
+            1.0,
+            1.0
+          ]
+        ],
+        "pixel_boxes_exclusive_end": [
+          [
+            420,
+            736,
+            600,
+            800
+          ]
+        ],
+        "included_pixels": 468480,
+        "excluded_pixels": 11520,
+        "excluded_fraction": 0.02400000000000002,
+        "policy": "binary 255 included/0 excluded; normalized working image after resize; no pixel replacement"
+      }
+    },
+    {
+      "photo": {
+        "case": "river",
+        "file": "data/inputs/输入图片示例.jpg",
+        "source": "data/README.md; user supplied; license unverified"
+      },
+      "input_sha256": "a28801fb6ae800f4362601bf3d283d65dfb8b929a8418700cdbe1906bdd5b592",
+      "source_processing": {
+        "original_size": [
+          3051,
+          5423
+        ],
+        "original_mode": "RGB",
+        "exif_orientation": null,
+        "max_edge": 800,
+        "color_policy": "embedded ICC converted to sRGB",
+        "oriented_size": [
+          3051,
+          5423
+        ],
+        "working_size": [
+          450,
+          800
+        ],
+        "resampling": "LANCZOS; preserve aspect ratio; no upscaling"
+      },
+      "reference_index": 4,
+      "reference": "data/KIRINOMA/微信图片_20261213181256_108_34.jpg",
+      "reference_sha256": "f9e0beb514b6a571061d8743992e1a8038f5c377b19f12544807b146d107d423",
+      "reference_processing": {
+        "original_size": [
+          872,
+          1164
+        ],
+        "original_mode": "RGB",
+        "exif_orientation": null,
+        "max_edge": 800,
+        "color_policy": "no ICC; assumed sRGB",
+        "oriented_size": [
+          872,
+          1164
+        ],
+        "working_size": [
+          599,
+          800
+        ],
+        "resampling": "LANCZOS; preserve aspect ratio; no upscaling"
+      },
+      "mask": {
+        "normalized_boxes": [
+          [
+            0.7,
+            0.92,
+            1.0,
+            1.0
+          ]
+        ],
+        "pixel_boxes_exclusive_end": [
+          [
+            419,
+            736,
+            599,
+            800
+          ]
+        ],
+        "included_pixels": 467680,
+        "excluded_pixels": 11520,
+        "excluded_fraction": 0.02404006677796322,
+        "policy": "binary 255 included/0 excluded; normalized working image after resize; no pixel replacement"
+      }
+    },
+    {
+      "photo": {
+        "case": "river",
+        "file": "data/inputs/输入图片示例.jpg",
+        "source": "data/README.md; user supplied; license unverified"
+      },
+      "input_sha256": "a28801fb6ae800f4362601bf3d283d65dfb8b929a8418700cdbe1906bdd5b592",
+      "source_processing": {
+        "original_size": [
+          3051,
+          5423
+        ],
+        "original_mode": "RGB",
+        "exif_orientation": null,
+        "max_edge": 800,
+        "color_policy": "embedded ICC converted to sRGB",
+        "oriented_size": [
+          3051,
+          5423
+        ],
+        "working_size": [
+          450,
+          800
+        ],
+        "resampling": "LANCZOS; preserve aspect ratio; no upscaling"
+      },
+      "reference_index": 10,
+      "reference": "data/KIRINOMA/微信图片_20261213181303_114_34.jpg",
+      "reference_sha256": "8a2268c52a53e14aa64781ccb03644c34d88f115fe6deab91c0ae9db5c2666ba",
+      "reference_processing": {
+        "original_size": [
+          876,
+          1170
+        ],
+        "original_mode": "RGB",
+        "exif_orientation": null,
+        "max_edge": 800,
+        "color_policy": "no ICC; assumed sRGB",
+        "oriented_size": [
+          876,
+          1170
+        ],
+        "working_size": [
+          599,
+          800
+        ],
+        "resampling": "LANCZOS; preserve aspect ratio; no upscaling"
+      },
+      "mask": {
+        "normalized_boxes": [
+          [
+            0.7,
+            0.92,
+            1.0,
+            1.0
+          ]
+        ],
+        "pixel_boxes_exclusive_end": [
+          [
+            419,
+            736,
+            599,
+            800
+          ]
+        ],
+        "included_pixels": 467680,
+        "excluded_pixels": 11520,
+        "excluded_fraction": 0.02404006677796322,
+        "policy": "binary 255 included/0 excluded; normalized working image after resize; no pixel replacement"
+      }
+    }
+  ]
+}
