@@ -1,0 +1,638 @@
+{
+  "input": "data/inputs/输入图片示例.jpg",
+  "input_sha256": "a28801fb6ae800f4362601bf3d283d65dfb8b929a8418700cdbe1906bdd5b592",
+  "mask_box": [
+    0.7,
+    0.92,
+    1.0,
+    1.0
+  ],
+  "selected_preview_refs": [
+    1,
+    4,
+    8,
+    10,
+    13,
+    16
+  ],
+  "results": [
+    {
+      "id": 1,
+      "reference": "data/KIRINOMA/微信图片_20261213181254_105_34.jpg",
+      "sha256": "1fc8422caf83737ec7dc48aed33db4b930177975b7cf9065e4d45725fd6ffe6b",
+      "mask": {
+        "normalized_boxes": [
+          [
+            0.7,
+            0.92,
+            1.0,
+            1.0
+          ]
+        ],
+        "pixel_boxes_exclusive_end": [
+          [
+            420,
+            736,
+            600,
+            800
+          ]
+        ],
+        "included_pixels": 468480,
+        "excluded_pixels": 11520,
+        "excluded_fraction": 0.02400000000000002,
+        "policy": "binary 255 included/0 excluded; normalized working image after resize; no pixel replacement"
+      },
+      "cdf_max_change_due_to_rectangle": [
+        0.0038141051912569113,
+        0.006009084699453493,
+        0.007364907786885255
+      ],
+      "masked_unmasked_output_mae_at070": 0.4013333333333333,
+      "run": "outputs/e02-kirinoma-20261213-01/ref-01/run.json"
+    },
+    {
+      "id": 2,
+      "reference": "data/KIRINOMA/微信图片_20261213181254_106_34.jpg",
+      "sha256": "6843a50cb40ed07315b45464eb0d0b8d5295eee82d8e4761bc1d2e4227cb2869",
+      "mask": {
+        "normalized_boxes": [
+          [
+            0.7,
+            0.92,
+            1.0,
+            1.0
+          ]
+        ],
+        "pixel_boxes_exclusive_end": [
+          [
+            419,
+            736,
+            599,
+            800
+          ]
+        ],
+        "included_pixels": 467680,
+        "excluded_pixels": 11520,
+        "excluded_fraction": 0.02404006677796322,
+        "policy": "binary 255 included/0 excluded; normalized working image after resize; no pixel replacement"
+      },
+      "cdf_max_change_due_to_rectangle": [
+        0.007138013549781053,
+        0.007169163653414801,
+        0.007274330235647719
+      ],
+      "masked_unmasked_output_mae_at070": 1.0234916666666667,
+      "run": "outputs/e02-kirinoma-20261213-01/ref-02/run.json"
+    },
+    {
+      "id": 3,
+      "reference": "data/KIRINOMA/微信图片_20261213181255_107_34.jpg",
+      "sha256": "e95885f2ef81b14b50dcf3c14ed5ce3b679f5e08124387c61aff5a5e6e335553",
+      "mask": {
+        "normalized_boxes": [
+          [
+            0.7,
+            0.92,
+            1.0,
+            1.0
+          ]
+        ],
+        "pixel_boxes_exclusive_end": [
+          [
+            420,
+            736,
+            600,
+            800
+          ]
+        ],
+        "included_pixels": 468480,
+        "excluded_pixels": 11520,
+        "excluded_fraction": 0.02400000000000002,
+        "policy": "binary 255 included/0 excluded; normalized working image after resize; no pixel replacement"
+      },
+      "cdf_max_change_due_to_rectangle": [
+        0.01327209699453552,
+        0.014123531420765001,
+        0.01422307035519127
+      ],
+      "masked_unmasked_output_mae_at070": 1.093312037037037,
+      "run": "outputs/e02-kirinoma-20261213-01/ref-03/run.json"
+    },
+    {
+      "id": 4,
+      "reference": "data/KIRINOMA/微信图片_20261213181256_108_34.jpg",
+      "sha256": "f9e0beb514b6a571061d8743992e1a8038f5c377b19f12544807b146d107d423",
+      "mask": {
+        "normalized_boxes": [
+          [
+            0.7,
+            0.92,
+            1.0,
+            1.0
+          ]
+        ],
+        "pixel_boxes_exclusive_end": [
+          [
+            419,
+            736,
+            599,
+            800
+          ]
+        ],
+        "included_pixels": 467680,
+        "excluded_pixels": 11520,
+        "excluded_fraction": 0.02404006677796322,
+        "policy": "binary 255 included/0 excluded; normalized working image after resize; no pixel replacement"
+      },
+      "cdf_max_change_due_to_rectangle": [
+        0.0069982757212528335,
+        0.01230846384411921,
+        0.01131646669069275
+      ],
+      "masked_unmasked_output_mae_at070": 0.7951055555555556,
+      "run": "outputs/e02-kirinoma-20261213-01/ref-04/run.json"
+    },
+    {
+      "id": 5,
+      "reference": "data/KIRINOMA/微信图片_20261213181257_109_34.jpg",
+      "sha256": "20f85c9f042b7838e8ce48eddc06c955756b84b8d98d2fd72783e8d3e8fe4dfa",
+      "mask": {
+        "normalized_boxes": [
+          [
+            0.7,
+            0.92,
+            1.0,
+            1.0
+          ]
+        ],
+        "pixel_boxes_exclusive_end": [
+          [
+            419,
+            736,
+            599,
+            800
+          ]
+        ],
+        "included_pixels": 467680,
+        "excluded_pixels": 11520,
+        "excluded_fraction": 0.02404006677796322,
+        "policy": "binary 255 included/0 excluded; normalized working image after resize; no pixel replacement"
+      },
+      "cdf_max_change_due_to_rectangle": [
+        0.007623693012130395,
+        0.011871085176171692,
+        0.013432139293622525
+      ],
+      "masked_unmasked_output_mae_at070": 0.5947564814814815,
+      "run": "outputs/e02-kirinoma-20261213-01/ref-05/run.json"
+    },
+    {
+      "id": 6,
+      "reference": "data/KIRINOMA/微信图片_20261213181258_110_34.jpg",
+      "sha256": "1c5b3abce53741a3ee1b1f638635353d804c4d5f1a0ade3d038c952419c4f0f2",
+      "mask": {
+        "normalized_boxes": [
+          [
+            0.7,
+            0.92,
+            1.0,
+            1.0
+          ]
+        ],
+        "pixel_boxes_exclusive_end": [
+          [
+            419,
+            736,
+            599,
+            800
+          ]
+        ],
+        "included_pixels": 467680,
+        "excluded_pixels": 11520,
+        "excluded_fraction": 0.02404006677796322,
+        "policy": "binary 255 included/0 excluded; normalized working image after resize; no pixel replacement"
+      },
+      "cdf_max_change_due_to_rectangle": [
+        0.01493854936697439,
+        0.01434851648630947,
+        0.013559740347265925
+      ],
+      "masked_unmasked_output_mae_at070": 0.5051814814814816,
+      "run": "outputs/e02-kirinoma-20261213-01/ref-06/run.json"
+    },
+    {
+      "id": 7,
+      "reference": "data/KIRINOMA/微信图片_20261213181300_111_34.jpg",
+      "sha256": "c04ab19685b97aa6a7d3d239c1d9dd5da244bc3b45c856f650dff668a2477ba3",
+      "mask": {
+        "normalized_boxes": [
+          [
+            0.7,
+            0.92,
+            1.0,
+            1.0
+          ]
+        ],
+        "pixel_boxes_exclusive_end": [
+          [
+            420,
+            736,
+            601,
+            800
+          ]
+        ],
+        "included_pixels": 469216,
+        "excluded_pixels": 11584,
+        "excluded_fraction": 0.02409317803660571,
+        "policy": "binary 255 included/0 excluded; normalized working image after resize; no pixel replacement"
+      },
+      "cdf_max_change_due_to_rectangle": [
+        0.008719118735590725,
+        0.008814574313673718,
+        0.0065732122790189695
+      ],
+      "masked_unmasked_output_mae_at070": 0.38890277777777776,
+      "run": "outputs/e02-kirinoma-20261213-01/ref-07/run.json"
+    },
+    {
+      "id": 8,
+      "reference": "data/KIRINOMA/微信图片_20261213181300_112_34.jpg",
+      "sha256": "84af5ccc200bb71409faa6172c7e66d9e81d9d28be42a1c40cd599aa58e0099e",
+      "mask": {
+        "normalized_boxes": [
+          [
+            0.7,
+            0.92,
+            1.0,
+            1.0
+          ]
+        ],
+        "pixel_boxes_exclusive_end": [
+          [
+            419,
+            736,
+            599,
+            800
+          ]
+        ],
+        "included_pixels": 467680,
+        "excluded_pixels": 11520,
+        "excluded_fraction": 0.02404006677796322,
+        "policy": "binary 255 included/0 excluded; normalized working image after resize; no pixel replacement"
+      },
+      "cdf_max_change_due_to_rectangle": [
+        0.009588788932632042,
+        0.010395778801137956,
+        0.010445331111208822
+      ],
+      "masked_unmasked_output_mae_at070": 0.7725305555555555,
+      "run": "outputs/e02-kirinoma-20261213-01/ref-08/run.json"
+    },
+    {
+      "id": 9,
+      "reference": "data/KIRINOMA/微信图片_20261213181301_113_34.jpg",
+      "sha256": "6b668e579c104d66c452b9c90a12a5db10103643c941d600bb37026a834fad90",
+      "mask": {
+        "normalized_boxes": [
+          [
+            0.7,
+            0.92,
+            1.0,
+            1.0
+          ]
+        ],
+        "pixel_boxes_exclusive_end": [
+          [
+            420,
+            736,
+            600,
+            800
+          ]
+        ],
+        "included_pixels": 468480,
+        "excluded_pixels": 11520,
+        "excluded_fraction": 0.02400000000000002,
+        "policy": "binary 255 included/0 excluded; normalized working image after resize; no pixel replacement"
+      },
+      "cdf_max_change_due_to_rectangle": [
+        0.01565464480874315,
+        0.015936253415300528,
+        0.015750751366120225
+      ],
+      "masked_unmasked_output_mae_at070": 0.8112305555555556,
+      "run": "outputs/e02-kirinoma-20261213-01/ref-09/run.json"
+    },
+    {
+      "id": 10,
+      "reference": "data/KIRINOMA/微信图片_20261213181303_114_34.jpg",
+      "sha256": "8a2268c52a53e14aa64781ccb03644c34d88f115fe6deab91c0ae9db5c2666ba",
+      "mask": {
+        "normalized_boxes": [
+          [
+            0.7,
+            0.92,
+            1.0,
+            1.0
+          ]
+        ],
+        "pixel_boxes_exclusive_end": [
+          [
+            419,
+            736,
+            599,
+            800
+          ]
+        ],
+        "included_pixels": 467680,
+        "excluded_pixels": 11520,
+        "excluded_fraction": 0.02404006677796322,
+        "policy": "binary 255 included/0 excluded; normalized working image after resize; no pixel replacement"
+      },
+      "cdf_max_change_due_to_rectangle": [
+        0.007795415526047789,
+        0.0076592930285793726,
+        0.010704030037518353
+      ],
+      "masked_unmasked_output_mae_at070": 0.46417685185185187,
+      "run": "outputs/e02-kirinoma-20261213-01/ref-10/run.json"
+    },
+    {
+      "id": 11,
+      "reference": "data/KIRINOMA/微信图片_20261213181304_115_34.jpg",
+      "sha256": "8dbb86b59aefcf6c48ccef9705675bd360570c7a7fccb2f16f958a0b67894bce",
+      "mask": {
+        "normalized_boxes": [
+          [
+            0.7,
+            0.92,
+            1.0,
+            1.0
+          ]
+        ],
+        "pixel_boxes_exclusive_end": [
+          [
+            420,
+            736,
+            600,
+            800
+          ]
+        ],
+        "included_pixels": 468480,
+        "excluded_pixels": 11520,
+        "excluded_fraction": 0.02400000000000002,
+        "policy": "binary 255 included/0 excluded; normalized working image after resize; no pixel replacement"
+      },
+      "cdf_max_change_due_to_rectangle": [
+        0.0153905737704918,
+        0.01624970969945355,
+        0.016882564890710355
+      ],
+      "masked_unmasked_output_mae_at070": 0.7666768518518517,
+      "run": "outputs/e02-kirinoma-20261213-01/ref-11/run.json"
+    },
+    {
+      "id": 12,
+      "reference": "data/KIRINOMA/微信图片_20261213181306_116_34.jpg",
+      "sha256": "a392d15d079bcff34d93571bd1437dda752fcb3d38cee58b42f73fb062891800",
+      "mask": {
+        "normalized_boxes": [
+          [
+            0.7,
+            0.92,
+            1.0,
+            1.0
+          ]
+        ],
+        "pixel_boxes_exclusive_end": [
+          [
+            419,
+            736,
+            599,
+            800
+          ]
+        ],
+        "included_pixels": 467680,
+        "excluded_pixels": 11520,
+        "excluded_fraction": 0.02404006677796322,
+        "policy": "binary 255 included/0 excluded; normalized working image after resize; no pixel replacement"
+      },
+      "cdf_max_change_due_to_rectangle": [
+        0.015616567440202817,
+        0.0154981867658322,
+        0.012374630685079546
+      ],
+      "masked_unmasked_output_mae_at070": 0.8972685185185186,
+      "run": "outputs/e02-kirinoma-20261213-01/ref-12/run.json"
+    },
+    {
+      "id": 13,
+      "reference": "data/KIRINOMA/微信图片_20261213181307_117_34.jpg",
+      "sha256": "dbc62928dda5296445693e41708db4de131cfbbfd6039eb2399c4b217d0d3e26",
+      "mask": {
+        "normalized_boxes": [
+          [
+            0.7,
+            0.92,
+            1.0,
+            1.0
+          ]
+        ],
+        "pixel_boxes_exclusive_end": [
+          [
+            419,
+            736,
+            599,
+            800
+          ]
+        ],
+        "included_pixels": 467680,
+        "excluded_pixels": 11520,
+        "excluded_fraction": 0.02404006677796322,
+        "policy": "binary 255 included/0 excluded; normalized working image after resize; no pixel replacement"
+      },
+      "cdf_max_change_due_to_rectangle": [
+        0.0151740106529471,
+        0.015105288663909588,
+        0.015068060177842235
+      ],
+      "masked_unmasked_output_mae_at070": 1.0903898148148148,
+      "run": "outputs/e02-kirinoma-20261213-01/ref-13/run.json"
+    },
+    {
+      "id": 14,
+      "reference": "data/KIRINOMA/微信图片_20261213181308_118_34.jpg",
+      "sha256": "7affbacfe936aaed6eb11ec706c7f0192d2315ad007663a3504ce492fec88d5e",
+      "mask": {
+        "normalized_boxes": [
+          [
+            0.7,
+            0.92,
+            1.0,
+            1.0
+          ]
+        ],
+        "pixel_boxes_exclusive_end": [
+          [
+            419,
+            736,
+            599,
+            800
+          ]
+        ],
+        "included_pixels": 467680,
+        "excluded_pixels": 11520,
+        "excluded_fraction": 0.02404006677796322,
+        "policy": "binary 255 included/0 excluded; normalized working image after resize; no pixel replacement"
+      },
+      "cdf_max_change_due_to_rectangle": [
+        0.01294252394657075,
+        0.013809519457963049,
+        0.014266197739761233
+      ],
+      "masked_unmasked_output_mae_at070": 0.9681925925925926,
+      "run": "outputs/e02-kirinoma-20261213-01/ref-14/run.json"
+    },
+    {
+      "id": 15,
+      "reference": "data/KIRINOMA/微信图片_20261213181310_119_34.jpg",
+      "sha256": "562b68188fe7c25e9574fce041afe706c712fb66244a523d7e1f63a4fcfd1aba",
+      "mask": {
+        "normalized_boxes": [
+          [
+            0.7,
+            0.92,
+            1.0,
+            1.0
+          ]
+        ],
+        "pixel_boxes_exclusive_end": [
+          [
+            419,
+            736,
+            599,
+            800
+          ]
+        ],
+        "included_pixels": 467680,
+        "excluded_pixels": 11520,
+        "excluded_fraction": 0.02404006677796322,
+        "policy": "binary 255 included/0 excluded; normalized working image after resize; no pixel replacement"
+      },
+      "cdf_max_change_due_to_rectangle": [
+        0.01704924018077797,
+        0.016749294068058446,
+        0.016338840478228894
+      ],
+      "masked_unmasked_output_mae_at070": 1.0016675925925926,
+      "run": "outputs/e02-kirinoma-20261213-01/ref-15/run.json"
+    },
+    {
+      "id": 16,
+      "reference": "data/KIRINOMA/微信图片_20261213181311_120_34.jpg",
+      "sha256": "2b809a03b78f80471127669ba1cfa2632e71bf68e9d95acadc7a937a6ce35aa8",
+      "mask": {
+        "normalized_boxes": [
+          [
+            0.7,
+            0.92,
+            1.0,
+            1.0
+          ]
+        ],
+        "pixel_boxes_exclusive_end": [
+          [
+            420,
+            736,
+            600,
+            800
+          ]
+        ],
+        "included_pixels": 468480,
+        "excluded_pixels": 11520,
+        "excluded_fraction": 0.02400000000000002,
+        "policy": "binary 255 included/0 excluded; normalized working image after resize; no pixel replacement"
+      },
+      "cdf_max_change_due_to_rectangle": [
+        0.011338251366120211,
+        0.012667247267759585,
+        0.009605447404371581
+      ],
+      "masked_unmasked_output_mae_at070": 0.31309444444444445,
+      "run": "outputs/e02-kirinoma-20261213-01/ref-16/run.json"
+    },
+    {
+      "id": 17,
+      "reference": "data/KIRINOMA/微信图片_20261213181314_121_34.jpg",
+      "sha256": "0516cc6426bc592f2ae061281263562b7f0d817898bdd97af01d7fad1dee7829",
+      "mask": {
+        "normalized_boxes": [
+          [
+            0.7,
+            0.92,
+            1.0,
+            1.0
+          ]
+        ],
+        "pixel_boxes_exclusive_end": [
+          [
+            420,
+            736,
+            600,
+            800
+          ]
+        ],
+        "included_pixels": 468480,
+        "excluded_pixels": 11520,
+        "excluded_fraction": 0.02400000000000002,
+        "policy": "binary 255 included/0 excluded; normalized working image after resize; no pixel replacement"
+      },
+      "cdf_max_change_due_to_rectangle": [
+        0.014628159153005471,
+        0.010337329234972714,
+        0.007394945355191251
+      ],
+      "masked_unmasked_output_mae_at070": 0.6056370370370371,
+      "run": "outputs/e02-kirinoma-20261213-01/ref-17/run.json"
+    },
+    {
+      "id": 18,
+      "reference": "data/KIRINOMA/微信图片_20261213181315_122_34.jpg",
+      "sha256": "4da039e02971770fb805931ae7b3a71c090c7e230c969293152983038fd84e39",
+      "mask": {
+        "normalized_boxes": [
+          [
+            0.7,
+            0.92,
+            1.0,
+            1.0
+          ]
+        ],
+        "pixel_boxes_exclusive_end": [
+          [
+            419,
+            736,
+            599,
+            800
+          ]
+        ],
+        "included_pixels": 467680,
+        "excluded_pixels": 11520,
+        "excluded_fraction": 0.02404006677796322,
+        "policy": "binary 255 included/0 excluded; normalized working image after resize; no pixel replacement"
+      },
+      "cdf_max_change_due_to_rectangle": [
+        0.004674952181107028,
+        0.004639229369053255,
+        0.00515532644497585
+      ],
+      "masked_unmasked_output_mae_at070": 0.5274555555555556,
+      "run": "outputs/e02-kirinoma-20261213-01/ref-18/run.json"
+    }
+  ],
+  "validation": {
+    "tests_passed": 51,
+    "original_files_preserved": true,
+    "reference_images_keep_watermarks": true,
+    "browser": "22 reference examples available; KIRINOMA defaults to exclusion checked; color mode alpha .70 preview verified"
+  }
+}

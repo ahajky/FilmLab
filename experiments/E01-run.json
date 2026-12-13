@@ -1,0 +1,808 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-12-13T14:50:09.641447+08:00",
+  "config": {
+    "schema_version": 1,
+    "alphas": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      1
+    ],
+    "cases": [
+      {
+        "name": "hand-calculation",
+        "source": [
+          0,
+          0,
+          64,
+          128
+        ],
+        "reference": [
+          10,
+          20,
+          20,
+          200
+        ],
+        "expected_matched": [
+          20,
+          20,
+          20,
+          200
+        ]
+      },
+      {
+        "name": "constant-source",
+        "source": [
+          80,
+          80,
+          80,
+          80
+        ],
+        "reference": [
+          0,
+          64,
+          128,
+          255
+        ],
+        "expected_matched": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      {
+        "name": "constant-target",
+        "source": [
+          0,
+          64,
+          128,
+          255
+        ],
+        "reference": [
+          90,
+          90,
+          90
+        ],
+        "expected_matched": [
+          90,
+          90,
+          90,
+          90
+        ]
+      },
+      {
+        "name": "sparse-self",
+        "source": [
+          10,
+          10,
+          100,
+          255
+        ],
+        "reference": [
+          10,
+          10,
+          100,
+          255
+        ],
+        "expected_matched": [
+          10,
+          10,
+          100,
+          255
+        ]
+      },
+      {
+        "name": "unequal-size",
+        "source": [
+          0,
+          128,
+          255
+        ],
+        "reference": [
+          10,
+          20,
+          20,
+          30
+        ],
+        "expected_matched": [
+          20,
+          20,
+          30
+        ]
+      }
+    ]
+  },
+  "config_sha256": "1c76c823fd510254d2e2d32cc66d240376a3815e8b67bb7131e67b6a21f1f8e3",
+  "python": "3.14.6 | packaged by Anaconda, Inc. | (main, Jul  9 2026, 14:30:20) [Clang 20.1.8 ]",
+  "platform": "macOS-14.6.1-arm64-arm-64bit-Mach-O",
+  "git_commit": null,
+  "git_branch": "codex/20261213-e01-grayscale",
+  "git_status": "?? .gitignore\n?? README.md\n?? STATUS.md\n?? configs/\n?? data/\n?? docs/\n?? experiments/\n?? outputs/\n?? pyproject.toml\n?? src/\n?? templates/\n?? tests/",
+  "source_sha256": {
+    "src/filmlab/__init__.py": "4a6728ba9e396aea6dafd82361aa7c9a5eb6a67ebae29bd4701c2c8f96d104a4",
+    "src/filmlab/__main__.py": "06d8366ca46b4c7188a9010c28b06269f5e79b4d84041820688cc60d67a4e685",
+    "src/filmlab/cli.py": "7ddb7cc8a30dc2542e64e2f9de4aaaf90ac013fcf5895eaa4d0b3df88c44ca51",
+    "src/filmlab/e01.py": "c476525311a99758d62415befe1bfcb0c43cc4b66e11cdd44f625a59d476b2f5",
+    "src/filmlab/histogram.py": "681ae48161ff6cc22de4c151faf287054070d47221a07c9cba24166ae794a4e6",
+    "tests/test_e01.py": "d006fe05c5aa0c4d26edf5ebfc0fa80977f72fca96aa6040a341594a0f68b427",
+    "tests/test_histogram.py": "8ea89aaca787f4bfc35da5850f4ad0226aafc5b5ecd780a2da5f3f3360fb87f7"
+  },
+  "input_origin": "Project-authored synthetic arrays in the recorded config; no third-party material",
+  "randomness": "None; deterministic",
+  "levels": 256,
+  "quantile": "First target cumulative count reaching source probability; exact integer cross-products",
+  "zero_probability": "Lowest occupied target level",
+  "rounding": "clip then round half to even",
+  "processing_domain": "Encoded grayscale values, not linear-light energy",
+  "artifacts": {
+    "outputs/e01-20261213-01/diagnostics.csv": {
+      "sha256": "c6c959577a156c69752aa2c7573940179bcb11be418dc67d8bf275b092512f4f",
+      "bytes": 319151
+    },
+    "outputs/e01-20261213-01/run.json": {
+      "sha256": "814e757de147d0b69b30de471107c970cc8e43aede18c574b297fcdcdb08071f",
+      "bytes": 775502
+    }
+  },
+  "results": [
+    {
+      "name": "hand-calculation",
+      "source": [
+        0,
+        0,
+        64,
+        128
+      ],
+      "reference": [
+        10,
+        20,
+        20,
+        200
+      ],
+      "expected_matched": [
+        20,
+        20,
+        20,
+        200
+      ],
+      "variants": [
+        {
+          "alpha": 0,
+          "matched": [
+            20,
+            20,
+            20,
+            200
+          ],
+          "mixed_float": [
+            0,
+            0,
+            64,
+            128
+          ],
+          "output": [
+            0,
+            0,
+            64,
+            128
+          ],
+          "cdf_max_gap": 0.5
+        },
+        {
+          "alpha": 0.25,
+          "matched": [
+            20,
+            20,
+            20,
+            200
+          ],
+          "mixed_float": [
+            5.0,
+            5.0,
+            53.0,
+            146.0
+          ],
+          "output": [
+            5,
+            5,
+            53,
+            146
+          ],
+          "cdf_max_gap": 0.5
+        },
+        {
+          "alpha": 0.5,
+          "matched": [
+            20,
+            20,
+            20,
+            200
+          ],
+          "mixed_float": [
+            10.0,
+            10.0,
+            42.0,
+            164.0
+          ],
+          "output": [
+            10,
+            10,
+            42,
+            164
+          ],
+          "cdf_max_gap": 0.25
+        },
+        {
+          "alpha": 0.75,
+          "matched": [
+            20,
+            20,
+            20,
+            200
+          ],
+          "mixed_float": [
+            15.0,
+            15.0,
+            31.0,
+            182.0
+          ],
+          "output": [
+            15,
+            15,
+            31,
+            182
+          ],
+          "cdf_max_gap": 0.25
+        },
+        {
+          "alpha": 1,
+          "matched": [
+            20,
+            20,
+            20,
+            200
+          ],
+          "mixed_float": [
+            20,
+            20,
+            20,
+            200
+          ],
+          "output": [
+            20,
+            20,
+            20,
+            200
+          ],
+          "cdf_max_gap": 0.25
+        }
+      ]
+    },
+    {
+      "name": "constant-source",
+      "source": [
+        80,
+        80,
+        80,
+        80
+      ],
+      "reference": [
+        0,
+        64,
+        128,
+        255
+      ],
+      "expected_matched": [
+        255,
+        255,
+        255,
+        255
+      ],
+      "variants": [
+        {
+          "alpha": 0,
+          "matched": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "mixed_float": [
+            80,
+            80,
+            80,
+            80
+          ],
+          "output": [
+            80,
+            80,
+            80,
+            80
+          ],
+          "cdf_max_gap": 0.5
+        },
+        {
+          "alpha": 0.25,
+          "matched": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "mixed_float": [
+            123.75,
+            123.75,
+            123.75,
+            123.75
+          ],
+          "output": [
+            124,
+            124,
+            124,
+            124
+          ],
+          "cdf_max_gap": 0.5
+        },
+        {
+          "alpha": 0.5,
+          "matched": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "mixed_float": [
+            167.5,
+            167.5,
+            167.5,
+            167.5
+          ],
+          "output": [
+            168,
+            168,
+            168,
+            168
+          ],
+          "cdf_max_gap": 0.75
+        },
+        {
+          "alpha": 0.75,
+          "matched": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "mixed_float": [
+            211.25,
+            211.25,
+            211.25,
+            211.25
+          ],
+          "output": [
+            211,
+            211,
+            211,
+            211
+          ],
+          "cdf_max_gap": 0.75
+        },
+        {
+          "alpha": 1,
+          "matched": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "mixed_float": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "output": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "cdf_max_gap": 0.75
+        }
+      ]
+    },
+    {
+      "name": "constant-target",
+      "source": [
+        0,
+        64,
+        128,
+        255
+      ],
+      "reference": [
+        90,
+        90,
+        90
+      ],
+      "expected_matched": [
+        90,
+        90,
+        90,
+        90
+      ],
+      "variants": [
+        {
+          "alpha": 0,
+          "matched": [
+            90,
+            90,
+            90,
+            90
+          ],
+          "mixed_float": [
+            0,
+            64,
+            128,
+            255
+          ],
+          "output": [
+            0,
+            64,
+            128,
+            255
+          ],
+          "cdf_max_gap": 0.5
+        },
+        {
+          "alpha": 0.25,
+          "matched": [
+            90,
+            90,
+            90,
+            90
+          ],
+          "mixed_float": [
+            22.5,
+            70.5,
+            118.5,
+            213.75
+          ],
+          "output": [
+            22,
+            70,
+            118,
+            214
+          ],
+          "cdf_max_gap": 0.5
+        },
+        {
+          "alpha": 0.5,
+          "matched": [
+            90,
+            90,
+            90,
+            90
+          ],
+          "mixed_float": [
+            45.0,
+            77.0,
+            109.0,
+            172.5
+          ],
+          "output": [
+            45,
+            77,
+            109,
+            172
+          ],
+          "cdf_max_gap": 0.5
+        },
+        {
+          "alpha": 0.75,
+          "matched": [
+            90,
+            90,
+            90,
+            90
+          ],
+          "mixed_float": [
+            67.5,
+            83.5,
+            99.5,
+            131.25
+          ],
+          "output": [
+            68,
+            84,
+            100,
+            131
+          ],
+          "cdf_max_gap": 0.5
+        },
+        {
+          "alpha": 1,
+          "matched": [
+            90,
+            90,
+            90,
+            90
+          ],
+          "mixed_float": [
+            90,
+            90,
+            90,
+            90
+          ],
+          "output": [
+            90,
+            90,
+            90,
+            90
+          ],
+          "cdf_max_gap": 0.0
+        }
+      ]
+    },
+    {
+      "name": "sparse-self",
+      "source": [
+        10,
+        10,
+        100,
+        255
+      ],
+      "reference": [
+        10,
+        10,
+        100,
+        255
+      ],
+      "expected_matched": [
+        10,
+        10,
+        100,
+        255
+      ],
+      "variants": [
+        {
+          "alpha": 0,
+          "matched": [
+            10,
+            10,
+            100,
+            255
+          ],
+          "mixed_float": [
+            10,
+            10,
+            100,
+            255
+          ],
+          "output": [
+            10,
+            10,
+            100,
+            255
+          ],
+          "cdf_max_gap": 0.0
+        },
+        {
+          "alpha": 0.25,
+          "matched": [
+            10,
+            10,
+            100,
+            255
+          ],
+          "mixed_float": [
+            10.0,
+            10.0,
+            100.0,
+            255.0
+          ],
+          "output": [
+            10,
+            10,
+            100,
+            255
+          ],
+          "cdf_max_gap": 0.0
+        },
+        {
+          "alpha": 0.5,
+          "matched": [
+            10,
+            10,
+            100,
+            255
+          ],
+          "mixed_float": [
+            10.0,
+            10.0,
+            100.0,
+            255.0
+          ],
+          "output": [
+            10,
+            10,
+            100,
+            255
+          ],
+          "cdf_max_gap": 0.0
+        },
+        {
+          "alpha": 0.75,
+          "matched": [
+            10,
+            10,
+            100,
+            255
+          ],
+          "mixed_float": [
+            10.0,
+            10.0,
+            100.0,
+            255.0
+          ],
+          "output": [
+            10,
+            10,
+            100,
+            255
+          ],
+          "cdf_max_gap": 0.0
+        },
+        {
+          "alpha": 1,
+          "matched": [
+            10,
+            10,
+            100,
+            255
+          ],
+          "mixed_float": [
+            10,
+            10,
+            100,
+            255
+          ],
+          "output": [
+            10,
+            10,
+            100,
+            255
+          ],
+          "cdf_max_gap": 0.0
+        }
+      ]
+    },
+    {
+      "name": "unequal-size",
+      "source": [
+        0,
+        128,
+        255
+      ],
+      "reference": [
+        10,
+        20,
+        20,
+        30
+      ],
+      "expected_matched": [
+        20,
+        20,
+        30
+      ],
+      "variants": [
+        {
+          "alpha": 0,
+          "matched": [
+            20,
+            20,
+            30
+          ],
+          "mixed_float": [
+            0,
+            128,
+            255
+          ],
+          "output": [
+            0,
+            128,
+            255
+          ],
+          "cdf_max_gap": 0.6666666666666667
+        },
+        {
+          "alpha": 0.25,
+          "matched": [
+            20,
+            20,
+            30
+          ],
+          "mixed_float": [
+            5.0,
+            101.0,
+            198.75
+          ],
+          "output": [
+            5,
+            101,
+            199
+          ],
+          "cdf_max_gap": 0.6666666666666667
+        },
+        {
+          "alpha": 0.5,
+          "matched": [
+            20,
+            20,
+            30
+          ],
+          "mixed_float": [
+            10.0,
+            74.0,
+            142.5
+          ],
+          "output": [
+            10,
+            74,
+            142
+          ],
+          "cdf_max_gap": 0.6666666666666667
+        },
+        {
+          "alpha": 0.75,
+          "matched": [
+            20,
+            20,
+            30
+          ],
+          "mixed_float": [
+            15.0,
+            47.0,
+            86.25
+          ],
+          "output": [
+            15,
+            47,
+            86
+          ],
+          "cdf_max_gap": 0.6666666666666667
+        },
+        {
+          "alpha": 1,
+          "matched": [
+            20,
+            20,
+            30
+          ],
+          "mixed_float": [
+            20,
+            20,
+            30
+          ],
+          "output": [
+            20,
+            20,
+            30
+          ],
+          "cdf_max_gap": 0.25
+        }
+      ]
+    }
+  ],
+  "validation": {
+    "unittest_tests_passed": 19,
+    "independent_fraction_oracle_cases": 80,
+    "oracle_seed": 42,
+    "diagnostics_rows": 6400,
+    "reproducibility": "two CLI runs: identical diagnostics CSV and numerical results; timestamps differ",
+    "overwrite": "existing directory refused with exit 2, run.json unchanged",
+    "visual_evaluation": "not performed; synthetic numeric arrays only"
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "created_at": "2026-12-13T17:56:19.516409+08:00",
+  "input": "data/输入图片示例.jpg",
+  "input_sha256": "a28801fb6ae800f4362601bf3d283d65dfb8b929a8418700cdbe1906bdd5b592",
+  "input_processing": {
+    "original_size": [
+      3051,
+      5423
+    ],
+    "original_mode": "RGB",
+    "exif_orientation": null,
+    "max_edge": 800,
+    "color_policy": "embedded ICC converted to sRGB",
+    "oriented_size": [
+      3051,
+      5423
+    ],
+    "working_size": [
+      450,
+      800
+    ],
+    "resampling": "LANCZOS; preserve aspect ratio; no upscaling"
+  },
+  "source_status": "user-provided; original pages/authors/licenses unverified; local comparison only",
+  "config": {
+    "mode": "rgb",
+    "alpha": 0.7,
+    "grid": [
+      8,
+      8
+    ],
+    "clip_limit": 2,
+    "CLAHE_domain": "CIELAB L, 8bit Pillow/LittleCMS conversion",
+    "algorithm": "project white-box CLAHE variant, not OpenCV exact reproduction",
+    "randomness": "none"
+  },
+  "environment": {
+    "python": "3.14.6 | packaged by Anaconda, Inc. | (main, Jul  9 2026, 14:30:20) [Clang 20.1.8 ]",
+    "pillow": "13.0.0",
+    "platform": "macOS-14.6.1-arm64-arm-64bit-Mach-O"
+  },
+  "git_commit": null,
+  "git_status": "?? .gitignore\n?? README.md\n?? STATUS.md\n?? configs/\n?? data/\n?? docs/\n?? experiments/\n?? outputs/\n?? pyproject.toml\n?? src/\n?? templates/\n?? tests/",
+  "source_sha256": {
+    "src/filmlab/__init__.py": "4a6728ba9e396aea6dafd82361aa7c9a5eb6a67ebae29bd4701c2c8f96d104a4",
+    "src/filmlab/__main__.py": "06d8366ca46b4c7188a9010c28b06269f5e79b4d84041820688cc60d67a4e685",
+    "src/filmlab/cli.py": "d3a3e62fa01e0c5ec6d7897c5edec53965e2621f3029d026b59fd49c10f16273",
+    "src/filmlab/e01.py": "c476525311a99758d62415befe1bfcb0c43cc4b66e11cdd44f625a59d476b2f5",
+    "src/filmlab/e02.py": "1c774834ac6463402380eb3d4df3ae810ea85805a07a3101ebdb35eeb92cc2b7",
+    "src/filmlab/histogram.py": "681ae48161ff6cc22de4c151faf287054070d47221a07c9cba24166ae794a4e6",
+    "src/filmlab/image_io.py": "66d40deb8fa5dfffc2f11c023af713c3d1681ad679f56d15e9c8817407b74e29",
+    "src/filmlab/local_contrast.py": "e5dcfc92d654ebd4b48c530bb70e73c66202a42e7e1ac0d0c0f36fe56de6796b",
+    "src/filmlab/monochrome.py": "b842d6f5b17e44a396e32dad86519f8daa2f249744bfe607680eeeae03bbcfe9",
+    "src/filmlab/rgb.py": "9e5e03987c8874da2dfdbf1c8adbeea573d2e501499f0698cfab228efbb5c151",
+    "src/filmlab/web.py": "194af7724875328b2d0f3ff87c175080bff0a659aac3e6fbef79024b307ef7eb",
+    "tests/test_e01.py": "d006fe05c5aa0c4d26edf5ebfc0fa80977f72fca96aa6040a341594a0f68b427",
+    "tests/test_histogram.py": "8ea89aaca787f4bfc35da5850f4ad0226aafc5b5ecd780a2da5f3f3360fb87f7",
+    "tests/test_local_contrast.py": "c1cb33ec86405fa089856945e72bd3d92034fd9fb43973cd01bc594d42713c63",
+    "tests/test_monochrome.py": "44b1589ff562ffa39da32af7d5220021fdba086008765e6b8d340fc24724554e",
+    "tests/test_rgb.py": "e62b69d95510dfef5244f8a678a91a121d0c0f665103efef5c992db12367e5d9",
+    "tests/test_web.py": "c38b9b24e84f31b40ab996b456ae83dc60de0e7c806ff0cfee4619d108d3aa83"
+  },
+  "validation": {
+    "unit_tests_passed": 46,
+    "four_HM_outputs_pixel_identical_to_previous_alpha07": true,
+    "visual_review": "pending"
+  },
+  "artifacts": {
+    "ref-1-clahe-hm.png": "bcdb050710b3a8726eddfb1790ad5c799deed3630a357c5a8b59bd4927e21e9e",
+    "ref-4-hm.png": "8a48afe7cab7db6706c89848ef320f9038f51d9361733a113875c23cdfb2f853",
+    "L-original.png": "d16974a8a075aaf68207add669450be4e56cb274987ec9b6bfd3acf1a19abed3",
+    "original.png": "24f5a3d2a198fd9339ccad876a57bd401efeaf47ca5a4f48e044633aad3ae81e",
+    "overview.png": "782262df0f9414daf7f326ffae63b683abe780c7d3c5c2f4a58ebbf36e225c52",
+    "ref-2-hm.png": "fc8959ab1a85a9b139a6d4ce2419979fbf0cba8d0c3680c26d00915ae319aeac",
+    "ref-3-lab-control-hm.png": "4cc72c73be271ed73cbfac9b719c18aabe038a55ac47d0429f75cb30d7b0f409",
+    "lab-control.png": "51d349092b18e1422c4457872e388beb49ed261fde1616c3604eb4c0db4c7475",
+    "reference-4.png": "cef694a331f96d1e5318b2e6db141e76992cf74da2b34d5ae15626ae58a74d7b",
+    "ref-2-lab-control-hm.png": "6e43eefdd1f35004ad69224df7c78a08b8f59d7133b7b4c6e6bc8168275da1be",
+    "reference-3.png": "254f9fb24d35594d48453a79fddd81594886297768dcbfbdef28f72778bea8c1",
+    "clahe-tiles.json": "5cd730bede413a77390c0ba19a5362d9d9166fc11d8740eef8033550a8897804",
+    "ref-1-lab-control-hm.png": "f97354fee8fdc8d321405aa9eebbad24ae540a881674b3e3fcca44b10808f4c2",
+    "reference-2.png": "d47e58e801be456791c5572d5f930c4025d13208ce7b4e74ddb8e3863d43232f",
+    "reference-1.png": "b384b457901b3e986583f81f2b5e5b6feebf6fb2b735d299302953fe12b27f78",
+    "clahe-preprocessed.png": "44b952a119b525087c7286099127900d853927d0f601206f99063433100d9db3",
+    "ref-1-hm.png": "89e09a9eff6158fba15cdc9cb2c79cd5bc1af8088f9ba6cd652ee5f659f1ccf3",
+    "ref-3-clahe-hm.png": "6227ead3da5406a78ec0ea25f57db1957c05dc4a20221ec68c16649ef3ad7cc4",
+    "ref-4-clahe-hm.png": "dad480a439012a8f6247676929f5845669f290ca7ae8ed5f9e42d04564c1ba4e",
+    "ref-4-lab-control-hm.png": "4b9a7d5432851a09517211f23e62b8b50515178dcce44bcb7025ec12b3bf30a1",
+    "ref-3-hm.png": "ff1a4cef0636c175a71690031f272d103bf026ffd50f17e7c20540652276d3b7",
+    "ref-2-clahe-hm.png": "0debb1b06412b8e032ca49a3a5cc44db0bb02b7e6c28c58a47ad17c9ebd96f98",
+    "L-clahe.png": "abc5b3b08f256ad1d5ef9366bed3c57738f18aad6c833a7e5177b41afb6090c5"
+  },
+  "results": [
+    {
+      "reference": "data/maxx-gong-PTm1X8NQrQk-unsplash.jpg",
+      "reference_sha256": "06f1c34ea39d8a706b9acc4d7bb45d5a3b998085f8b7d916696fcbebd25502ba",
+      "routes": [
+        {
+          "route": "hm",
+          "file": "ref-1-hm.png"
+        },
+        {
+          "route": "lab-control-hm",
+          "file": "ref-1-lab-control-hm.png"
+        },
+        {
+          "route": "clahe-hm",
+          "file": "ref-1-clahe-hm.png"
+        }
+      ]
+    },
+    {
+      "reference": "data/ryuta-AoIXSTI9yT8-unsplash.jpg",
+      "reference_sha256": "f0097e335fa0852098f7a436e8f26662954e7a092467453501c7794795bd52cb",
+      "routes": [
+        {
+          "route": "hm",
+          "file": "ref-2-hm.png"
+        },
+        {
+          "route": "lab-control-hm",
+          "file": "ref-2-lab-control-hm.png"
+        },
+        {
+          "route": "clahe-hm",
+          "file": "ref-2-clahe-hm.png"
+        }
+      ]
+    },
+    {
+      "reference": "data/seungji-ryu-DNS6LsNWlB0-unsplash.jpg",
+      "reference_sha256": "dd03f3c3c18900ef18b49a67110b555308c3ca99a20ac585f0192fc2a767af91",
+      "routes": [
+        {
+          "route": "hm",
+          "file": "ref-3-hm.png"
+        },
+        {
+          "route": "lab-control-hm",
+          "file": "ref-3-lab-control-hm.png"
+        },
+        {
+          "route": "clahe-hm",
+          "file": "ref-3-clahe-hm.png"
+        }
+      ]
+    },
+    {
+      "reference": "data/photo-1619220680786-eca52226b87f.avif",
+      "reference_sha256": "20ac232d240ab83b055cca149143a8cc9645ac5ee7e964258e06fd186cc9e0b6",
+      "routes": [
+        {
+          "route": "hm",
+          "file": "ref-4-hm.png"
+        },
+        {
+          "route": "lab-control-hm",
+          "file": "ref-4-lab-control-hm.png"
+        },
+        {
+          "route": "clahe-hm",
+          "file": "ref-4-clahe-hm.png"
+        }
+      ]
+    }
+  ],
+  "full_run": {
+    "path": "outputs/e02-clahe-hm-20261213-01/run.json",
+    "sha256": "298140a24c057fb34fccc857acd640d443f3c805965a16d51b4e13d6bd23772f"
+  },
+  "visual_review": "Agent inspected fixed thumbnail overview: stronger local foliage/trunk/water contrast, harder appearance; no stable aesthetic improvement established"
+}

@@ -1,0 +1,38 @@
+{
+  "created_at": "2026-12-13T19:41:56.427944+08:00",
+  "config": {
+    "alpha": 0.7,
+    "grid": [
+      4,
+      4
+    ],
+    "beta": [
+      0,
+      0.25,
+      1
+    ],
+    "mask": [
+      0.7,
+      0.92,
+      1.0,
+      1.0
+    ],
+    "space": "encoded sRGB",
+    "CLAHE": false,
+    "reference_target": "masked GLOBAL distribution shared by each SOURCE tile",
+    "randomness": "none"
+  },
+  "environment": {
+    "python": "3.14.6 | packaged by Anaconda, Inc. | (main, Jul  9 2026, 14:30:20) [Clang 20.1.8 ]",
+    "pillow": "13.0.0",
+    "platform": "macOS-14.6.1-arm64-arm-64bit-Mach-O"
+  },
+  "git_commit": null,
+  "tests_passed": 58,
+  "limits": "two existing inputs; three fixed references; one grid; user-provided reference provenance still unverified",
+  "full_record": "outputs/e02-local-hm-20261213-01/run.json",
+  "report": "experiments/E02-local-hm-report.md",
+  "global_controls_pixel_equal": 6,
+  "visual_conclusion": "No stable improvement established; full local mapping shows colored speckles in dark wall, especially Marina.",
+  "new_candidates_tested": false
+}

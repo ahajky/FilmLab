@@ -1,0 +1,360 @@
+{
+  "input": {
+    "file": "data/inputs/character_yellow.jpg",
+    "role": "input",
+    "sha256": "3ceeaeed61b524adf3864337521701a59c855633c8664746e54b2ccbb9ce0e21",
+    "copied_from": "../BM3D/images/character_yellow.jpg",
+    "source_status": "existing course asset selected by user; original author/page not recorded in BM3D/images/README.md",
+    "license_status": "unknown; not approved for public redistribution"
+  },
+  "alphas": [
+    0,
+    0.25,
+    0.5,
+    0.75,
+    1
+  ],
+  "max_edge": 800,
+  "scope": "local previews; source/license gaps retained; one cartoon input only",
+  "results": [
+    {
+      "id": 1,
+      "reference": "data/pexels-2155121663-37284316.jpg",
+      "run_file": "outputs/e02-nailong-20261213-01/ref-01/run.json",
+      "run_sha256": "121343bfeb1fa775184a4a7103dcdd45da9804c60ad70652929fcc56e08653f0",
+      "variants": [
+        {
+          "alpha": 0,
+          "file": "strength-00.png",
+          "cdf_max_gap": {
+            "R": 0.9260734746509625,
+            "G": 0.8766638969012279,
+            "B": 0.7094933587725096
+          }
+        },
+        {
+          "alpha": 0.25,
+          "file": "strength-01.png",
+          "cdf_max_gap": {
+            "R": 0.8828309256254632,
+            "G": 0.8271861191234501,
+            "B": 0.6829906385834185
+          }
+        },
+        {
+          "alpha": 0.5,
+          "file": "strength-02.png",
+          "cdf_max_gap": {
+            "R": 0.8135063893395829,
+            "G": 0.7475081805981212,
+            "B": 0.619680482442962
+          }
+        },
+        {
+          "alpha": 0.75,
+          "file": "strength-03.png",
+          "cdf_max_gap": {
+            "R": 0.6673693442902069,
+            "G": 0.657789169821525,
+            "B": 0.619680482442962
+          }
+        },
+        {
+          "alpha": 1,
+          "file": "strength-04.png",
+          "cdf_max_gap": {
+            "R": 0.6585453343148449,
+            "G": 0.657789169821525,
+            "B": 0.619680482442962
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "reference": "data/pexels-abdurrahim-israfilov-537700999-22937619.jpg",
+      "run_file": "outputs/e02-nailong-20261213-01/ref-02/run.json",
+      "run_sha256": "6d863e63241949591cbd014bd60d5ff8c2e33a4f50a726e1800384830b7a9147",
+      "variants": [
+        {
+          "alpha": 0,
+          "file": "strength-00.png",
+          "cdf_max_gap": {
+            "R": 0.8627236459156482,
+            "G": 0.7487183528111716,
+            "B": 0.6841698700990144
+          }
+        },
+        {
+          "alpha": 0.25,
+          "file": "strength-01.png",
+          "cdf_max_gap": {
+            "R": 0.7577723968833204,
+            "G": 0.6886212857387618,
+            "B": 0.6243687719989346
+          }
+        },
+        {
+          "alpha": 0.5,
+          "file": "strength-02.png",
+          "cdf_max_gap": {
+            "R": 0.6654877047238112,
+            "G": 0.6624774593774976,
+            "B": 0.6243687719989346
+          }
+        },
+        {
+          "alpha": 0.75,
+          "file": "strength-03.png",
+          "cdf_max_gap": {
+            "R": 0.6632336238708174,
+            "G": 0.6624774593774976,
+            "B": 0.6243687719989346
+          }
+        },
+        {
+          "alpha": 1,
+          "file": "strength-04.png",
+          "cdf_max_gap": {
+            "R": 0.6632336238708174,
+            "G": 0.6624774593774976,
+            "B": 0.6243687719989346
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "reference": "data/pexels-bnwtake0405-19373387.jpg",
+      "run_file": "outputs/e02-nailong-20261213-01/ref-03/run.json",
+      "run_sha256": "f3243e3157fc250cd1be689e5ff1b62b4d421805e68921a7175f0a15fac68cb3",
+      "variants": [
+        {
+          "alpha": 0,
+          "file": "strength-00.png",
+          "cdf_max_gap": {
+            "R": 0.9053814952888611,
+            "G": 0.8204323826610428,
+            "B": 0.6957227283863303
+          }
+        },
+        {
+          "alpha": 0.25,
+          "file": "strength-01.png",
+          "cdf_max_gap": {
+            "R": 0.8485927703898526,
+            "G": 0.6996634191890032,
+            "B": 0.6702365053063519
+          }
+        },
+        {
+          "alpha": 0.5,
+          "file": "strength-02.png",
+          "cdf_max_gap": {
+            "R": 0.655393567585639,
+            "G": 0.6546374030923194,
+            "B": 0.6165287157137564
+          }
+        },
+        {
+          "alpha": 0.75,
+          "file": "strength-03.png",
+          "cdf_max_gap": {
+            "R": 0.655393567585639,
+            "G": 0.6546374030923194,
+            "B": 0.6165287157137564
+          }
+        },
+        {
+          "alpha": 1,
+          "file": "strength-04.png",
+          "cdf_max_gap": {
+            "R": 0.655393567585639,
+            "G": 0.6546374030923194,
+            "B": 0.6165287157137564
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "reference": "data/pexels-judah-creates-2150731993-31856203.jpg",
+      "run_file": "outputs/e02-nailong-20261213-01/ref-04/run.json",
+      "run_sha256": "e0f3f5f546a44c0ecdc783cb9b8caaa17d380bda70d30de1699ff1b56eaa873f",
+      "variants": [
+        {
+          "alpha": 0,
+          "file": "strength-00.png",
+          "cdf_max_gap": {
+            "R": 0.8366873005058859,
+            "G": 0.7174794601161516,
+            "B": 0.7040774819921709
+          }
+        },
+        {
+          "alpha": 0.25,
+          "file": "strength-01.png",
+          "cdf_max_gap": {
+            "R": 0.6628744605284371,
+            "G": 0.6621182960351173,
+            "B": 0.6240096086565543
+          }
+        },
+        {
+          "alpha": 0.5,
+          "file": "strength-02.png",
+          "cdf_max_gap": {
+            "R": 0.6628744605284371,
+            "G": 0.6621182960351173,
+            "B": 0.6240096086565543
+          }
+        },
+        {
+          "alpha": 0.75,
+          "file": "strength-03.png",
+          "cdf_max_gap": {
+            "R": 0.6628744605284371,
+            "G": 0.6621182960351173,
+            "B": 0.6240096086565543
+          }
+        },
+        {
+          "alpha": 1,
+          "file": "strength-04.png",
+          "cdf_max_gap": {
+            "R": 0.6628744605284371,
+            "G": 0.6621182960351173,
+            "B": 0.6240096086565543
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "reference": "data/pexels-ryan-lee-706204269-30413149.jpg",
+      "run_file": "outputs/e02-nailong-20261213-01/ref-05/run.json",
+      "run_sha256": "7e87f532e2acbc25796e066532d148ec66d973c96c8035bc5459ea2b7270fc95",
+      "variants": [
+        {
+          "alpha": 0,
+          "file": "strength-00.png",
+          "cdf_max_gap": {
+            "R": 0.8895319246639826,
+            "G": 0.7219371912745628,
+            "B": 0.7100989719167518
+          }
+        },
+        {
+          "alpha": 0.25,
+          "file": "strength-01.png",
+          "cdf_max_gap": {
+            "R": 0.6879632864611501,
+            "G": 0.6625808364881918,
+            "B": 0.6244721491096288
+          }
+        },
+        {
+          "alpha": 0.5,
+          "file": "strength-02.png",
+          "cdf_max_gap": {
+            "R": 0.6633370009815116,
+            "G": 0.6625808364881918,
+            "B": 0.6244721491096288
+          }
+        },
+        {
+          "alpha": 0.75,
+          "file": "strength-03.png",
+          "cdf_max_gap": {
+            "R": 0.6633370009815116,
+            "G": 0.6625808364881918,
+            "B": 0.6244721491096288
+          }
+        },
+        {
+          "alpha": 1,
+          "file": "strength-04.png",
+          "cdf_max_gap": {
+            "R": 0.6633370009815116,
+            "G": 0.6625808364881918,
+            "B": 0.6244721491096288
+          }
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "reference": "data/retro-monochrome-portrait.jpg",
+      "run_file": "outputs/e02-nailong-20261213-01/ref-06/run.json",
+      "run_sha256": "74924ca926b259289e42bb430b9f98666a4035a0f40c52bf83be715f76c97b41",
+      "variants": [
+        {
+          "alpha": 0,
+          "file": "strength-00.png",
+          "cdf_max_gap": {
+            "R": 0.7112714789181644,
+            "G": 0.6619307489225175,
+            "B": 0.6238220615439545
+          }
+        },
+        {
+          "alpha": 0.25,
+          "file": "strength-01.png",
+          "cdf_max_gap": {
+            "R": 0.6626869134158373,
+            "G": 0.6619307489225175,
+            "B": 0.6238220615439545
+          }
+        },
+        {
+          "alpha": 0.5,
+          "file": "strength-02.png",
+          "cdf_max_gap": {
+            "R": 0.6626869134158373,
+            "G": 0.6619307489225175,
+            "B": 0.6238220615439545
+          }
+        },
+        {
+          "alpha": 0.75,
+          "file": "strength-03.png",
+          "cdf_max_gap": {
+            "R": 0.6626869134158373,
+            "G": 0.6619307489225175,
+            "B": 0.6238220615439545
+          }
+        },
+        {
+          "alpha": 1,
+          "file": "strength-04.png",
+          "cdf_max_gap": {
+            "R": 0.6626869134158373,
+            "G": 0.6619307489225175,
+            "B": 0.6238220615439545
+          }
+        }
+      ]
+    }
+  ],
+  "observations": {
+    "reference_exact_grayscale_fraction": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "input_exact_white_fraction": 0.6136199747611322,
+    "alpha1_colored_fraction_rgb_range_gt10": [
+      0.069,
+      0.069,
+      0.1844,
+      0.2814,
+      0.1207,
+      0.2277
+    ],
+    "viewer": "agent, overview at fixed thumbnail cells; exploratory single-input observation",
+    "tests_passed": 29
+  }
+}

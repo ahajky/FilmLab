@@ -1,0 +1,287 @@
+{
+  "input": {
+    "file": "data/photo_2024-07-14_08-20-37.jpg",
+    "role": "input",
+    "sha256": "ee5282267cb8fd0815a3abfe8604c80abc43f5307771076c34dc2849b9ad687b",
+    "source_status": "user-provided local photo; original page/author not provided",
+    "license_status": "unverified; local preview only"
+  },
+  "alphas": [
+    0,
+    0.25,
+    0.5,
+    0.75,
+    1
+  ],
+  "max_edge": 800,
+  "mode": "monochrome",
+  "scope": "local previews; source/license gaps retained; one user-selected photographic input; not a population conclusion",
+  "results": [
+    {
+      "id": 1,
+      "reference": "data/pexels-2155121663-37284316.jpg",
+      "run_file": "outputs/e02-photo-monochrome-20261213-01/ref-01/run.json",
+      "run_sha256": "bbaaf1dff42eb17d20c244a4f735270cc3760c5408c245117e15f49cca9ea8b9",
+      "variants": [
+        {
+          "alpha": 0,
+          "file": "strength-00.png",
+          "cdf_max_gap": {
+            "Yprime": 0.27963157577443887
+          }
+        },
+        {
+          "alpha": 0.25,
+          "file": "strength-01.png",
+          "cdf_max_gap": {
+            "Yprime": 0.23879268688555
+          }
+        },
+        {
+          "alpha": 0.5,
+          "file": "strength-02.png",
+          "cdf_max_gap": {
+            "Yprime": 0.18599840938601364
+          }
+        },
+        {
+          "alpha": 0.75,
+          "file": "strength-03.png",
+          "cdf_max_gap": {
+            "Yprime": 0.10424358653311072
+          }
+        },
+        {
+          "alpha": 1,
+          "file": "strength-04.png",
+          "cdf_max_gap": {
+            "Yprime": 0.012735652012613619
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "reference": "data/pexels-abdurrahim-israfilov-537700999-22937619.jpg",
+      "run_file": "outputs/e02-photo-monochrome-20261213-01/ref-02/run.json",
+      "run_sha256": "0de140b7f7f8c67ab30dff5b8d4ed1cf5ed567fd2b8cbbf9833c82ccd17e60db",
+      "variants": [
+        {
+          "alpha": 0,
+          "file": "strength-00.png",
+          "cdf_max_gap": {
+            "Yprime": 0.1513827337307019
+          }
+        },
+        {
+          "alpha": 0.25,
+          "file": "strength-01.png",
+          "cdf_max_gap": {
+            "Yprime": 0.12731742554037845
+          }
+        },
+        {
+          "alpha": 0.5,
+          "file": "strength-02.png",
+          "cdf_max_gap": {
+            "Yprime": 0.09985822603025055
+          }
+        },
+        {
+          "alpha": 0.75,
+          "file": "strength-03.png",
+          "cdf_max_gap": {
+            "Yprime": 0.05786725530668688
+          }
+        },
+        {
+          "alpha": 1,
+          "file": "strength-04.png",
+          "cdf_max_gap": {
+            "Yprime": 0.016550477343414777
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "reference": "data/pexels-bnwtake0405-19373387.jpg",
+      "run_file": "outputs/e02-photo-monochrome-20261213-01/ref-03/run.json",
+      "run_sha256": "d6814f35ed8ac80fbcced98304e1b016523c73c56d67a86824b79eda0abc0a67",
+      "variants": [
+        {
+          "alpha": 0,
+          "file": "strength-00.png",
+          "cdf_max_gap": {
+            "Yprime": 0.21678690563071037
+          }
+        },
+        {
+          "alpha": 0.25,
+          "file": "strength-01.png",
+          "cdf_max_gap": {
+            "Yprime": 0.16896326585585109
+          }
+        },
+        {
+          "alpha": 0.5,
+          "file": "strength-02.png",
+          "cdf_max_gap": {
+            "Yprime": 0.11905884808013356
+          }
+        },
+        {
+          "alpha": 0.75,
+          "file": "strength-03.png",
+          "cdf_max_gap": {
+            "Yprime": 0.05606567935301798
+          }
+        },
+        {
+          "alpha": 1,
+          "file": "strength-04.png",
+          "cdf_max_gap": {
+            "Yprime": 0.02418446785918996
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "reference": "data/pexels-judah-creates-2150731993-31856203.jpg",
+      "run_file": "outputs/e02-photo-monochrome-20261213-01/ref-04/run.json",
+      "run_sha256": "5fd9878bf412ab1f4364e60df6e6721afdd32680fbaf62687c1c1fda10b20b32",
+      "variants": [
+        {
+          "alpha": 0,
+          "file": "strength-00.png",
+          "cdf_max_gap": {
+            "Yprime": 0.49641185957177825
+          }
+        },
+        {
+          "alpha": 0.25,
+          "file": "strength-01.png",
+          "cdf_max_gap": {
+            "Yprime": 0.4391168803453437
+          }
+        },
+        {
+          "alpha": 0.5,
+          "file": "strength-02.png",
+          "cdf_max_gap": {
+            "Yprime": 0.3380821258191916
+          }
+        },
+        {
+          "alpha": 0.75,
+          "file": "strength-03.png",
+          "cdf_max_gap": {
+            "Yprime": 0.18739835742958866
+          }
+        },
+        {
+          "alpha": 1,
+          "file": "strength-04.png",
+          "cdf_max_gap": {
+            "Yprime": 0.026718431744385197
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "reference": "data/pexels-ryan-lee-706204269-30413149.jpg",
+      "run_file": "outputs/e02-photo-monochrome-20261213-01/ref-05/run.json",
+      "run_sha256": "fbdb59cfa064e40015fa4a8adf43595ad892570dfa2ab3ad59e85248bea7b331",
+      "variants": [
+        {
+          "alpha": 0,
+          "file": "strength-00.png",
+          "cdf_max_gap": {
+            "Yprime": 0.17713835559265434
+          }
+        },
+        {
+          "alpha": 0.25,
+          "file": "strength-01.png",
+          "cdf_max_gap": {
+            "Yprime": 0.13105665460953442
+          }
+        },
+        {
+          "alpha": 0.5,
+          "file": "strength-02.png",
+          "cdf_max_gap": {
+            "Yprime": 0.10229452327953992
+          }
+        },
+        {
+          "alpha": 0.75,
+          "file": "strength-03.png",
+          "cdf_max_gap": {
+            "Yprime": 0.059416745501762236
+          }
+        },
+        {
+          "alpha": 1,
+          "file": "strength-04.png",
+          "cdf_max_gap": {
+            "Yprime": 0.021717881654609535
+          }
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "reference": "data/retro-monochrome-portrait.jpg",
+      "run_file": "outputs/e02-photo-monochrome-20261213-01/ref-06/run.json",
+      "run_sha256": "a38effe87376f65e00c3fa56de700075cd95d5af2c5be41d00d4cf7ca5550b4a",
+      "variants": [
+        {
+          "alpha": 0,
+          "file": "strength-00.png",
+          "cdf_max_gap": {
+            "Yprime": 0.48110601732601627
+          }
+        },
+        {
+          "alpha": 0.25,
+          "file": "strength-01.png",
+          "cdf_max_gap": {
+            "Yprime": 0.4167020596206754
+          }
+        },
+        {
+          "alpha": 0.5,
+          "file": "strength-02.png",
+          "cdf_max_gap": {
+            "Yprime": 0.3286387265407319
+          }
+        },
+        {
+          "alpha": 0.75,
+          "file": "strength-03.png",
+          "cdf_max_gap": {
+            "Yprime": 0.20509027012329362
+          }
+        },
+        {
+          "alpha": 1,
+          "file": "strength-04.png",
+          "cdf_max_gap": {
+            "Yprime": 0.026220320499138965
+          }
+        }
+      ]
+    }
+  ],
+  "validation": {
+    "changed_variable": "input image only; config, references and source hashes verified identical to previous monochrome batch",
+    "all_30_outputs_achromatic": true,
+    "alpha0_matches_gray_baseline": true,
+    "new_code": "none",
+    "unit_test_status": "34 previously passed; no algorithm changes this iteration"
+  },
+  "overview_sha256": "0955d3ea82f8b733d2833791f3330ac6c5e0da23c52df43015b80e48c176cc21"
+}

@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "filmlab-course"
+version = "0.1.0"
+description = "Explainable histogram specification for vintage color grading"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+imaging = ["Pillow"]
+test = ["pytest"]
+
+[project.scripts]
+filmlab = "filmlab.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.setuptools.package-data]
+filmlab = ["static/*.html", "static/*.css", "static/*.js", "static/*.icc"]

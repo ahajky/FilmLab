@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-12-13T15:13:24.900345+08:00",
+  "config": {
+    "alphas": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      1
+    ],
+    "max_edge": 800,
+    "space": "encoded sRGB",
+    "levels": 256,
+    "quantile": "E01 exact lower quantile",
+    "rounding": "clip then half-even",
+    "randomness": "none"
+  },
+  "provenance": {
+    "input": {
+      "kind": "synthetic",
+      "description": "Project-authored deterministic RGB gradient; generator experiments/e02_synthetic.py; no third-party images"
+    },
+    "reference": {
+      "kind": "synthetic",
+      "description": "Project-authored deterministic RGB gradient; generator experiments/e02_synthetic.py; no third-party images"
+    }
+  },
+  "provenance_sha256": "818eabfe2ddab2e27a992a2bb007493e922bad6acf3f10eb6d8d063d2999f757",
+  "input": {
+    "path": "/Users/aha/Documents/Learning/图像处理与内容分析/产出/课程项目/FilmLab/outputs/e02-synthetic-20261213-01/source.png",
+    "sha256": "8ff5cb9ac1ca9d61224c3388921c2eeb24b115f129238ad9f360b4248b340068",
+    "original_size": [
+      128,
+      96
+    ],
+    "original_mode": "RGB",
+    "exif_orientation": null,
+    "max_edge": 800,
+    "color_policy": "no ICC; assumed sRGB",
+    "oriented_size": [
+      128,
+      96
+    ],
+    "working_size": [
+      128,
+      96
+    ],
+    "resampling": "LANCZOS; preserve aspect ratio; no upscaling"
+  },
+  "reference": {
+    "path": "/Users/aha/Documents/Learning/图像处理与内容分析/产出/课程项目/FilmLab/outputs/e02-synthetic-20261213-01/reference.png",
+    "sha256": "de92436e8e62fc33c7f338fb69daef0c30a3ed97c224b8586f3d5c8767801d6d",
+    "original_size": [
+      96,
+      64
+    ],
+    "original_mode": "RGB",
+    "exif_orientation": null,
+    "max_edge": 800,
+    "color_policy": "no ICC; assumed sRGB",
+    "oriented_size": [
+      96,
+      64
+    ],
+    "working_size": [
+      96,
+      64
+    ],
+    "resampling": "LANCZOS; preserve aspect ratio; no upscaling"
+  },
+  "environment": {
+    "python": "3.14.6 | packaged by Anaconda, Inc. | (main, Jul  9 2026, 14:30:20) [Clang 20.1.8 ]",
+    "pillow": "13.0.0",
+    "platform": "macOS-14.6.1-arm64-arm-64bit-Mach-O"
+  },
+  "git_commit": null,
+  "git_branch": "codex/20261213-e02-rgb",
+  "git_status": "?? .gitignore\n?? README.md\n?? STATUS.md\n?? configs/\n?? data/\n?? docs/\n?? experiments/\n?? outputs/\n?? pyproject.toml\n?? src/\n?? templates/\n?? tests/",
+  "source_sha256": {
+    "src/filmlab/__init__.py": "4a6728ba9e396aea6dafd82361aa7c9a5eb6a67ebae29bd4701c2c8f96d104a4",
+    "src/filmlab/__main__.py": "06d8366ca46b4c7188a9010c28b06269f5e79b4d84041820688cc60d67a4e685",
+    "src/filmlab/cli.py": "071e75e35e77c79cee5743ea9751093c98105041203c751729b91fd1ce499d38",
+    "src/filmlab/e01.py": "c476525311a99758d62415befe1bfcb0c43cc4b66e11cdd44f625a59d476b2f5",
+    "src/filmlab/e02.py": "23cf328e858747f019fef24f1e2c5a25fcb9c6fb998face20b1f3dc84bb76944",
+    "src/filmlab/histogram.py": "681ae48161ff6cc22de4c151faf287054070d47221a07c9cba24166ae794a4e6",
+    "src/filmlab/image_io.py": "b6332065d51b696830d823063748ccee9446af419001bcec5260a200e98f9049",
+    "src/filmlab/rgb.py": "9e5e03987c8874da2dfdbf1c8adbeea573d2e501499f0698cfab228efbb5c151",
+    "tests/test_e01.py": "d006fe05c5aa0c4d26edf5ebfc0fa80977f72fca96aa6040a341594a0f68b427",
+    "tests/test_histogram.py": "8ea89aaca787f4bfc35da5850f4ad0226aafc5b5ecd780a2da5f3f3360fb87f7",
+    "tests/test_rgb.py": "43cdf6a31677ea6275a5686796b4d8ba74b8601dc245e222ea2101f5ab99fe61",
+    "experiments/e02_synthetic.py": "7c42dc290a00bc8fd12055f1cdf99dc76b8b894677216f4af25b8ecfd2fbc49a"
+  },
+  "variants": [
+    {
+      "alpha": 0,
+      "file": "strength-00.png",
+      "cdf_max_gap": {
+        "R": 0.140625,
+        "G": 0.17708333333333337,
+        "B": 0.33544921875
+      }
+    },
+    {
+      "alpha": 0.25,
+      "file": "strength-01.png",
+      "cdf_max_gap": {
+        "R": 0.109375,
+        "G": 0.14583333333333337,
+        "B": 0.2734375
+      }
+    },
+    {
+      "alpha": 0.5,
+      "file": "strength-02.png",
+      "cdf_max_gap": {
+        "R": 0.078125,
+        "G": 0.10416666666666663,
+        "B": 0.203125
+      }
+    },
+    {
+      "alpha": 0.75,
+      "file": "strength-03.png",
+      "cdf_max_gap": {
+        "R": 0.04166666666666667,
+        "G": 0.06770833333333337,
+        "B": 0.113037109375
+      }
+    },
+    {
+      "alpha": 1,
+      "file": "strength-04.png",
+      "cdf_max_gap": {
+        "R": 0.00520833333333337,
+        "G": 0.00520833333333337,
+        "B": 0.00675455729166663
+      }
+    }
+  ],
+  "artifacts_sha256": {
+    "comparison.png": "f89e46d311c54039429f786af07a761470e3084ceab8d6ba7617045dfb12862f",
+    "original.png": "b678638e9871f7cc789391f305560b6873d43ad7ecb4c7476d28030a5b0402af",
+    "reference.png": "ba1482fc10e0a28bcac569da31f8fa692aab76ef5bcf38ada50a673e212aed03",
+    "strength-00.png": "b678638e9871f7cc789391f305560b6873d43ad7ecb4c7476d28030a5b0402af",
+    "strength-01.png": "e9f53d64d971b181ac3fbf099d863decc49ee0b3b223c7a174f88cbd9158a409",
+    "strength-02.png": "b76ea741c5df72d958ae973f00809a54ea865ec544cef68fdfed82324a851cd2",
+    "strength-03.png": "c88e9bd3479f2fed6a6f1ac6dace062963b25cf79fb9e9787b57ec492ba54c01",
+    "strength-04.png": "2b63552bb8b715ff439b28a1ab46c0921a926d7bc63e066cd464e45c16649ddb",
+    "template.json": "83ee8f490960a9c7fc1b6661ddf1b76ed6e963a59e977fc2a9a6806a3d242372"
+  },
+  "limitations": [
+    "RGB marginals do not preserve joint colors or semantic regions",
+    "CDF distance is not aesthetic quality",
+    "Deterministic LUT cannot split equal input values"
+  ],
+  "full_record": {
+    "path": "outputs/e02-synthetic-20261213-01/results/run.json",
+    "sha256": "d2a827c26d6b5ebbc6143d48b433bfb85dbd927828b99ee0b8f6beccbaf74ea5"
+  },
+  "validation": {
+    "tests_passed": 28,
+    "visual_scope": "synthetic contact sheet layout and parameter effect only; no real photos"
+  }
+}

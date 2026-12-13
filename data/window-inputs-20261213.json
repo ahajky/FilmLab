@@ -1,0 +1,45 @@
+{
+  "photos": [
+    {
+      "id": "40108253",
+      "case": "coffee",
+      "file": "data/inputs/pexels-manolyaizgigezgin-40108253.jpg",
+      "role": "input",
+      "kind": "photo",
+      "author": "Manolya İzgi Gezgin",
+      "source_url": "https://www.pexels.com/photo/cozy-coffee-cup-on-table-by-rainy-window-40108253/",
+      "download_url": "https://images.pexels.com/photos/40108253/pexels-photo-40108253.jpeg?cs=srgb&dl=pexels-manolyaizgigezgin-40108253.jpg&fm=jpg",
+      "license": "Pexels License https://www.pexels.com/license/",
+      "checked_on": "2026-12-13",
+      "sha256": "7014b6f53f03e740002215514644c83697bf455393ce4e04c951123d466ca6ff",
+      "original_size": [
+        6240,
+        4160
+      ],
+      "mode": "RGB",
+      "modification": "none; downloaded bytes preserved",
+      "selection": "user selected candidate 1 and 3; candidate 2 rejected"
+    },
+    {
+      "id": "20432040",
+      "case": "chair",
+      "file": "data/inputs/pexels-mdadilahnaf-20432040.jpg",
+      "role": "input",
+      "kind": "photo",
+      "author": "Adil Ahnaf",
+      "source_url": "https://www.pexels.com/photo/a-chair-sits-in-front-of-a-window-in-a-room-20432040/",
+      "download_url": "https://images.pexels.com/photos/20432040/pexels-photo-20432040.jpeg?cs=srgb&dl=pexels-mdadilahnaf-20432040.jpg&fm=jpg",
+      "license": "Pexels License https://www.pexels.com/license/",
+      "checked_on": "2026-12-13",
+      "sha256": "dbed64ba1a1b9e23ba3332545705fbfeeaef5ac07138b0d6dd7b265c6f8a1f91",
+      "original_size": [
+        4208,
+        3120
+      ],
+      "mode": "RGB",
+      "modification": "none; downloaded bytes preserved",
+      "selection": "user selected candidate 1 and 3; candidate 2 rejected"
+    }
+  ],
+  "scope": "local course processing; originals excluded from Git"
+}

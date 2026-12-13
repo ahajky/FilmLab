@@ -1,0 +1,47 @@
+{
+  "photos": [
+    {
+      "id": "29457534",
+      "file": "data/archive/20261213-cafe-inputs/pexels-marcus-queiroga-silva-86421404-29457534.jpg",
+      "role": "input",
+      "kind": "photo",
+      "author": "Marcus Queiroga Silva",
+      "source_url": "https://www.pexels.com/photo/woman-enjoying-coffee-through-cafe-window-29457534/",
+      "download_url": "https://images.pexels.com/photos/29457534/pexels-photo-29457534.jpeg?cs=srgb&dl=pexels-marcus-queiroga-silva-86421404-29457534.jpg&fm=jpg",
+      "license": "Pexels License https://www.pexels.com/license/",
+      "checked_on": "2026-12-13",
+      "sha256": "3a03221724a3541e5bd5273458e4400cb9bbfa502d2879d5353b7f94fc217cec",
+      "original_size": [
+        4389,
+        6583
+      ],
+      "mode": "RGB",
+      "modification": "none; downloaded bytes preserved",
+      "selection": "user selected first two candidates; last two rejected",
+      "original_file": "data/inputs/pexels-marcus-queiroga-silva-86421404-29457534.jpg",
+      "status": "archived; replaced by user selection 2026-12-13"
+    },
+    {
+      "id": "34802321",
+      "file": "data/archive/20261213-cafe-inputs/pexels-marina-grechko-701637593-34802321.jpg",
+      "role": "input",
+      "kind": "photo",
+      "author": "Marina Grechko",
+      "source_url": "https://www.pexels.com/photo/warm-portrait-of-a-woman-in-cozy-cafe-setting-34802321/",
+      "download_url": "https://images.pexels.com/photos/34802321/pexels-photo-34802321.jpeg?cs=srgb&dl=pexels-marina-grechko-701637593-34802321.jpg&fm=jpg",
+      "license": "Pexels License https://www.pexels.com/license/",
+      "checked_on": "2026-12-13",
+      "sha256": "9799cf71ccd96358632f4cb0bdb6a05280d0be4b57bc1a3612ba78149d968d9c",
+      "original_size": [
+        4000,
+        6000
+      ],
+      "mode": "RGB",
+      "modification": "none; downloaded bytes preserved",
+      "selection": "user selected first two candidates; last two rejected",
+      "original_file": "data/inputs/pexels-marina-grechko-701637593-34802321.jpg",
+      "status": "archived; replaced by user selection 2026-12-13"
+    }
+  ],
+  "scope": "local course processing; no automatic aesthetic success claim"
+}

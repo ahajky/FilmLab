@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-13",
+  "input": "data/输入图片示例.jpg",
+  "mode": "rgb",
+  "alphas": [
+    0,
+    0.35,
+    0.7,
+    1
+  ],
+  "max_edge": 800,
+  "observed_browser_state": {
+    "reference": "maxx-gong-PTm1X8NQrQk-unsplash.jpg",
+    "alpha": 0.35,
+    "mode": "rgb"
+  },
+  "results": [
+    {
+      "reference": "maxx-gong-PTm1X8NQrQk-unsplash.jpg",
+      "stats": [
+        {
+          "alpha": 0,
+          "rgb_mae_0_255": 0.0,
+          "cdf_max_gap": [
+            0.29464375000000004,
+            0.2669753472222222,
+            0.47312395833333337
+          ]
+        },
+        {
+          "alpha": 0.35,
+          "rgb_mae_0_255": 16.227175,
+          "cdf_max_gap": [
+            0.20081944444444444,
+            0.19733958333333335,
+            0.35546875
+          ]
+        },
+        {
+          "alpha": 0.7,
+          "rgb_mae_0_255": 32.37613611111111,
+          "cdf_max_gap": [
+            0.1049447916666667,
+            0.1322444444444444,
+            0.2021222222222222
+          ]
+        },
+        {
+          "alpha": 1,
+          "rgb_mae_0_255": 46.301857407407404,
+          "cdf_max_gap": [
+            0.03497847222222217,
+            0.03420902777777779,
+            0.07080868055555556
+          ]
+        }
+      ],
+      "run_file": "outputs/e02-color-diagnosis-20261213-01/ref-01/run.json",
+      "run_sha256": "dd7073a2778c7a9e1e5a0dbe1a65f86ce2915adb530cbd18d30fee6e93130873"
+    },
+    {
+      "reference": "ryuta-AoIXSTI9yT8-unsplash.jpg",
+      "stats": [
+        {
+          "alpha": 0,
+          "rgb_mae_0_255": 0.0,
+          "cdf_max_gap": [
+            0.3648230977694392,
+            0.3405745882843444,
+            0.5079192672503647
+          ]
+        },
+        {
+          "alpha": 0.35,
+          "rgb_mae_0_255": 21.487187037037035,
+          "cdf_max_gap": [
+            0.26484836877214923,
+            0.2443679487179487,
+            0.3975304721701063
+          ]
+        },
+        {
+          "alpha": 0.7,
+          "rgb_mae_0_255": 43.007345370370366,
+          "cdf_max_gap": [
+            0.16765222013758602,
+            0.1471511413383365,
+            0.2612382634980196
+          ]
+        },
+        {
+          "alpha": 1,
+          "rgb_mae_0_255": 61.44088796296296,
+          "cdf_max_gap": [
+            0.03369764436105893,
+            0.03278659578903487,
+            0.07046709401709403
+          ]
+        }
+      ],
+      "run_file": "outputs/e02-color-diagnosis-20261213-01/ref-02/run.json",
+      "run_sha256": "0200aae6ef9c97a5ce5c9376b94318d1acf016355cdc32d88d94b171f62a809d"
+    },
+    {
+      "reference": "seungji-ryu-DNS6LsNWlB0-unsplash.jpg",
+      "stats": [
+        {
+          "alpha": 0,
+          "rgb_mae_0_255": 0.0,
+          "cdf_max_gap": [
+            0.158190812720848,
+            0.19219608362779744,
+            0.30027478405967806
+          ]
+        },
+        {
+          "alpha": 0.35,
+          "rgb_mae_0_255": 10.272908333333334,
+          "cdf_max_gap": [
+            0.10857350804868471,
+            0.136309246171967,
+            0.2035447781703965
+          ]
+        },
+        {
+          "alpha": 0.7,
+          "rgb_mae_0_255": 20.544483333333332,
+          "cdf_max_gap": [
+            0.05313246957204554,
+            0.06777543188064394,
+            0.10748644483706327
+          ]
+        },
+        {
+          "alpha": 1,
+          "rgb_mae_0_255": 29.371125000000003,
+          "cdf_max_gap": [
+            0.03610305261091473,
+            0.03181251472320379,
+            0.06831739301138595
+          ]
+        }
+      ],
+      "run_file": "outputs/e02-color-diagnosis-20261213-01/ref-03/run.json",
+      "run_sha256": "2b7173cac5fc107eb9b79348b90d37297b6a63bfbc12b784fd0dc2cec82ebf71"
+    },
+    {
+      "reference": "photo-1619220680786-eca52226b87f.avif",
+      "stats": [
+        {
+          "alpha": 0,
+          "rgb_mae_0_255": 0.0,
+          "cdf_max_gap": [
+            0.4921718313529289,
+            0.3502718574108818,
+            0.6479720606629144
+          ]
+        },
+        {
+          "alpha": 0.35,
+          "rgb_mae_0_255": 21.455968518518517,
+          "cdf_max_gap": [
+            0.34597790285595165,
+            0.24768104544506983,
+            0.518191181988743
+          ]
+        },
+        {
+          "alpha": 0.7,
+          "rgb_mae_0_255": 42.938635185185184,
+          "cdf_max_gap": [
+            0.17771729205753595,
+            0.12018157702730875,
+            0.26343647071086096
+          ]
+        },
+        {
+          "alpha": 1,
+          "rgb_mae_0_255": 61.35097685185186,
+          "cdf_max_gap": [
+            0.036633854492391094,
+            0.033201698978528316,
+            0.06976352928913904
+          ]
+        }
+      ],
+      "run_file": "outputs/e02-color-diagnosis-20261213-01/ref-04/run.json",
+      "run_sha256": "3846de52e349a4a5649c792d986150bd7d6c78e358697904e0b99939c8e8aeb1"
+    }
+  ],
+  "sources": "user-provided files, original pages/authors/licenses unverified; local diagnosis",
+  "code_change": "none",
+  "limits": "single input and agent visual review; MAE/CDF are not aesthetic scores"
+}

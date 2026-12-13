@@ -1,0 +1,62 @@
+{
+  "registered_on": "2026-12-13",
+  "experiment_status": "assets registered; no image experiment run in this step",
+  "assets": [
+    {
+      "file": "data/pexels-2155121663-37284316.jpg",
+      "role": "reference",
+      "sha256": "eb8d219c682792a1a49ec8701ca66b1d821824eafe777d25288d11ed8094a39e",
+      "source_status": "user-reported Pexels; original filename retained, individual page/author not independently verified",
+      "previous_name": null,
+      "license_status": "pending individual source verification"
+    },
+    {
+      "file": "data/pexels-abdurrahim-israfilov-537700999-22937619.jpg",
+      "role": "reference",
+      "sha256": "23eb0d3af9c9c5a7cd00ecc193b3f120e712b68fab4a7dd153a34388131fbaa1",
+      "source_status": "user-reported Pexels; original filename retained, individual page/author not independently verified",
+      "previous_name": null,
+      "license_status": "pending individual source verification"
+    },
+    {
+      "file": "data/pexels-bnwtake0405-19373387.jpg",
+      "role": "reference",
+      "sha256": "dafb41536ee4c86b48d54700f602f44bcd9424dcdc4170e006d8ec36b42b8764",
+      "source_status": "user-reported Pexels; original filename retained, individual page/author not independently verified",
+      "previous_name": null,
+      "license_status": "pending individual source verification"
+    },
+    {
+      "file": "data/pexels-judah-creates-2150731993-31856203.jpg",
+      "role": "reference",
+      "sha256": "46ed1c4d27792707f49921f52f336b84cb9265b70474bc4079b29884ac959737",
+      "source_status": "user-reported Pexels; original filename retained, individual page/author not independently verified",
+      "previous_name": null,
+      "license_status": "pending individual source verification"
+    },
+    {
+      "file": "data/pexels-ryan-lee-706204269-30413149.jpg",
+      "role": "reference",
+      "sha256": "4f458d3128d42411786301177704353533f0cce8fdcd8cb881c1136d8b4da6cd",
+      "source_status": "user-reported Pexels; original filename retained, individual page/author not independently verified",
+      "previous_name": null,
+      "license_status": "pending individual source verification"
+    },
+    {
+      "file": "data/retro-monochrome-portrait.jpg",
+      "role": "reference",
+      "sha256": "df182c34e81589a97743be8e8818428cfa466e5ff9f4328392205ccfd47b6a1a",
+      "source_status": "original filename lost; source page and author unknown",
+      "previous_name": "data/README.jpg",
+      "license_status": "pending individual source verification"
+    },
+    {
+      "file": "data/inputs/character_yellow.jpg",
+      "role": "input",
+      "sha256": "3ceeaeed61b524adf3864337521701a59c855633c8664746e54b2ccbb9ce0e21",
+      "copied_from": "../BM3D/images/character_yellow.jpg",
+      "source_status": "existing course asset selected by user; original author/page not recorded in BM3D/images/README.md",
+      "license_status": "unknown; not approved for public redistribution"
+    }
+  ]
+}

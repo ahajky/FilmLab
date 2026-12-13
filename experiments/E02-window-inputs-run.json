@@ -1,0 +1,73 @@
+{
+  "created_at": "2026-12-13 19:55",
+  "input_registry": "data/window-inputs-20261213.json",
+  "global_record": "outputs/e02-window-kirinoma-20261213-01/summary.json",
+  "local_record": "outputs/e02-window-local-hm-20261213-01/run.json",
+  "global_config": {
+    "mode": "rgb",
+    "alphas": [
+      0,
+      0.35,
+      0.7,
+      1
+    ],
+    "reference_exclusions": [
+      [
+        0.7,
+        0.92,
+        1.0,
+        1.0
+      ]
+    ],
+    "max_edge": 800,
+    "CLAHE": false,
+    "randomness": "none"
+  },
+  "local_config": {
+    "alpha": 0.7,
+    "grid": [
+      4,
+      4
+    ],
+    "beta": [
+      0,
+      0.25,
+      1
+    ],
+    "mask": [
+      0.7,
+      0.92,
+      1.0,
+      1.0
+    ],
+    "space": "encoded sRGB",
+    "CLAHE": false,
+    "reference_target": "masked GLOBAL distribution shared by each SOURCE tile",
+    "randomness": "none"
+  },
+  "cases": [
+    "coffee",
+    "chair"
+  ],
+  "validation": {
+    "unit_tests": 58,
+    "js_syntax": "passed",
+    "alpha0_pixel_controls": 36,
+    "local_global_pixel_controls": 6,
+    "live_api_matches_offline_cases": 2,
+    "all_recorded_artifact_hashes": "verified",
+    "browser_layout": "not checked this round"
+  },
+  "source_sha256": {
+    "experiments/e02_cafe_sweep.py": "d8fe5f5a94cfb55e4032bade17c0006acc237ecf91da18444b3be8633444e04a",
+    "experiments/e02_local_hm_compare.py": "75aa7af19c19480c3bfbce4d2e320b2ab55fd5c0febb4833c837bd2e4e385582",
+    "src/filmlab/static/app.js": "90c3d26fde539ce43674b9e40d72faa0f1fdc531db2dc6b6dc239c872903f157",
+    "src/filmlab/local_hm.py": "64e65dfcc008dafffd831fdbabd0bd463a12482c85805e2be746b654d14ee37b"
+  },
+  "records_sha256": {
+    "outputs/e02-window-kirinoma-20261213-01/summary.json": "6ae8cc94e2095e123c6535cc324b0620590781cf5523c42ff1bf34a9cfdce969",
+    "outputs/e02-window-local-hm-20261213-01/run.json": "e4fa5acb887fa7aa704b86b7ac5e0af0d3b4ffd41a4a31133bf3bf9744d53652"
+  },
+  "comparison": "outputs/e02-window-local-hm-20261213-01/comparison-ref04.png",
+  "limitations": "No stable local-HM advantage established; user acceptance pending; third-party assets and full outputs local only."
+}
