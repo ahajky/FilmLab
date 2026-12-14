@@ -1,0 +1,20 @@
+{
+  "scope": "organizing existing evidence only; no algorithms or image metrics rerun",
+  "core_figures": 20,
+  "byte_identical_copies": 19,
+  "saved_array_visualizations": 1,
+  "quantitative_charts": 5,
+  "chart_formats": [
+    "PNG",
+    "SVG"
+  ],
+  "csv_tables": 7,
+  "source_files_unchanged": 153,
+  "local_markdown_links_checked": 85,
+  "main_pairs_checked": 90,
+  "independent_pairs_per_method": false,
+  "baseline_deduplicated": true,
+  "photo_derivatives_git_ignored": true,
+  "historical_tests": 80,
+  "tests_rerun_this_task": false
+}

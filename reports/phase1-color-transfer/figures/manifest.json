@@ -1,0 +1,2625 @@
+[
+  {
+    "id": "F01",
+    "title": "灰度HM数值验证",
+    "file": "figures/F01-e01-numeric.png",
+    "experiment": "e01",
+    "original_path": "outputs/e01-20261213-01/run.json",
+    "original_sha256": "814e757de147d0b69b30de471107c970cc8e43aede18c574b297fcdcdb08071f",
+    "file_sha256": "cedc615e4ab6c8d043f0e16edb77de482e06e740526a26a035eb86026ea891b8",
+    "inputs_references": "人工数组[0,0,64,128]；目标[10,20,20,200]",
+    "parameters": "256 bins；α1；整数下分位数",
+    "selection_reason": "从已保存CDF与输出画图，说明离散映射和灰度合并",
+    "research_question": "从已保存CDF与输出画图，说明离散映射和灰度合并",
+    "limitations": "无照片与审美结论",
+    "operation": "plot saved arrays",
+    "context": [
+      {
+        "run": "outputs/e01-20261213-01/run.json",
+        "config": {
+          "schema_version": 1,
+          "alphas": [
+            0,
+            0.25,
+            0.5,
+            0.75,
+            1
+          ],
+          "cases": [
+            {
+              "name": "hand-calculation",
+              "source": [
+                0,
+                0,
+                64,
+                128
+              ],
+              "reference": [
+                10,
+                20,
+                20,
+                200
+              ],
+              "expected_matched": [
+                20,
+                20,
+                20,
+                200
+              ]
+            },
+            {
+              "name": "constant-source",
+              "source": [
+                80,
+                80,
+                80,
+                80
+              ],
+              "reference": [
+                0,
+                64,
+                128,
+                255
+              ],
+              "expected_matched": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "name": "constant-target",
+              "source": [
+                0,
+                64,
+                128,
+                255
+              ],
+              "reference": [
+                90,
+                90,
+                90
+              ],
+              "expected_matched": [
+                90,
+                90,
+                90,
+                90
+              ]
+            },
+            {
+              "name": "sparse-self",
+              "source": [
+                10,
+                10,
+                100,
+                255
+              ],
+              "reference": [
+                10,
+                10,
+                100,
+                255
+              ],
+              "expected_matched": [
+                10,
+                10,
+                100,
+                255
+              ]
+            },
+            {
+              "name": "unequal-size",
+              "source": [
+                0,
+                128,
+                255
+              ],
+              "reference": [
+                10,
+                20,
+                20,
+                30
+              ],
+              "expected_matched": [
+                20,
+                20,
+                30
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "F02",
+    "title": "合成RGB强度验证",
+    "file": "figures/F02-comparison.png",
+    "experiment": "e02",
+    "original_path": "outputs/e02-synthetic-20261213-01/results/comparison.png",
+    "original_sha256": "f89e46d311c54039429f786af07a761470e3084ceab8d6ba7617045dfb12862f",
+    "file_sha256": "f89e46d311c54039429f786af07a761470e3084ceab8d6ba7617045dfb12862f",
+    "inputs_references": "自建合成渐变；具体生成/目标见E02-synthetic-run.json",
+    "parameters": "RGB-HM；α0/.25/.5/.75/1",
+    "selection_reason": "显示接口与α真实生效",
+    "research_question": "显示接口与α真实生效",
+    "limitations": "合成图不能证明自然照片效果",
+    "operation": "byte-identical copy",
+    "context": [
+      {
+        "run": "outputs/e02-synthetic-20261213-01/results/run.json",
+        "config": {
+          "alphas": [
+            0,
+            0.25,
+            0.5,
+            0.75,
+            1
+          ],
+          "max_edge": 800,
+          "space": "encoded sRGB",
+          "levels": 256,
+          "quantile": "E01 exact lower quantile",
+          "rounding": "clip then half-even",
+          "randomness": "none"
+        },
+        "provenance": {
+          "input": {
+            "kind": "synthetic",
+            "description": "Project-authored deterministic RGB gradient; generator experiments/e02_synthetic.py; no third-party images"
+          },
+          "reference": {
+            "kind": "synthetic",
+            "description": "Project-authored deterministic RGB gradient; generator experiments/e02_synthetic.py; no third-party images"
+          }
+        },
+        "input": {
+          "path": "outputs/e02-synthetic-20261213-01/source.png",
+          "sha256": "8ff5cb9ac1ca9d61224c3388921c2eeb24b115f129238ad9f360b4248b340068",
+          "original_size": [
+            128,
+            96
+          ],
+          "original_mode": "RGB",
+          "exif_orientation": null,
+          "max_edge": 800,
+          "color_policy": "no ICC; assumed sRGB",
+          "oriented_size": [
+            128,
+            96
+          ],
+          "working_size": [
+            128,
+            96
+          ],
+          "resampling": "LANCZOS; preserve aspect ratio; no upscaling"
+        },
+        "reference": {
+          "path": "outputs/e02-synthetic-20261213-01/reference.png",
+          "sha256": "de92436e8e62fc33c7f338fb69daef0c30a3ed97c224b8586f3d5c8767801d6d",
+          "original_size": [
+            96,
+            64
+          ],
+          "original_mode": "RGB",
+          "exif_orientation": null,
+          "max_edge": 800,
+          "color_policy": "no ICC; assumed sRGB",
+          "oriented_size": [
+            96,
+            64
+          ],
+          "working_size": [
+            96,
+            64
+          ],
+          "resampling": "LANCZOS; preserve aspect ratio; no upscaling"
+        }
+      },
+      {
+        "run": "outputs/e02-synthetic-20261213-01/results/run.json",
+        "sha256": "d2a827c26d6b5ebbc6143d48b433bfb85dbd927828b99ee0b8f6beccbaf74ea5",
+        "config": {
+          "alphas": [
+            0,
+            0.25,
+            0.5,
+            0.75,
+            1
+          ],
+          "max_edge": 800,
+          "space": "encoded sRGB",
+          "levels": 256,
+          "quantile": "E01 exact lower quantile",
+          "rounding": "clip then half-even",
+          "randomness": "none"
+        },
+        "input": {
+          "path": "outputs/e02-synthetic-20261213-01/source.png",
+          "sha256": "8ff5cb9ac1ca9d61224c3388921c2eeb24b115f129238ad9f360b4248b340068",
+          "original_size": [
+            128,
+            96
+          ],
+          "original_mode": "RGB",
+          "exif_orientation": null,
+          "max_edge": 800,
+          "color_policy": "no ICC; assumed sRGB",
+          "oriented_size": [
+            128,
+            96
+          ],
+          "working_size": [
+            128,
+            96
+          ],
+          "resampling": "LANCZOS; preserve aspect ratio; no upscaling"
+        },
+        "reference": {
+          "path": "outputs/e02-synthetic-20261213-01/reference.png",
+          "sha256": "de92436e8e62fc33c7f338fb69daef0c30a3ed97c224b8586f3d5c8767801d6d",
+          "original_size": [
+            96,
+            64
+          ],
+          "original_mode": "RGB",
+          "exif_orientation": null,
+          "max_edge": 800,
+          "color_policy": "no ICC; assumed sRGB",
+          "oriented_size": [
+            96,
+            64
+          ],
+          "working_size": [
+            96,
+            64
+          ],
+          "resampling": "LANCZOS; preserve aspect ratio; no upscaling"
+        },
+        "provenance": {
+          "input": {
+            "kind": "synthetic",
+            "description": "Project-authored deterministic RGB gradient; generator experiments/e02_synthetic.py; no third-party images"
+          },
+          "reference": {
+            "kind": "synthetic",
+            "description": "Project-authored deterministic RGB gradient; generator experiments/e02_synthetic.py; no third-party images"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "F03",
+    "title": "RGB配黑白目标的失败",
+    "file": "figures/F03-comparison.png",
+    "experiment": "e02",
+    "original_path": "outputs/e02-nailong-20261213-01/ref-01/comparison.png",
+    "original_sha256": "6b6ad8db272db20a095a3dbdb217ef4ec41337d46c604754255dfc30a3b61010",
+    "file_sha256": "6b6ad8db272db20a095a3dbdb217ef4ec41337d46c604754255dfc30a3b61010",
+    "inputs_references": "奶龙；黑白参考01，身份见同目录run.json",
+    "parameters": "RGB-HM；α0/.25/.5/.75/1；无掩膜",
+    "selection_reason": "相同目标通道边缘仍产生彩边",
+    "research_question": "相同目标通道边缘仍产生彩边",
+    "limitations": "单卡通输入；素材许可缺口",
+    "operation": "byte-identical copy",
+    "context": [
+      {
+        "run": "outputs/e02-nailong-20261213-01/ref-01/run.json",
+        "config": {
+          "alphas": [
+            0,
+            0.25,
+            0.5,
+            0.75,
+            1
+          ],
+          "max_edge": 800,
+          "space": "encoded sRGB",
+          "levels": 256,
+          "quantile": "E01 exact lower quantile",
+          "rounding": "clip then half-even",
+          "randomness": "none"
+        },
+        "provenance": {
+          "input": {
+            "kind": "local_asset",
+            "description": "data/inputs/character_yellow.jpg",
+            "source_status": "existing course asset selected by user; original author/page not recorded in BM3D/images/README.md",
+            "license_status": "unknown; not approved for public redistribution"
+          },
+          "reference": {
+            "kind": "local_asset",
+            "description": "data/pexels-2155121663-37284316.jpg",
+            "source_status": "user-reported Pexels; original filename retained, individual page/author not independently verified",
+            "license_status": "pending individual source verification"
+          }
+        },
+        "input": {
+          "path": "data/inputs/character_yellow.jpg",
+          "sha256": "3ceeaeed61b524adf3864337521701a59c855633c8664746e54b2ccbb9ce0e21",
+          "original_size": [
+            387,
+            516
+          ],
+          "original_mode": "RGB",
+          "exif_orientation": null,
+          "max_edge": 800,
+          "color_policy": "no ICC; assumed sRGB",
+          "oriented_size": [
+            387,
+            516
+          ],
+          "working_size": [
+            387,
+            516
+          ],
+          "resampling": "LANCZOS; preserve aspect ratio; no upscaling"
+        },
+        "reference": {
+          "path": "data/pexels-2155121663-37284316.jpg",
+          "sha256": "eb8d219c682792a1a49ec8701ca66b1d821824eafe777d25288d11ed8094a39e",
+          "original_size": [
+            4472,
+            7952
+          ],
+          "original_mode": "L",
+          "exif_orientation": 1,
+          "max_edge": 800,
+          "color_policy": "no ICC; assumed sRGB",
+          "oriented_size": [
+            4472,
+            7952
+          ],
+          "working_size": [
+            450,
+            800
+          ],
+          "resampling": "LANCZOS; preserve aspect ratio; no upscaling"
+        }
+      },
+      {
+        "run": "outputs/e02-nailong-20261213-01/ref-01/run.json",
+        "sha256": "121343bfeb1fa775184a4a7103dcdd45da9804c60ad70652929fcc56e08653f0",
+        "config": {
+          "alphas": [
+            0,
+            0.25,
+            0.5,
+            0.75,
+            1
+          ],
+          "max_edge": 800,
+          "space": "encoded sRGB",
+          "levels": 256,
+          "quantile": "E01 exact lower quantile",
+          "rounding": "clip then half-even",
+          "randomness": "none"
+        },
+        "input": {
+          "path": "data/inputs/character_yellow.jpg",
+          "sha256": "3ceeaeed61b524adf3864337521701a59c855633c8664746e54b2ccbb9ce0e21",
+          "original_size": [
+            387,
+            516
+          ],
+          "original_mode": "RGB",
+          "exif_orientation": null,
+          "max_edge": 800,
+          "color_policy": "no ICC; assumed sRGB",
+          "oriented_size": [
+            387,
+            516
+          ],
+          "working_size": [
+            387,
+            516
+          ],
+          "resampling": "LANCZOS; preserve aspect ratio; no upscaling"
+        },
+        "reference": {
+          "path": "data/pexels-2155121663-37284316.jpg",
+          "sha256": "eb8d219c682792a1a49ec8701ca66b1d821824eafe777d25288d11ed8094a39e",
+          "original_size": [
+            4472,
+            7952
+          ],
+          "original_mode": "L",
+          "exif_orientation": 1,
+          "max_edge": 800,
+          "color_policy": "no ICC; assumed sRGB",
+          "oriented_size": [
+            4472,
+            7952
+          ],
+          "working_size": [
+            450,
+            800
+          ],
+          "resampling": "LANCZOS; preserve aspect ratio; no upscaling"
+        },
+        "provenance": {
+          "input": {
+            "kind": "local_asset",
+            "description": "data/inputs/character_yellow.jpg",
+            "source_status": "existing course asset selected by user; original author/page not recorded in BM3D/images/README.md",
+            "license_status": "unknown; not approved for public redistribution"
+          },
+          "reference": {
+            "kind": "local_asset",
+            "description": "data/pexels-2155121663-37284316.jpg",
+            "source_status": "user-reported Pexels; original filename retained, individual page/author not independently verified",
+            "license_status": "pending individual source verification"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "F04",
+    "title": "改灰度路线后的局部成功与剩余失败",
+    "file": "figures/F04-comparison.png",
+    "experiment": "e02",
+    "original_path": "outputs/e02-monochrome-20261213-01/ref-01/comparison.png",
+    "original_sha256": "15a78bb56e9b696f9dd7174458f59d69bbd29370a72544033c22bc368deb5b55",
+    "file_sha256": "15a78bb56e9b696f9dd7174458f59d69bbd29370a72544033c22bc368deb5b55",
+    "inputs_references": "同奶龙与黑白参考01",
+    "parameters": "灰度HM；α0/.25/.5/.75/1",
+    "selection_reason": "彩边消失但压暗/灰块仍在",
+    "research_question": "彩边消失但压暗/灰块仍在",
+    "limitations": "局部机制修复，不是整体风格成功",
+    "operation": "byte-identical copy",
+    "context": [
+      {
+        "run": "outputs/e02-monochrome-20261213-01/ref-01/run.json",
+        "config": {
+          "mode": "monochrome",
+          "grayscale_conversion": "encoded RGB: 0.299R + 0.587G + 0.114B; quantized by Pillow",
+          "alphas": [
+            0,
+            0.25,
+            0.5,
+            0.75,
+            1
+          ],
+          "max_edge": 800,
+          "space": "encoded sRGB",
+          "levels": 256,
+          "quantile": "E01 exact lower quantile",
+          "rounding": "clip then half-even",
+          "randomness": "none"
+        },
+        "provenance": {
+          "input": {
+            "kind": "local_asset",
+            "description": "data/inputs/character_yellow.jpg",
+            "source_status": "existing course asset selected by user; original author/page not recorded in BM3D/images/README.md",
+            "license_status": "unknown; not approved for public redistribution"
+          },
+          "reference": {
+            "kind": "local_asset",
+            "description": "data/pexels-2155121663-37284316.jpg",
+            "source_status": "user-reported Pexels; original filename retained, individual page/author not independently verified",
+            "license_status": "pending individual source verification"
+          }
+        },
+        "input": {
+          "path": "data/inputs/character_yellow.jpg",
+          "sha256": "3ceeaeed61b524adf3864337521701a59c855633c8664746e54b2ccbb9ce0e21",
+          "original_size": [
+            387,
+            516
+          ],
+          "original_mode": "RGB",
+          "exif_orientation": null,
+          "max_edge": 800,
+          "color_policy": "no ICC; assumed sRGB",
+          "oriented_size": [
+            387,
+            516
+          ],
+          "working_size": [
+            387,
+            516
+          ],
+          "resampling": "LANCZOS; preserve aspect ratio; no upscaling"
+        },
+        "reference": {
+          "path": "data/pexels-2155121663-37284316.jpg",
+          "sha256": "eb8d219c682792a1a49ec8701ca66b1d821824eafe777d25288d11ed8094a39e",
+          "original_size": [
+            4472,
+            7952
+          ],
+          "original_mode": "L",
+          "exif_orientation": 1,
+          "max_edge": 800,
+          "color_policy": "no ICC; assumed sRGB",
+          "oriented_size": [
+            4472,
+            7952
+          ],
+          "working_size": [
+            450,
+            800
+          ],
+          "resampling": "LANCZOS; preserve aspect ratio; no upscaling"
+        }
+      },
+      {
+        "run": "outputs/e02-monochrome-20261213-01/ref-01/run.json",
+        "sha256": "79a453d0b139fa645b559df715514b75d33e8309255ccdfc2f062c4366e85c87",
+        "config": {
+          "mode": "monochrome",
+          "grayscale_conversion": "encoded RGB: 0.299R + 0.587G + 0.114B; quantized by Pillow",
+          "alphas": [
+            0,
+            0.25,
+            0.5,
+            0.75,
+            1
+          ],
+          "max_edge": 800,
+          "space": "encoded sRGB",
+          "levels": 256,
+          "quantile": "E01 exact lower quantile",
+          "rounding": "clip then half-even",
+          "randomness": "none"
+        },
+        "input": {
+          "path": "data/inputs/character_yellow.jpg",
+          "sha256": "3ceeaeed61b524adf3864337521701a59c855633c8664746e54b2ccbb9ce0e21",
+          "original_size": [
+            387,
+            516
+          ],
+          "original_mode": "RGB",
+          "exif_orientation": null,
+          "max_edge": 800,
+          "color_policy": "no ICC; assumed sRGB",
+          "oriented_size": [
+            387,
+            516
+          ],
+          "working_size": [
+            387,
+            516
+          ],
+          "resampling": "LANCZOS; preserve aspect ratio; no upscaling"
+        },
+        "reference": {
+          "path": "data/pexels-2155121663-37284316.jpg",
+          "sha256": "eb8d219c682792a1a49ec8701ca66b1d821824eafe777d25288d11ed8094a39e",
+          "original_size": [
+            4472,
+            7952
+          ],
+          "original_mode": "L",
+          "exif_orientation": 1,
+          "max_edge": 800,
+          "color_policy": "no ICC; assumed sRGB",
+          "oriented_size": [
+            4472,
+            7952
+          ],
+          "working_size": [
+            450,
+            800
+          ],
+          "resampling": "LANCZOS; preserve aspect ratio; no upscaling"
+        },
+        "provenance": {
+          "input": {
+            "kind": "local_asset",
+            "description": "data/inputs/character_yellow.jpg",
+            "source_status": "existing course asset selected by user; original author/page not recorded in BM3D/images/README.md",
+            "license_status": "unknown; not approved for public redistribution"
+          },
+          "reference": {
+            "kind": "local_asset",
+            "description": "data/pexels-2155121663-37284316.jpg",
+            "source_status": "user-reported Pexels; original filename retained, individual page/author not independently verified",
+            "license_status": "pending individual source verification"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "F05",
+    "title": "固定黑白算法换照片",
+    "file": "figures/F05-comparison.png",
+    "experiment": "e02",
+    "original_path": "outputs/e02-photo-monochrome-20261213-01/ref-04/comparison.png",
+    "original_sha256": "6acfa004997ba1f156a548a480b60f7debdc736ef2a4aaa24b4995ef7ce4a727",
+    "file_sha256": "6acfa004997ba1f156a548a480b60f7debdc736ef2a4aaa24b4995ef7ce4a727",
+    "inputs_references": "photo_2024-07-14_08-20-37.jpg；黑白参考04",
+    "parameters": "灰度HM；α0/.25/.5/.75/1",
+    "selection_reason": "自然照片层次较可读，显示素材影响",
+    "research_question": "自然照片层次较可读，显示素材影响",
+    "limitations": "改变输入涉及多个因素，无背景因果消融",
+    "operation": "byte-identical copy",
+    "context": [
+      {
+        "run": "outputs/e02-photo-monochrome-20261213-01/ref-04/run.json",
+        "config": {
+          "mode": "monochrome",
+          "grayscale_conversion": "encoded RGB: 0.299R + 0.587G + 0.114B; quantized by Pillow",
+          "alphas": [
+            0,
+            0.25,
+            0.5,
+            0.75,
+            1
+          ],
+          "max_edge": 800,
+          "space": "encoded sRGB",
+          "levels": 256,
+          "quantile": "E01 exact lower quantile",
+          "rounding": "clip then half-even",
+          "randomness": "none"
+        },
+        "provenance": {
+          "input": {
+            "kind": "local_asset",
+            "description": "data/photo_2024-07-14_08-20-37.jpg",
+            "source_status": "user-provided local photo; original page/author not provided",
+            "license_status": "unverified; local preview only"
+          },
+          "reference": {
+            "kind": "local_asset",
+            "description": "data/pexels-judah-creates-2150731993-31856203.jpg",
+            "source_status": "user-reported Pexels; original filename retained, individual page/author not independently verified",
+            "license_status": "pending individual source verification"
+          }
+        },
+        "input": {
+          "path": "data/photo_2024-07-14_08-20-37.jpg",
+          "sha256": "ee5282267cb8fd0815a3abfe8604c80abc43f5307771076c34dc2849b9ad687b",
+          "original_size": [
+            1278,
+            1706
+          ],
+          "original_mode": "RGB",
+          "exif_orientation": null,
+          "max_edge": 800,
+          "color_policy": "no ICC; assumed sRGB",
+          "oriented_size": [
+            1278,
+            1706
+          ],
+          "working_size": [
+            599,
+            800
+          ],
+          "resampling": "LANCZOS; preserve aspect ratio; no upscaling"
+        },
+        "reference": {
+          "path": "data/pexels-judah-creates-2150731993-31856203.jpg",
+          "sha256": "46ed1c4d27792707f49921f52f336b84cb9265b70474bc4079b29884ac959737",
+          "original_size": [
+            2550,
+            3299
+          ],
+          "original_mode": "RGB",
+          "exif_orientation": 1,
+          "max_edge": 800,
+          "color_policy": "no ICC; assumed sRGB",
+          "oriented_size": [
+            2550,
+            3299
+          ],
+          "working_size": [
+            618,
+            800
+          ],
+          "resampling": "LANCZOS; preserve aspect ratio; no upscaling"
+        }
+      },
+      {
+        "run": "outputs/e02-photo-monochrome-20261213-01/ref-04/run.json",
+        "sha256": "5fd9878bf412ab1f4364e60df6e6721afdd32680fbaf62687c1c1fda10b20b32",
+        "config": {
+          "mode": "monochrome",
+          "grayscale_conversion": "encoded RGB: 0.299R + 0.587G + 0.114B; quantized by Pillow",
+          "alphas": [
+            0,
+            0.25,
+            0.5,
+            0.75,
+            1
+          ],
+          "max_edge": 800,
+          "space": "encoded sRGB",
+          "levels": 256,
+          "quantile": "E01 exact lower quantile",
+          "rounding": "clip then half-even",
+          "randomness": "none"
+        },
+        "input": {
+          "path": "data/photo_2024-07-14_08-20-37.jpg",
+          "sha256": "ee5282267cb8fd0815a3abfe8604c80abc43f5307771076c34dc2849b9ad687b",
+          "original_size": [
+            1278,
+            1706
+          ],
+          "original_mode": "RGB",
+          "exif_orientation": null,
+          "max_edge": 800,
+          "color_policy": "no ICC; assumed sRGB",
+          "oriented_size": [
+            1278,
+            1706
+          ],
+          "working_size": [
+            599,
+            800
+          ],
+          "resampling": "LANCZOS; preserve aspect ratio; no upscaling"
+        },
+        "reference": {
+          "path": "data/pexels-judah-creates-2150731993-31856203.jpg",
+          "sha256": "46ed1c4d27792707f49921f52f336b84cb9265b70474bc4079b29884ac959737",
+          "original_size": [
+            2550,
+            3299
+          ],
+          "original_mode": "RGB",
+          "exif_orientation": 1,
+          "max_edge": 800,
+          "color_policy": "no ICC; assumed sRGB",
+          "oriented_size": [
+            2550,
+            3299
+          ],
+          "working_size": [
+            618,
+            800
+          ],
+          "resampling": "LANCZOS; preserve aspect ratio; no upscaling"
+        },
+        "provenance": {
+          "input": {
+            "kind": "local_asset",
+            "description": "data/photo_2024-07-14_08-20-37.jpg",
+            "source_status": "user-provided local photo; original page/author not provided",
+            "license_status": "unverified; local preview only"
+          },
+          "reference": {
+            "kind": "local_asset",
+            "description": "data/pexels-judah-creates-2150731993-31856203.jpg",
+            "source_status": "user-reported Pexels; original filename retained, individual page/author not independently verified",
+            "license_status": "pending individual source verification"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "F06",
+    "title": "不同彩色参考和强度",
+    "file": "figures/F06-overview.png",
+    "experiment": "e02",
+    "original_path": "outputs/e02-color-diagnosis-20261213-01/overview.png",
+    "original_sha256": "368ad528ec7ed2351a2ddfcf0518edc0b5d865a3e0f8be52774b9e9f123dff7e",
+    "file_sha256": "368ad528ec7ed2351a2ddfcf0518edc0b5d865a3e0f8be52774b9e9f123dff7e",
+    "inputs_references": "河道；四旧彩色参考，身份见同批run.json",
+    "parameters": "RGB-HM；α0/.35/.7/1",
+    "selection_reason": "参考依赖与强度取舍",
+    "research_question": "参考依赖与强度取舍",
+    "limitations": "青紫暖偏本身不定义错误",
+    "operation": "byte-identical copy",
+    "context": [
+      {
+        "run": "outputs/e02-color-diagnosis-20261213-01/ref-01/run.json",
+        "sha256": "dd7073a2778c7a9e1e5a0dbe1a65f86ce2915adb530cbd18d30fee6e93130873",
+        "config": {
+          "mode": "rgb",
+          "grayscale_conversion": null,
+          "alphas": [
+            0,
+            0.35,
+            0.7,
+            1
+          ],
+          "max_edge": 800,
+          "space": "encoded sRGB",
+          "levels": 256,
+          "quantile": "E01 exact lower quantile",
+          "rounding": "clip then half-even",
+          "randomness": "none"
+        },
+        "input": {
+          "path": "data/输入图片示例.jpg",
+          "sha256": "a28801fb6ae800f4362601bf3d283d65dfb8b929a8418700cdbe1906bdd5b592",
+          "original_size": [
+            3051,
+            5423
+          ],
+          "original_mode": "RGB",
+          "exif_orientation": null,
+          "max_edge": 800,
+          "color_policy": "embedded ICC converted to sRGB",
+          "oriented_size": [
+            3051,
+            5423
+          ],
+          "working_size": [
+            450,
+            800
+          ],
+          "resampling": "LANCZOS; preserve aspect ratio; no upscaling"
+        },
+        "reference": {
+          "path": "data/maxx-gong-PTm1X8NQrQk-unsplash.jpg",
+          "sha256": "06f1c34ea39d8a706b9acc4d7bb45d5a3b998085f8b7d916696fcbebd25502ba",
+          "original_size": [
+            3368,
+            1684
+          ],
+          "original_mode": "RGB",
+          "exif_orientation": null,
+          "max_edge": 800,
+          "color_policy": "embedded ICC converted to sRGB",
+          "oriented_size": [
+            3368,
+            1684
+          ],
+          "working_size": [
+            800,
+            400
+          ],
+          "resampling": "LANCZOS; preserve aspect ratio; no upscaling"
+        },
+        "provenance": {
+          "input": {
+            "kind": "local_asset",
+            "description": "输入图片示例.jpg",
+            "source_status": "User-provided local image; original page and author not verified",
+            "license_status": "Unverified; local diagnosis only"
+          },
+          "reference": {
+            "kind": "local_asset",
+            "description": "maxx-gong-PTm1X8NQrQk-unsplash.jpg",
+            "source_status": "User-provided local image; original page and author not verified",
+            "license_status": "Unverified; local diagnosis only"
+          }
+        }
+      },
+      {
+        "run": "outputs/e02-color-diagnosis-20261213-01/ref-02/run.json",
+        "sha256": "0200aae6ef9c97a5ce5c9376b94318d1acf016355cdc32d88d94b171f62a809d",
+        "config": {
+          "mode": "rgb",
+          "grayscale_conversion": null,
+          "alphas": [
+            0,
+            0.35,
+            0.7,
+            1
+          ],
+          "max_edge": 800,
+          "space": "encoded sRGB",
+          "levels": 256,
+          "quantile": "E01 exact lower quantile",
+          "rounding": "clip then half-even",
+          "randomness": "none"
+        },
+        "input": {
+          "path": "data/输入图片示例.jpg",
+          "sha256": "a28801fb6ae800f4362601bf3d283d65dfb8b929a8418700cdbe1906bdd5b592",
+          "original_size": [
+            3051,
+            5423
+          ],
+          "original_mode": "RGB",
+          "exif_orientation": null,
+          "max_edge": 800,
+          "color_policy": "embedded ICC converted to sRGB",
+          "oriented_size": [
+            3051,
+            5423
+          ],
+          "working_size": [
+            450,
+            800
+          ],
+          "resampling": "LANCZOS; preserve aspect ratio; no upscaling"
+        },
+        "reference": {
+          "path": "data/ryuta-AoIXSTI9yT8-unsplash.jpg",
+          "sha256": "f0097e335fa0852098f7a436e8f26662954e7a092467453501c7794795bd52cb",
+          "original_size": [
+            5914,
+            3943
+          ],
+          "original_mode": "RGB",
+          "exif_orientation": null,
+          "max_edge": 800,
+          "color_policy": "embedded ICC converted to sRGB",
+          "oriented_size": [
+            5914,
+            3943
+          ],
+          "working_size": [
+            800,
+            533
+          ],
+          "resampling": "LANCZOS; preserve aspect ratio; no upscaling"
+        },
+        "provenance": {
+          "input": {
+            "kind": "local_asset",
+            "description": "输入图片示例.jpg",
+            "source_status": "User-provided local image; original page and author not verified",
+            "license_status": "Unverified; local diagnosis only"
+          },
+          "reference": {
+            "kind": "local_asset",
+            "description": "ryuta-AoIXSTI9yT8-unsplash.jpg",
+            "source_status": "User-provided local image; original page and author not verified",
+            "license_status": "Unverified; local diagnosis only"
+          }
+        }
+      },
+      {
+        "run": "outputs/e02-color-diagnosis-20261213-01/ref-03/run.json",
+        "sha256": "2b7173cac5fc107eb9b79348b90d37297b6a63bfbc12b784fd0dc2cec82ebf71",
+        "config": {
+          "mode": "rgb",
+          "grayscale_conversion": null,
+          "alphas": [
+            0,
+            0.35,
+            0.7,
+            1
+          ],
+          "max_edge": 800,
+          "space": "encoded sRGB",
+          "levels": 256,
+          "quantile": "E01 exact lower quantile",
+          "rounding": "clip then half-even",
+          "randomness": "none"
+        },
+        "input": {
+          "path": "data/输入图片示例.jpg",
+          "sha256": "a28801fb6ae800f4362601bf3d283d65dfb8b929a8418700cdbe1906bdd5b592",
+          "original_size": [
+            3051,
+            5423
+          ],
+          "original_mode": "RGB",
+          "exif_orientation": null,
+          "max_edge": 800,
+          "color_policy": "embedded ICC converted to sRGB",
+          "oriented_size": [
+            3051,
+            5423
+          ],
+          "working_size": [
+            450,
+            800
+          ],
+          "resampling": "LANCZOS; preserve aspect ratio; no upscaling"
+        },
+        "reference": {
+          "path": "data/seungji-ryu-DNS6LsNWlB0-unsplash.jpg",
+          "sha256": "dd03f3c3c18900ef18b49a67110b555308c3ca99a20ac585f0192fc2a767af91",
+          "original_size": [
+            4968,
+            7016
+          ],
+          "original_mode": "RGB",
+          "exif_orientation": null,
+          "max_edge": 800,
+          "color_policy": "embedded ICC converted to sRGB",
+          "oriented_size": [
+            4968,
+            7016
+          ],
+          "working_size": [
+            566,
+            800
+          ],
+          "resampling": "LANCZOS; preserve aspect ratio; no upscaling"
+        },
+        "provenance": {
+          "input": {
+            "kind": "local_asset",
+            "description": "输入图片示例.jpg",
+            "source_status": "User-provided local image; original page and author not verified",
+            "license_status": "Unverified; local diagnosis only"
+          },
+          "reference": {
+            "kind": "local_asset",
+            "description": "seungji-ryu-DNS6LsNWlB0-unsplash.jpg",
+            "source_status": "User-provided local image; original page and author not verified",
+            "license_status": "Unverified; local diagnosis only"
+          }
+        }
+      },
+      {
+        "run": "outputs/e02-color-diagnosis-20261213-01/ref-04/run.json",
+        "sha256": "3846de52e349a4a5649c792d986150bd7d6c78e358697904e0b99939c8e8aeb1",
+        "config": {
+          "mode": "rgb",
+          "grayscale_conversion": null,
+          "alphas": [
+            0,
+            0.35,
+            0.7,
+            1
+          ],
+          "max_edge": 800,
+          "space": "encoded sRGB",
+          "levels": 256,
+          "quantile": "E01 exact lower quantile",
+          "rounding": "clip then half-even",
+          "randomness": "none"
+        },
+        "input": {
+          "path": "data/输入图片示例.jpg",
+          "sha256": "a28801fb6ae800f4362601bf3d283d65dfb8b929a8418700cdbe1906bdd5b592",
+          "original_size": [
+            3051,
+            5423
+          ],
+          "original_mode": "RGB",
+          "exif_orientation": null,
+          "max_edge": 800,
+          "color_policy": "embedded ICC converted to sRGB",
+          "oriented_size": [
+            3051,
+            5423
+          ],
+          "working_size": [
+            450,
+            800
+          ],
+          "resampling": "LANCZOS; preserve aspect ratio; no upscaling"
+        },
+        "reference": {
+          "path": "data/photo-1619220680786-eca52226b87f.avif",
+          "sha256": "20ac232d240ab83b055cca149143a8cc9645ac5ee7e964258e06fd186cc9e0b6",
+          "original_size": [
+            900,
+            600
+          ],
+          "original_mode": "RGB",
+          "exif_orientation": null,
+          "max_edge": 800,
+          "color_policy": "embedded ICC converted to sRGB",
+          "oriented_size": [
+            900,
+            600
+          ],
+          "working_size": [
+            800,
+            533
+          ],
+          "resampling": "LANCZOS; preserve aspect ratio; no upscaling"
+        },
+        "provenance": {
+          "input": {
+            "kind": "local_asset",
+            "description": "输入图片示例.jpg",
+            "source_status": "User-provided local image; original page and author not verified",
+            "license_status": "Unverified; local diagnosis only"
+          },
+          "reference": {
+            "kind": "local_asset",
+            "description": "photo-1619220680786-eca52226b87f.avif",
+            "source_status": "User-provided local image; original page and author not verified",
+            "license_status": "Unverified; local diagnosis only"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "F07",
+    "title": "CLAHE及转换控制",
+    "file": "figures/F07-overview.png",
+    "experiment": "e02",
+    "original_path": "outputs/e02-clahe-hm-20261213-01/overview.png",
+    "original_sha256": "782262df0f9414daf7f326ffae63b683abe780c7d3c5c2f4a58ebbf36e225c52",
+    "file_sha256": "782262df0f9414daf7f326ffae63b683abe780c7d3c5c2f4a58ebbf36e225c52",
+    "inputs_references": "河道；四旧彩色参考",
+    "parameters": "直接HM / Lab往返+HM / Lab-L CLAHE+HM；α.7；8×8块；clip2",
+    "selection_reason": "区分转换影响与局部对比增强",
+    "research_question": "区分转换影响与局部对比增强",
+    "limitations": "不同于局部HM；纹理变强不等于更复古",
+    "operation": "byte-identical copy",
+    "context": [
+      {
+        "run": "outputs/e02-clahe-hm-20261213-01/run.json",
+        "config": {
+          "mode": "rgb",
+          "alpha": 0.7,
+          "grid": [
+            8,
+            8
+          ],
+          "clip_limit": 2,
+          "CLAHE_domain": "CIELAB L, 8bit Pillow/LittleCMS conversion",
+          "algorithm": "project white-box CLAHE variant, not OpenCV exact reproduction",
+          "randomness": "none"
+        },
+        "input": "data/输入图片示例.jpg"
+      },
+      {
+        "run": "outputs/e02-clahe-hm-20261213-01/run.json",
+        "sha256": "298140a24c057fb34fccc857acd640d443f3c805965a16d51b4e13d6bd23772f",
+        "config": {
+          "mode": "rgb",
+          "alpha": 0.7,
+          "grid": [
+            8,
+            8
+          ],
+          "clip_limit": 2,
+          "CLAHE_domain": "CIELAB L, 8bit Pillow/LittleCMS conversion",
+          "algorithm": "project white-box CLAHE variant, not OpenCV exact reproduction",
+          "randomness": "none"
+        },
+        "input": "data/输入图片示例.jpg",
+        "identities": [
+          {
+            "reference": "data/maxx-gong-PTm1X8NQrQk-unsplash.jpg",
+            "reference_sha256": "06f1c34ea39d8a706b9acc4d7bb45d5a3b998085f8b7d916696fcbebd25502ba"
+          },
+          {
+            "reference": "data/ryuta-AoIXSTI9yT8-unsplash.jpg",
+            "reference_sha256": "f0097e335fa0852098f7a436e8f26662954e7a092467453501c7794795bd52cb"
+          },
+          {
+            "reference": "data/seungji-ryu-DNS6LsNWlB0-unsplash.jpg",
+            "reference_sha256": "dd03f3c3c18900ef18b49a67110b555308c3ca99a20ac585f0192fc2a767af91"
+          },
+          {
+            "reference": "data/photo-1619220680786-eca52226b87f.avif",
+            "reference_sha256": "20ac232d240ab83b055cca149143a8cc9645ac5ee7e964258e06fd186cc9e0b6"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "F08",
+    "title": "局部HM纹理失败",
+    "file": "figures/F08-overview.png",
+    "experiment": "e02",
+    "original_path": "outputs/e02-local-hm-20261213-01/marina/overview.png",
+    "original_sha256": "511f46efb4f4c4ad2f4322705793b0543a04b0cacf542311f3c50ad6fb689ba3",
+    "file_sha256": "511f46efb4f4c4ad2f4322705793b0543a04b0cacf542311f3c50ad6fb689ba3",
+    "inputs_references": "Marina暖窗人像；KIRINOMA1/4/10",
+    "parameters": "4×4块；β0/.25/1；α.7；右下角排除",
+    "selection_reason": "强局部放大暗墙颗粒；低β较克制",
+    "research_question": "强局部放大暗墙颗粒；低β较克制",
+    "limitations": "该输入本已有强调色",
+    "operation": "byte-identical copy",
+    "context": [
+      {
+        "run": "outputs/e02-local-hm-20261213-01/run.json",
+        "config": {
+          "alpha": 0.7,
+          "grid": [
+            4,
+            4
+          ],
+          "beta": [
+            0,
+            0.25,
+            1
+          ],
+          "mask": [
+            0.7,
+            0.92,
+            1.0,
+            1.0
+          ],
+          "space": "encoded sRGB",
+          "CLAHE": false,
+          "reference_target": "masked GLOBAL distribution shared by each SOURCE tile",
+          "randomness": "none"
+        }
+      },
+      {
+        "run": "outputs/e02-local-hm-20261213-01/run.json",
+        "sha256": "dec74e0d6a8e921b682bd6876dc4ea6b3dcb49c3a1858acac2c9bd61f256f286",
+        "config": {
+          "alpha": 0.7,
+          "grid": [
+            4,
+            4
+          ],
+          "beta": [
+            0,
+            0.25,
+            1
+          ],
+          "mask": [
+            0.7,
+            0.92,
+            1.0,
+            1.0
+          ],
+          "space": "encoded sRGB",
+          "CLAHE": false,
+          "reference_target": "masked GLOBAL distribution shared by each SOURCE tile",
+          "randomness": "none"
+        },
+        "identities": [
+          {
+            "case": "marcus",
+            "input": {
+              "id": "29457534",
+              "file": "data/inputs/pexels-marcus-queiroga-silva-86421404-29457534.jpg",
+              "role": "input",
+              "kind": "photo",
+              "author": "Marcus Queiroga Silva",
+              "source_url": "https://www.pexels.com/photo/woman-enjoying-coffee-through-cafe-window-29457534/",
+              "download_url": "https://images.pexels.com/photos/29457534/pexels-photo-29457534.jpeg?cs=srgb&dl=pexels-marcus-queiroga-silva-86421404-29457534.jpg&fm=jpg",
+              "license": "Pexels License https://www.pexels.com/license/",
+              "checked_on": "2026-12-13",
+              "sha256": "3a03221724a3541e5bd5273458e4400cb9bbfa502d2879d5353b7f94fc217cec",
+              "original_size": [
+                4389,
+                6583
+              ],
+              "mode": "RGB",
+              "modification": "none; downloaded bytes preserved",
+              "selection": "user selected first two candidates; last two rejected"
+            },
+            "reference_id": 1,
+            "reference": "data/KIRINOMA/微信图片_20261213181254_105_34.jpg",
+            "reference_sha256": "1fc8422caf83737ec7dc48aed33db4b930177975b7cf9065e4d45725fd6ffe6b"
+          },
+          {
+            "case": "marcus",
+            "input": {
+              "id": "29457534",
+              "file": "data/inputs/pexels-marcus-queiroga-silva-86421404-29457534.jpg",
+              "role": "input",
+              "kind": "photo",
+              "author": "Marcus Queiroga Silva",
+              "source_url": "https://www.pexels.com/photo/woman-enjoying-coffee-through-cafe-window-29457534/",
+              "download_url": "https://images.pexels.com/photos/29457534/pexels-photo-29457534.jpeg?cs=srgb&dl=pexels-marcus-queiroga-silva-86421404-29457534.jpg&fm=jpg",
+              "license": "Pexels License https://www.pexels.com/license/",
+              "checked_on": "2026-12-13",
+              "sha256": "3a03221724a3541e5bd5273458e4400cb9bbfa502d2879d5353b7f94fc217cec",
+              "original_size": [
+                4389,
+                6583
+              ],
+              "mode": "RGB",
+              "modification": "none; downloaded bytes preserved",
+              "selection": "user selected first two candidates; last two rejected"
+            },
+            "reference_id": 4,
+            "reference": "data/KIRINOMA/微信图片_20261213181256_108_34.jpg",
+            "reference_sha256": "f9e0beb514b6a571061d8743992e1a8038f5c377b19f12544807b146d107d423"
+          },
+          {
+            "case": "marcus",
+            "input": {
+              "id": "29457534",
+              "file": "data/inputs/pexels-marcus-queiroga-silva-86421404-29457534.jpg",
+              "role": "input",
+              "kind": "photo",
+              "author": "Marcus Queiroga Silva",
+              "source_url": "https://www.pexels.com/photo/woman-enjoying-coffee-through-cafe-window-29457534/",
+              "download_url": "https://images.pexels.com/photos/29457534/pexels-photo-29457534.jpeg?cs=srgb&dl=pexels-marcus-queiroga-silva-86421404-29457534.jpg&fm=jpg",
+              "license": "Pexels License https://www.pexels.com/license/",
+              "checked_on": "2026-12-13",
+              "sha256": "3a03221724a3541e5bd5273458e4400cb9bbfa502d2879d5353b7f94fc217cec",
+              "original_size": [
+                4389,
+                6583
+              ],
+              "mode": "RGB",
+              "modification": "none; downloaded bytes preserved",
+              "selection": "user selected first two candidates; last two rejected"
+            },
+            "reference_id": 10,
+            "reference": "data/KIRINOMA/微信图片_20261213181303_114_34.jpg",
+            "reference_sha256": "8a2268c52a53e14aa64781ccb03644c34d88f115fe6deab91c0ae9db5c2666ba"
+          },
+          {
+            "case": "marina",
+            "input": {
+              "id": "34802321",
+              "file": "data/inputs/pexels-marina-grechko-701637593-34802321.jpg",
+              "role": "input",
+              "kind": "photo",
+              "author": "Marina Grechko",
+              "source_url": "https://www.pexels.com/photo/warm-portrait-of-a-woman-in-cozy-cafe-setting-34802321/",
+              "download_url": "https://images.pexels.com/photos/34802321/pexels-photo-34802321.jpeg?cs=srgb&dl=pexels-marina-grechko-701637593-34802321.jpg&fm=jpg",
+              "license": "Pexels License https://www.pexels.com/license/",
+              "checked_on": "2026-12-13",
+              "sha256": "9799cf71ccd96358632f4cb0bdb6a05280d0be4b57bc1a3612ba78149d968d9c",
+              "original_size": [
+                4000,
+                6000
+              ],
+              "mode": "RGB",
+              "modification": "none; downloaded bytes preserved",
+              "selection": "user selected first two candidates; last two rejected"
+            },
+            "reference_id": 1,
+            "reference": "data/KIRINOMA/微信图片_20261213181254_105_34.jpg",
+            "reference_sha256": "1fc8422caf83737ec7dc48aed33db4b930177975b7cf9065e4d45725fd6ffe6b"
+          },
+          {
+            "case": "marina",
+            "input": {
+              "id": "34802321",
+              "file": "data/inputs/pexels-marina-grechko-701637593-34802321.jpg",
+              "role": "input",
+              "kind": "photo",
+              "author": "Marina Grechko",
+              "source_url": "https://www.pexels.com/photo/warm-portrait-of-a-woman-in-cozy-cafe-setting-34802321/",
+              "download_url": "https://images.pexels.com/photos/34802321/pexels-photo-34802321.jpeg?cs=srgb&dl=pexels-marina-grechko-701637593-34802321.jpg&fm=jpg",
+              "license": "Pexels License https://www.pexels.com/license/",
+              "checked_on": "2026-12-13",
+              "sha256": "9799cf71ccd96358632f4cb0bdb6a05280d0be4b57bc1a3612ba78149d968d9c",
+              "original_size": [
+                4000,
+                6000
+              ],
+              "mode": "RGB",
+              "modification": "none; downloaded bytes preserved",
+              "selection": "user selected first two candidates; last two rejected"
+            },
+            "reference_id": 4,
+            "reference": "data/KIRINOMA/微信图片_20261213181256_108_34.jpg",
+            "reference_sha256": "f9e0beb514b6a571061d8743992e1a8038f5c377b19f12544807b146d107d423"
+          },
+          {
+            "case": "marina",
+            "input": {
+              "id": "34802321",
+              "file": "data/inputs/pexels-marina-grechko-701637593-34802321.jpg",
+              "role": "input",
+              "kind": "photo",
+              "author": "Marina Grechko",
+              "source_url": "https://www.pexels.com/photo/warm-portrait-of-a-woman-in-cozy-cafe-setting-34802321/",
+              "download_url": "https://images.pexels.com/photos/34802321/pexels-photo-34802321.jpeg?cs=srgb&dl=pexels-marina-grechko-701637593-34802321.jpg&fm=jpg",
+              "license": "Pexels License https://www.pexels.com/license/",
+              "checked_on": "2026-12-13",
+              "sha256": "9799cf71ccd96358632f4cb0bdb6a05280d0be4b57bc1a3612ba78149d968d9c",
+              "original_size": [
+                4000,
+                6000
+              ],
+              "mode": "RGB",
+              "modification": "none; downloaded bytes preserved",
+              "selection": "user selected first two candidates; last two rejected"
+            },
+            "reference_id": 10,
+            "reference": "data/KIRINOMA/微信图片_20261213181303_114_34.jpg",
+            "reference_sha256": "8a2268c52a53e14aa64781ccb03644c34d88f115fe6deab91c0ae9db5c2666ba"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "F09",
+    "title": "当前窗景强度变化",
+    "file": "figures/F09-comparison.png",
+    "experiment": "e02",
+    "original_path": "outputs/e02-window-kirinoma-20261213-01/coffee/ref-04/comparison.png",
+    "original_sha256": "3d8b876517554106779d6298499e3d63b1bd9c3a54b9ccd0d5c84f1a13784d4c",
+    "file_sha256": "3d8b876517554106779d6298499e3d63b1bd9c3a54b9ccd0d5c84f1a13784d4c",
+    "inputs_references": "coffee 40108253；KIRINOMA04",
+    "parameters": "RGB-HM；α0/.35/.7/1；右下角排除",
+    "selection_reason": "观察同图同参考强度；参考含橙色沙发",
+    "research_question": "观察同图同参考强度；参考含橙色沙发",
+    "limitations": "沙发影响尚无排除对照；虚化来自原图",
+    "operation": "byte-identical copy",
+    "context": [
+      {
+        "run": "outputs/e02-window-kirinoma-20261213-01/coffee/ref-04/run.json",
+        "config": {
+          "reference_sampling": {
+            "normalized_boxes": [
+              [
+                0.7,
+                0.92,
+                1.0,
+                1.0
+              ]
+            ],
+            "pixel_boxes_exclusive_end": [
+              [
+                419,
+                736,
+                599,
+                800
+              ]
+            ],
+            "included_pixels": 467680,
+            "excluded_pixels": 11520,
+            "excluded_fraction": 0.02404006677796322,
+            "policy": "binary 255 included/0 excluded; normalized working image after resize; no pixel replacement"
+          },
+          "mode": "rgb",
+          "grayscale_conversion": null,
+          "alphas": [
+            0,
+            0.35,
+            0.7,
+            1
+          ],
+          "max_edge": 800,
+          "space": "encoded sRGB",
+          "levels": 256,
+          "quantile": "E01 exact lower quantile",
+          "rounding": "clip then half-even",
+          "randomness": "none"
+        },
+        "provenance": {
+          "input": {
+            "id": "40108253",
+            "case": "coffee",
+            "file": "data/inputs/pexels-manolyaizgigezgin-40108253.jpg",
+            "role": "input",
+            "kind": "photo",
+            "author": "Manolya İzgi Gezgin",
+            "source_url": "https://www.pexels.com/photo/cozy-coffee-cup-on-table-by-rainy-window-40108253/",
+            "download_url": "https://images.pexels.com/photos/40108253/pexels-photo-40108253.jpeg?cs=srgb&dl=pexels-manolyaizgigezgin-40108253.jpg&fm=jpg",
+            "license": "Pexels License https://www.pexels.com/license/",
+            "checked_on": "2026-12-13",
+            "sha256": "7014b6f53f03e740002215514644c83697bf455393ce4e04c951123d466ca6ff",
+            "original_size": [
+              6240,
+              4160
+            ],
+            "mode": "RGB",
+            "modification": "none; downloaded bytes preserved",
+            "selection": "user selected candidate 1 and 3; candidate 2 rejected"
+          },
+          "reference": {
+            "kind": "local_asset",
+            "description": "微信图片_20261213181256_108_34.jpg",
+            "source_status": "User attributes collection to KIRINOMA, Xiaohongshu; original page/authorship not independently verified",
+            "license_status": "unverified; local experiment only, watermark preserved"
+          }
+        },
+        "input": {
+          "path": "data/inputs/pexels-manolyaizgigezgin-40108253.jpg",
+          "sha256": "7014b6f53f03e740002215514644c83697bf455393ce4e04c951123d466ca6ff",
+          "original_size": [
+            6240,
+            4160
+          ],
+          "original_mode": "RGB",
+          "exif_orientation": 1,
+          "max_edge": 800,
+          "color_policy": "no ICC; assumed sRGB",
+          "oriented_size": [
+            6240,
+            4160
+          ],
+          "working_size": [
+            800,
+            533
+          ],
+          "resampling": "LANCZOS; preserve aspect ratio; no upscaling"
+        },
+        "reference": {
+          "path": "data/KIRINOMA/微信图片_20261213181256_108_34.jpg",
+          "sha256": "f9e0beb514b6a571061d8743992e1a8038f5c377b19f12544807b146d107d423",
+          "original_size": [
+            872,
+            1164
+          ],
+          "original_mode": "RGB",
+          "exif_orientation": null,
+          "max_edge": 800,
+          "color_policy": "no ICC; assumed sRGB",
+          "oriented_size": [
+            872,
+            1164
+          ],
+          "working_size": [
+            599,
+            800
+          ],
+          "resampling": "LANCZOS; preserve aspect ratio; no upscaling"
+        }
+      },
+      {
+        "run": "outputs/e02-window-kirinoma-20261213-01/coffee/ref-04/run.json",
+        "sha256": "f21d6727c2cf90afcbcbae8b9b72cebaceb04a7e048299d73363cd4973eff24a",
+        "config": {
+          "reference_sampling": {
+            "normalized_boxes": [
+              [
+                0.7,
+                0.92,
+                1.0,
+                1.0
+              ]
+            ],
+            "pixel_boxes_exclusive_end": [
+              [
+                419,
+                736,
+                599,
+                800
+              ]
+            ],
+            "included_pixels": 467680,
+            "excluded_pixels": 11520,
+            "excluded_fraction": 0.02404006677796322,
+            "policy": "binary 255 included/0 excluded; normalized working image after resize; no pixel replacement"
+          },
+          "mode": "rgb",
+          "grayscale_conversion": null,
+          "alphas": [
+            0,
+            0.35,
+            0.7,
+            1
+          ],
+          "max_edge": 800,
+          "space": "encoded sRGB",
+          "levels": 256,
+          "quantile": "E01 exact lower quantile",
+          "rounding": "clip then half-even",
+          "randomness": "none"
+        },
+        "input": {
+          "path": "data/inputs/pexels-manolyaizgigezgin-40108253.jpg",
+          "sha256": "7014b6f53f03e740002215514644c83697bf455393ce4e04c951123d466ca6ff",
+          "original_size": [
+            6240,
+            4160
+          ],
+          "original_mode": "RGB",
+          "exif_orientation": 1,
+          "max_edge": 800,
+          "color_policy": "no ICC; assumed sRGB",
+          "oriented_size": [
+            6240,
+            4160
+          ],
+          "working_size": [
+            800,
+            533
+          ],
+          "resampling": "LANCZOS; preserve aspect ratio; no upscaling"
+        },
+        "reference": {
+          "path": "data/KIRINOMA/微信图片_20261213181256_108_34.jpg",
+          "sha256": "f9e0beb514b6a571061d8743992e1a8038f5c377b19f12544807b146d107d423",
+          "original_size": [
+            872,
+            1164
+          ],
+          "original_mode": "RGB",
+          "exif_orientation": null,
+          "max_edge": 800,
+          "color_policy": "no ICC; assumed sRGB",
+          "oriented_size": [
+            872,
+            1164
+          ],
+          "working_size": [
+            599,
+            800
+          ],
+          "resampling": "LANCZOS; preserve aspect ratio; no upscaling"
+        },
+        "provenance": {
+          "input": {
+            "id": "40108253",
+            "case": "coffee",
+            "file": "data/inputs/pexels-manolyaizgigezgin-40108253.jpg",
+            "role": "input",
+            "kind": "photo",
+            "author": "Manolya İzgi Gezgin",
+            "source_url": "https://www.pexels.com/photo/cozy-coffee-cup-on-table-by-rainy-window-40108253/",
+            "download_url": "https://images.pexels.com/photos/40108253/pexels-photo-40108253.jpeg?cs=srgb&dl=pexels-manolyaizgigezgin-40108253.jpg&fm=jpg",
+            "license": "Pexels License https://www.pexels.com/license/",
+            "checked_on": "2026-12-13",
+            "sha256": "7014b6f53f03e740002215514644c83697bf455393ce4e04c951123d466ca6ff",
+            "original_size": [
+              6240,
+              4160
+            ],
+            "mode": "RGB",
+            "modification": "none; downloaded bytes preserved",
+            "selection": "user selected candidate 1 and 3; candidate 2 rejected"
+          },
+          "reference": {
+            "kind": "local_asset",
+            "description": "微信图片_20261213181256_108_34.jpg",
+            "source_status": "User attributes collection to KIRINOMA, Xiaohongshu; original page/authorship not independently verified",
+            "license_status": "unverified; local experiment only, watermark preserved"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "F10",
+    "title": "低阶颜色迁移横向比较",
+    "file": "figures/F10-comparison.png",
+    "experiment": "e03",
+    "original_path": "outputs/e03-20261213-02/coffee/ref-04/comparison.png",
+    "original_sha256": "d4e45758ee405c0f20c48b82e11572f3ce348ceabe7f192480a261823d60d50b",
+    "file_sha256": "d4e45758ee405c0f20c48b82e11572f3ce348ceabe7f192480a261823d60d50b",
+    "inputs_references": "coffee；KIRINOMA04",
+    "parameters": "RGB/Lab-HM、L-only/ab-only、Reinhard、MKL；α.7",
+    "selection_reason": "坐标选择与跨通道统计的影响",
+    "research_question": "坐标选择与跨通道统计的影响",
+    "limitations": "不是风格排名；相同掩膜/800px",
+    "operation": "byte-identical copy",
+    "context": [
+      {
+        "photo": {
+          "id": "40108253",
+          "case": "coffee",
+          "file": "data/inputs/pexels-manolyaizgigezgin-40108253.jpg",
+          "role": "input",
+          "kind": "photo",
+          "author": "Manolya İzgi Gezgin",
+          "source_url": "https://www.pexels.com/photo/cozy-coffee-cup-on-table-by-rainy-window-40108253/",
+          "download_url": "https://images.pexels.com/photos/40108253/pexels-photo-40108253.jpeg?cs=srgb&dl=pexels-manolyaizgigezgin-40108253.jpg&fm=jpg",
+          "license": "Pexels License https://www.pexels.com/license/",
+          "checked_on": "2026-12-13",
+          "sha256": "7014b6f53f03e740002215514644c83697bf455393ce4e04c951123d466ca6ff",
+          "original_size": [
+            6240,
+            4160
+          ],
+          "mode": "RGB",
+          "modification": "none; downloaded bytes preserved",
+          "selection": "user selected candidate 1 and 3; candidate 2 rejected"
+        },
+        "input_sha256": "7014b6f53f03e740002215514644c83697bf455393ce4e04c951123d466ca6ff",
+        "source_processing": {
+          "original_size": [
+            6240,
+            4160
+          ],
+          "original_mode": "RGB",
+          "exif_orientation": 1,
+          "max_edge": 800,
+          "color_policy": "no ICC; assumed sRGB",
+          "oriented_size": [
+            6240,
+            4160
+          ],
+          "working_size": [
+            800,
+            533
+          ],
+          "resampling": "LANCZOS; preserve aspect ratio; no upscaling"
+        },
+        "reference_index": 4,
+        "reference": "data/KIRINOMA/微信图片_20261213181256_108_34.jpg",
+        "reference_sha256": "f9e0beb514b6a571061d8743992e1a8038f5c377b19f12544807b146d107d423",
+        "reference_processing": {
+          "original_size": [
+            872,
+            1164
+          ],
+          "original_mode": "RGB",
+          "exif_orientation": null,
+          "max_edge": 800,
+          "color_policy": "no ICC; assumed sRGB",
+          "oriented_size": [
+            872,
+            1164
+          ],
+          "working_size": [
+            599,
+            800
+          ],
+          "resampling": "LANCZOS; preserve aspect ratio; no upscaling"
+        },
+        "mask": {
+          "normalized_boxes": [
+            [
+              0.7,
+              0.92,
+              1.0,
+              1.0
+            ]
+          ],
+          "pixel_boxes_exclusive_end": [
+            [
+              419,
+              736,
+              599,
+              800
+            ]
+          ],
+          "included_pixels": 467680,
+          "excluded_pixels": 11520,
+          "excluded_fraction": 0.02404006677796322,
+          "policy": "binary 255 included/0 excluded; normalized working image after resize; no pixel replacement"
+        }
+      }
+    ]
+  },
+  {
+    "id": "F11",
+    "title": "自然场景的低阶统计迁移",
+    "file": "figures/F11-comparison.png",
+    "experiment": "e03",
+    "original_path": "outputs/e03-20261213-02/river/ref-04/comparison.png",
+    "original_sha256": "af2c0083c3df2a05e69f1bafbc35bd0b750c1792ec50da124aeb84d257bef6bc",
+    "file_sha256": "af2c0083c3df2a05e69f1bafbc35bd0b750c1792ec50da124aeb84d257bef6bc",
+    "inputs_references": "river；KIRINOMA04",
+    "parameters": "同F10，α.7",
+    "selection_reason": "植被颜色变化与参考内容混合",
+    "research_question": "植被颜色变化与参考内容混合",
+    "limitations": "暖化不是自动错误，不能断言复古成功",
+    "operation": "byte-identical copy",
+    "context": [
+      {
+        "photo": {
+          "case": "river",
+          "file": "data/inputs/输入图片示例.jpg",
+          "source": "data/README.md; user supplied; license unverified"
+        },
+        "input_sha256": "a28801fb6ae800f4362601bf3d283d65dfb8b929a8418700cdbe1906bdd5b592",
+        "source_processing": {
+          "original_size": [
+            3051,
+            5423
+          ],
+          "original_mode": "RGB",
+          "exif_orientation": null,
+          "max_edge": 800,
+          "color_policy": "embedded ICC converted to sRGB",
+          "oriented_size": [
+            3051,
+            5423
+          ],
+          "working_size": [
+            450,
+            800
+          ],
+          "resampling": "LANCZOS; preserve aspect ratio; no upscaling"
+        },
+        "reference_index": 4,
+        "reference": "data/KIRINOMA/微信图片_20261213181256_108_34.jpg",
+        "reference_sha256": "f9e0beb514b6a571061d8743992e1a8038f5c377b19f12544807b146d107d423",
+        "reference_processing": {
+          "original_size": [
+            872,
+            1164
+          ],
+          "original_mode": "RGB",
+          "exif_orientation": null,
+          "max_edge": 800,
+          "color_policy": "no ICC; assumed sRGB",
+          "oriented_size": [
+            872,
+            1164
+          ],
+          "working_size": [
+            599,
+            800
+          ],
+          "resampling": "LANCZOS; preserve aspect ratio; no upscaling"
+        },
+        "mask": {
+          "normalized_boxes": [
+            [
+              0.7,
+              0.92,
+              1.0,
+              1.0
+            ]
+          ],
+          "pixel_boxes_exclusive_end": [
+            [
+              419,
+              736,
+              599,
+              800
+            ]
+          ],
+          "included_pixels": 467680,
+          "excluded_pixels": 11520,
+          "excluded_fraction": 0.02404006677796322,
+          "policy": "binary 255 included/0 excluded; normalized working image after resize; no pixel replacement"
+        }
+      }
+    ]
+  },
+  {
+    "id": "F12",
+    "title": "跨阶段核心方法对照",
+    "file": "figures/F12-overview-ref04.png",
+    "experiment": "cross",
+    "original_path": "outputs/color-research-review-20261213-01/overview-ref04.png",
+    "original_sha256": "cd4077cc20d4cdd5ce30664c878c431352ea30bd4d1abe83b4af67af2fd804b5",
+    "file_sha256": "cd4077cc20d4cdd5ce30664c878c431352ea30bd4d1abe83b4af67af2fd804b5",
+    "inputs_references": "coffee/chair/river；固定KIRINOMA04",
+    "parameters": "RGB-HM、MKL、RGB-IDT50、EMD、SW-LUT及双正则；α.7",
+    "selection_reason": "同参考展示方法差异",
+    "research_question": "同参考展示方法差异",
+    "limitations": "展示选择非统计优胜筛选；无新处理",
+    "operation": "byte-identical copy",
+    "context": [
+      {
+        "stage_run": "outputs/e03-20261213-02/run.json"
+      },
+      {
+        "stage_run": "outputs/e04-20261213-01/run.json"
+      },
+      {
+        "stage_run": "outputs/e05-20261213-01/run.json"
+      },
+      {
+        "stage_run": "outputs/e06-20261213-01/run.json"
+      },
+      {
+        "stage_run": "outputs/e07-20261213-01/run.json"
+      }
+    ]
+  },
+  {
+    "id": "F13",
+    "title": "IDT迭代全图",
+    "file": "figures/F13-comparison.png",
+    "experiment": "e04",
+    "original_path": "outputs/e04-20261213-01/coffee/ref-01/comparison.png",
+    "original_sha256": "f4f473d68e02a71417b6d55468e212b13644d04b977a144ca42ccd561d657eed",
+    "file_sha256": "f4f473d68e02a71417b6d55468e212b13644d04b977a144ca42ccd561d657eed",
+    "inputs_references": "coffee；KIRINOMA01",
+    "parameters": "RGB/Lab-IDT 1/5/10/20/50；η1；seed42；α.7",
+    "selection_reason": "对比迭代/空间及RGB-HM基线",
+    "research_question": "对比迭代/空间及RGB-HM基线",
+    "limitations": "拟合各≤4096色；非全量精确PDF迁移",
+    "operation": "byte-identical copy",
+    "context": [
+      {
+        "photo": {
+          "id": "40108253",
+          "case": "coffee",
+          "file": "data/inputs/pexels-manolyaizgigezgin-40108253.jpg",
+          "role": "input",
+          "kind": "photo",
+          "author": "Manolya İzgi Gezgin",
+          "source_url": "https://www.pexels.com/photo/cozy-coffee-cup-on-table-by-rainy-window-40108253/",
+          "download_url": "https://images.pexels.com/photos/40108253/pexels-photo-40108253.jpeg?cs=srgb&dl=pexels-manolyaizgigezgin-40108253.jpg&fm=jpg",
+          "license": "Pexels License https://www.pexels.com/license/",
+          "checked_on": "2026-12-13",
+          "sha256": "7014b6f53f03e740002215514644c83697bf455393ce4e04c951123d466ca6ff",
+          "original_size": [
+            6240,
+            4160
+          ],
+          "mode": "RGB",
+          "modification": "none; downloaded bytes preserved",
+          "selection": "user selected candidate 1 and 3; candidate 2 rejected"
+        },
+        "input_sha256": "7014b6f53f03e740002215514644c83697bf455393ce4e04c951123d466ca6ff",
+        "source_processing": {
+          "original_size": [
+            6240,
+            4160
+          ],
+          "original_mode": "RGB",
+          "exif_orientation": 1,
+          "max_edge": 800,
+          "color_policy": "no ICC; assumed sRGB",
+          "oriented_size": [
+            6240,
+            4160
+          ],
+          "working_size": [
+            800,
+            533
+          ],
+          "resampling": "LANCZOS; preserve aspect ratio; no upscaling"
+        },
+        "reference_index": 1,
+        "reference": "data/KIRINOMA/微信图片_20261213181254_105_34.jpg",
+        "reference_sha256": "1fc8422caf83737ec7dc48aed33db4b930177975b7cf9065e4d45725fd6ffe6b",
+        "reference_processing": {
+          "original_size": [
+            1170,
+            1560
+          ],
+          "original_mode": "RGB",
+          "exif_orientation": null,
+          "max_edge": 800,
+          "color_policy": "no ICC; assumed sRGB",
+          "oriented_size": [
+            1170,
+            1560
+          ],
+          "working_size": [
+            600,
+            800
+          ],
+          "resampling": "LANCZOS; preserve aspect ratio; no upscaling"
+        },
+        "mask": {
+          "normalized_boxes": [
+            [
+              0.7,
+              0.92,
+              1.0,
+              1.0
+            ]
+          ],
+          "pixel_boxes_exclusive_end": [
+            [
+              420,
+              736,
+              600,
+              800
+            ]
+          ],
+          "included_pixels": 468480,
+          "excluded_pixels": 11520,
+          "excluded_fraction": 0.02400000000000002,
+          "policy": "binary 255 included/0 excluded; normalized working image after resize; no pixel replacement"
+        }
+      }
+    ]
+  },
+  {
+    "id": "F14",
+    "title": "IDT暗部颗粒",
+    "file": "figures/F14-crops.png",
+    "experiment": "e04",
+    "original_path": "outputs/e04-20261213-01/coffee/ref-04/crops.png",
+    "original_sha256": "50f9c16eded5d0a1bd0e909e0dbd62274c36e1a8bd0162cd5107a95b30d20823",
+    "file_sha256": "50f9c16eded5d0a1bd0e909e0dbd62274c36e1a8bd0162cd5107a95b30d20823",
+    "inputs_references": "coffee中心原尺寸裁切；KIRINOMA04",
+    "parameters": "同F13，参考换04",
+    "selection_reason": "Lab-IDT红黑颗粒未随50次消失",
+    "research_question": "Lab-IDT红黑颗粒未随50次消失",
+    "limitations": "裁切只代表该区域；颜色偏移非唯一问题",
+    "operation": "byte-identical copy",
+    "context": [
+      {
+        "photo": {
+          "id": "40108253",
+          "case": "coffee",
+          "file": "data/inputs/pexels-manolyaizgigezgin-40108253.jpg",
+          "role": "input",
+          "kind": "photo",
+          "author": "Manolya İzgi Gezgin",
+          "source_url": "https://www.pexels.com/photo/cozy-coffee-cup-on-table-by-rainy-window-40108253/",
+          "download_url": "https://images.pexels.com/photos/40108253/pexels-photo-40108253.jpeg?cs=srgb&dl=pexels-manolyaizgigezgin-40108253.jpg&fm=jpg",
+          "license": "Pexels License https://www.pexels.com/license/",
+          "checked_on": "2026-12-13",
+          "sha256": "7014b6f53f03e740002215514644c83697bf455393ce4e04c951123d466ca6ff",
+          "original_size": [
+            6240,
+            4160
+          ],
+          "mode": "RGB",
+          "modification": "none; downloaded bytes preserved",
+          "selection": "user selected candidate 1 and 3; candidate 2 rejected"
+        },
+        "input_sha256": "7014b6f53f03e740002215514644c83697bf455393ce4e04c951123d466ca6ff",
+        "source_processing": {
+          "original_size": [
+            6240,
+            4160
+          ],
+          "original_mode": "RGB",
+          "exif_orientation": 1,
+          "max_edge": 800,
+          "color_policy": "no ICC; assumed sRGB",
+          "oriented_size": [
+            6240,
+            4160
+          ],
+          "working_size": [
+            800,
+            533
+          ],
+          "resampling": "LANCZOS; preserve aspect ratio; no upscaling"
+        },
+        "reference_index": 4,
+        "reference": "data/KIRINOMA/微信图片_20261213181256_108_34.jpg",
+        "reference_sha256": "f9e0beb514b6a571061d8743992e1a8038f5c377b19f12544807b146d107d423",
+        "reference_processing": {
+          "original_size": [
+            872,
+            1164
+          ],
+          "original_mode": "RGB",
+          "exif_orientation": null,
+          "max_edge": 800,
+          "color_policy": "no ICC; assumed sRGB",
+          "oriented_size": [
+            872,
+            1164
+          ],
+          "working_size": [
+            599,
+            800
+          ],
+          "resampling": "LANCZOS; preserve aspect ratio; no upscaling"
+        },
+        "mask": {
+          "normalized_boxes": [
+            [
+              0.7,
+              0.92,
+              1.0,
+              1.0
+            ]
+          ],
+          "pixel_boxes_exclusive_end": [
+            [
+              419,
+              736,
+              599,
+              800
+            ]
+          ],
+          "included_pixels": 467680,
+          "excluded_pixels": 11520,
+          "excluded_fraction": 0.02404006677796322,
+          "policy": "binary 255 included/0 excluded; normalized working image after resize; no pixel replacement"
+        }
+      }
+    ]
+  },
+  {
+    "id": "F15",
+    "title": "IDT另一场景的结构保持",
+    "file": "figures/F15-crops.png",
+    "experiment": "e04",
+    "original_path": "outputs/e04-20261213-01/chair/ref-10/crops.png",
+    "original_sha256": "f41f8082e56d021aa75ec9c81f7961f576f6c375d56634899f393ee570080e9e",
+    "file_sha256": "f41f8082e56d021aa75ec9c81f7961f576f6c375d56634899f393ee570080e9e",
+    "inputs_references": "chair 20432040窗外裁切；KIRINOMA10",
+    "parameters": "同F13，α.7",
+    "selection_reason": "窗格可辨认，迭代改变植被颜色",
+    "research_question": "窗格可辨认，迭代改变植被颜色",
+    "limitations": "保留结构不等于审美成功",
+    "operation": "byte-identical copy",
+    "context": [
+      {
+        "photo": {
+          "id": "20432040",
+          "case": "chair",
+          "file": "data/inputs/pexels-mdadilahnaf-20432040.jpg",
+          "role": "input",
+          "kind": "photo",
+          "author": "Adil Ahnaf",
+          "source_url": "https://www.pexels.com/photo/a-chair-sits-in-front-of-a-window-in-a-room-20432040/",
+          "download_url": "https://images.pexels.com/photos/20432040/pexels-photo-20432040.jpeg?cs=srgb&dl=pexels-mdadilahnaf-20432040.jpg&fm=jpg",
+          "license": "Pexels License https://www.pexels.com/license/",
+          "checked_on": "2026-12-13",
+          "sha256": "dbed64ba1a1b9e23ba3332545705fbfeeaef5ac07138b0d6dd7b265c6f8a1f91",
+          "original_size": [
+            4208,
+            3120
+          ],
+          "mode": "RGB",
+          "modification": "none; downloaded bytes preserved",
+          "selection": "user selected candidate 1 and 3; candidate 2 rejected"
+        },
+        "input_sha256": "dbed64ba1a1b9e23ba3332545705fbfeeaef5ac07138b0d6dd7b265c6f8a1f91",
+        "source_processing": {
+          "original_size": [
+            4208,
+            3120
+          ],
+          "original_mode": "RGB",
+          "exif_orientation": 1,
+          "max_edge": 800,
+          "color_policy": "no ICC; assumed sRGB",
+          "oriented_size": [
+            4208,
+            3120
+          ],
+          "working_size": [
+            800,
+            593
+          ],
+          "resampling": "LANCZOS; preserve aspect ratio; no upscaling"
+        },
+        "reference_index": 10,
+        "reference": "data/KIRINOMA/微信图片_20261213181303_114_34.jpg",
+        "reference_sha256": "8a2268c52a53e14aa64781ccb03644c34d88f115fe6deab91c0ae9db5c2666ba",
+        "reference_processing": {
+          "original_size": [
+            876,
+            1170
+          ],
+          "original_mode": "RGB",
+          "exif_orientation": null,
+          "max_edge": 800,
+          "color_policy": "no ICC; assumed sRGB",
+          "oriented_size": [
+            876,
+            1170
+          ],
+          "working_size": [
+            599,
+            800
+          ],
+          "resampling": "LANCZOS; preserve aspect ratio; no upscaling"
+        },
+        "mask": {
+          "normalized_boxes": [
+            [
+              0.7,
+              0.92,
+              1.0,
+              1.0
+            ]
+          ],
+          "pixel_boxes_exclusive_end": [
+            [
+              419,
+              736,
+              599,
+              800
+            ]
+          ],
+          "included_pixels": 467680,
+          "excluded_pixels": 11520,
+          "excluded_fraction": 0.02404006677796322,
+          "policy": "binary 255 included/0 excluded; normalized working image after resize; no pixel replacement"
+        }
+      }
+    ]
+  },
+  {
+    "id": "F16",
+    "title": "OT离散计划与插值结果",
+    "file": "figures/F16-comparison.png",
+    "experiment": "e05",
+    "original_path": "outputs/e05-20261213-01/coffee/ref-04/comparison.png",
+    "original_sha256": "ae2f95d21547760a886aee1ef12118ad837c5bba6541f43e2a3826ccdc654391",
+    "file_sha256": "ae2f95d21547760a886aee1ef12118ad837c5bba6541f43e2a3826ccdc654391",
+    "inputs_references": "coffee；KIRINOMA04",
+    "parameters": "EMD/Sinkhorn RGB/Lab；K256；ε.02；4近邻位移；α.7",
+    "selection_reason": "EMD块面与Sinkhorn平滑取舍",
+    "research_question": "EMD块面与Sinkhorn平滑取舍",
+    "limitations": "计划残差小不等于全图分布精确",
+    "operation": "byte-identical copy",
+    "context": [
+      {
+        "photo": {
+          "id": "40108253",
+          "case": "coffee",
+          "file": "data/inputs/pexels-manolyaizgigezgin-40108253.jpg",
+          "role": "input",
+          "kind": "photo",
+          "author": "Manolya İzgi Gezgin",
+          "source_url": "https://www.pexels.com/photo/cozy-coffee-cup-on-table-by-rainy-window-40108253/",
+          "download_url": "https://images.pexels.com/photos/40108253/pexels-photo-40108253.jpeg?cs=srgb&dl=pexels-manolyaizgigezgin-40108253.jpg&fm=jpg",
+          "license": "Pexels License https://www.pexels.com/license/",
+          "checked_on": "2026-12-13",
+          "sha256": "7014b6f53f03e740002215514644c83697bf455393ce4e04c951123d466ca6ff",
+          "original_size": [
+            6240,
+            4160
+          ],
+          "mode": "RGB",
+          "modification": "none; downloaded bytes preserved",
+          "selection": "user selected candidate 1 and 3; candidate 2 rejected"
+        },
+        "input_sha256": "7014b6f53f03e740002215514644c83697bf455393ce4e04c951123d466ca6ff",
+        "source_processing": {
+          "original_size": [
+            6240,
+            4160
+          ],
+          "original_mode": "RGB",
+          "exif_orientation": 1,
+          "max_edge": 800,
+          "color_policy": "no ICC; assumed sRGB",
+          "oriented_size": [
+            6240,
+            4160
+          ],
+          "working_size": [
+            800,
+            533
+          ],
+          "resampling": "LANCZOS; preserve aspect ratio; no upscaling"
+        },
+        "reference_index": 4,
+        "reference": "data/KIRINOMA/微信图片_20261213181256_108_34.jpg",
+        "reference_sha256": "f9e0beb514b6a571061d8743992e1a8038f5c377b19f12544807b146d107d423",
+        "reference_processing": {
+          "original_size": [
+            872,
+            1164
+          ],
+          "original_mode": "RGB",
+          "exif_orientation": null,
+          "max_edge": 800,
+          "color_policy": "no ICC; assumed sRGB",
+          "oriented_size": [
+            872,
+            1164
+          ],
+          "working_size": [
+            599,
+            800
+          ],
+          "resampling": "LANCZOS; preserve aspect ratio; no upscaling"
+        },
+        "mask": {
+          "normalized_boxes": [
+            [
+              0.7,
+              0.92,
+              1.0,
+              1.0
+            ]
+          ],
+          "pixel_boxes_exclusive_end": [
+            [
+              419,
+              736,
+              599,
+              800
+            ]
+          ],
+          "included_pixels": 467680,
+          "excluded_pixels": 11520,
+          "excluded_fraction": 0.02404006677796322,
+          "policy": "binary 255 included/0 excluded; normalized working image after resize; no pixel replacement"
+        }
+      }
+    ]
+  },
+  {
+    "id": "F17",
+    "title": "SW-LUT窗面伪影",
+    "file": "figures/F17-comparison.png",
+    "experiment": "e06",
+    "original_path": "outputs/e06-20261213-01/coffee/ref-04/comparison.png",
+    "original_sha256": "c43728bccb751526ccb6f8de6ff4d213a7416864df7f3aa9bdcdf750bf14d900",
+    "file_sha256": "c43728bccb751526ccb6f8de6ff4d213a7416864df7f3aa9bdcdf750bf14d900",
+    "inputs_references": "coffee；KIRINOMA04",
+    "parameters": "仿射/9³LUT；1024色；32方向；100步；lr.01；α.7",
+    "selection_reason": "LUT红环与块面失败",
+    "research_question": "LUT红环与块面失败",
+    "limitations": "固定预算，不代表所有LUT必然失败",
+    "operation": "byte-identical copy",
+    "context": [
+      {
+        "photo": {
+          "id": "40108253",
+          "case": "coffee",
+          "file": "data/inputs/pexels-manolyaizgigezgin-40108253.jpg",
+          "role": "input",
+          "kind": "photo",
+          "author": "Manolya İzgi Gezgin",
+          "source_url": "https://www.pexels.com/photo/cozy-coffee-cup-on-table-by-rainy-window-40108253/",
+          "download_url": "https://images.pexels.com/photos/40108253/pexels-photo-40108253.jpeg?cs=srgb&dl=pexels-manolyaizgigezgin-40108253.jpg&fm=jpg",
+          "license": "Pexels License https://www.pexels.com/license/",
+          "checked_on": "2026-12-13",
+          "sha256": "7014b6f53f03e740002215514644c83697bf455393ce4e04c951123d466ca6ff",
+          "original_size": [
+            6240,
+            4160
+          ],
+          "mode": "RGB",
+          "modification": "none; downloaded bytes preserved",
+          "selection": "user selected candidate 1 and 3; candidate 2 rejected"
+        },
+        "input_sha256": "7014b6f53f03e740002215514644c83697bf455393ce4e04c951123d466ca6ff",
+        "source_processing": {
+          "original_size": [
+            6240,
+            4160
+          ],
+          "original_mode": "RGB",
+          "exif_orientation": 1,
+          "max_edge": 800,
+          "color_policy": "no ICC; assumed sRGB",
+          "oriented_size": [
+            6240,
+            4160
+          ],
+          "working_size": [
+            800,
+            533
+          ],
+          "resampling": "LANCZOS; preserve aspect ratio; no upscaling"
+        },
+        "reference_index": 4,
+        "reference": "data/KIRINOMA/微信图片_20261213181256_108_34.jpg",
+        "reference_sha256": "f9e0beb514b6a571061d8743992e1a8038f5c377b19f12544807b146d107d423",
+        "reference_processing": {
+          "original_size": [
+            872,
+            1164
+          ],
+          "original_mode": "RGB",
+          "exif_orientation": null,
+          "max_edge": 800,
+          "color_policy": "no ICC; assumed sRGB",
+          "oriented_size": [
+            872,
+            1164
+          ],
+          "working_size": [
+            599,
+            800
+          ],
+          "resampling": "LANCZOS; preserve aspect ratio; no upscaling"
+        },
+        "mask": {
+          "normalized_boxes": [
+            [
+              0.7,
+              0.92,
+              1.0,
+              1.0
+            ]
+          ],
+          "pixel_boxes_exclusive_end": [
+            [
+              419,
+              736,
+              599,
+              800
+            ]
+          ],
+          "included_pixels": 467680,
+          "excluded_pixels": 11520,
+          "excluded_fraction": 0.02404006677796322,
+          "policy": "binary 255 included/0 excluded; normalized working image after resize; no pixel replacement"
+        }
+      }
+    ]
+  },
+  {
+    "id": "F18",
+    "title": "SW-LUT墙砖与边缘伪影",
+    "file": "figures/F18-comparison.png",
+    "experiment": "e06",
+    "original_path": "outputs/e06-20261213-01/chair/ref-04/comparison.png",
+    "original_sha256": "5c14e82a78b2cff0bca1b7393d0c2ff84e2ebf90cb2141c51cb0c3f8bb9d8c13",
+    "file_sha256": "5c14e82a78b2cff0bca1b7393d0c2ff84e2ebf90cb2141c51cb0c3f8bb9d8c13",
+    "inputs_references": "chair；KIRINOMA04",
+    "parameters": "同F17",
+    "selection_reason": "另一场景的红青边缘与纹理",
+    "research_question": "另一场景的红青边缘与纹理",
+    "limitations": "不把色彩本身判为错误，关注局部等级",
+    "operation": "byte-identical copy",
+    "context": [
+      {
+        "photo": {
+          "id": "20432040",
+          "case": "chair",
+          "file": "data/inputs/pexels-mdadilahnaf-20432040.jpg",
+          "role": "input",
+          "kind": "photo",
+          "author": "Adil Ahnaf",
+          "source_url": "https://www.pexels.com/photo/a-chair-sits-in-front-of-a-window-in-a-room-20432040/",
+          "download_url": "https://images.pexels.com/photos/20432040/pexels-photo-20432040.jpeg?cs=srgb&dl=pexels-mdadilahnaf-20432040.jpg&fm=jpg",
+          "license": "Pexels License https://www.pexels.com/license/",
+          "checked_on": "2026-12-13",
+          "sha256": "dbed64ba1a1b9e23ba3332545705fbfeeaef5ac07138b0d6dd7b265c6f8a1f91",
+          "original_size": [
+            4208,
+            3120
+          ],
+          "mode": "RGB",
+          "modification": "none; downloaded bytes preserved",
+          "selection": "user selected candidate 1 and 3; candidate 2 rejected"
+        },
+        "input_sha256": "dbed64ba1a1b9e23ba3332545705fbfeeaef5ac07138b0d6dd7b265c6f8a1f91",
+        "source_processing": {
+          "original_size": [
+            4208,
+            3120
+          ],
+          "original_mode": "RGB",
+          "exif_orientation": 1,
+          "max_edge": 800,
+          "color_policy": "no ICC; assumed sRGB",
+          "oriented_size": [
+            4208,
+            3120
+          ],
+          "working_size": [
+            800,
+            593
+          ],
+          "resampling": "LANCZOS; preserve aspect ratio; no upscaling"
+        },
+        "reference_index": 4,
+        "reference": "data/KIRINOMA/微信图片_20261213181256_108_34.jpg",
+        "reference_sha256": "f9e0beb514b6a571061d8743992e1a8038f5c377b19f12544807b146d107d423",
+        "reference_processing": {
+          "original_size": [
+            872,
+            1164
+          ],
+          "original_mode": "RGB",
+          "exif_orientation": null,
+          "max_edge": 800,
+          "color_policy": "no ICC; assumed sRGB",
+          "oriented_size": [
+            872,
+            1164
+          ],
+          "working_size": [
+            599,
+            800
+          ],
+          "resampling": "LANCZOS; preserve aspect ratio; no upscaling"
+        },
+        "mask": {
+          "normalized_boxes": [
+            [
+              0.7,
+              0.92,
+              1.0,
+              1.0
+            ]
+          ],
+          "pixel_boxes_exclusive_end": [
+            [
+              419,
+              736,
+              599,
+              800
+            ]
+          ],
+          "included_pixels": 467680,
+          "excluded_pixels": 11520,
+          "excluded_fraction": 0.02404006677796322,
+          "policy": "binary 255 included/0 excluded; normalized working image after resize; no pixel replacement"
+        }
+      }
+    ]
+  },
+  {
+    "id": "F19",
+    "title": "正则化消融",
+    "file": "figures/F19-comparison.png",
+    "experiment": "e07",
+    "original_path": "outputs/e07-20261213-01/coffee/ref-04/comparison.png",
+    "original_sha256": "4a43abdcd523a52f7e08e763f5d20f584732c466f452cfa4de251289dc7f66ef",
+    "file_sha256": "4a43abdcd523a52f7e08e763f5d20f584732c466f452cfa4de251289dc7f66ef",
+    "inputs_references": "coffee；KIRINOMA04",
+    "parameters": "LUT；(λid,λsm)=(0,0)/(.1,0)/(0,.1)/(.1,.1)；其余同F17",
+    "selection_reason": "平滑减红环，identity限制变化",
+    "research_question": "平滑减红环，identity限制变化",
+    "limitations": "仍有偏移，不能声称伪影全消除",
+    "operation": "byte-identical copy",
+    "context": [
+      {
+        "photo": {
+          "id": "40108253",
+          "case": "coffee",
+          "file": "data/inputs/pexels-manolyaizgigezgin-40108253.jpg",
+          "role": "input",
+          "kind": "photo",
+          "author": "Manolya İzgi Gezgin",
+          "source_url": "https://www.pexels.com/photo/cozy-coffee-cup-on-table-by-rainy-window-40108253/",
+          "download_url": "https://images.pexels.com/photos/40108253/pexels-photo-40108253.jpeg?cs=srgb&dl=pexels-manolyaizgigezgin-40108253.jpg&fm=jpg",
+          "license": "Pexels License https://www.pexels.com/license/",
+          "checked_on": "2026-12-13",
+          "sha256": "7014b6f53f03e740002215514644c83697bf455393ce4e04c951123d466ca6ff",
+          "original_size": [
+            6240,
+            4160
+          ],
+          "mode": "RGB",
+          "modification": "none; downloaded bytes preserved",
+          "selection": "user selected candidate 1 and 3; candidate 2 rejected"
+        },
+        "input_sha256": "7014b6f53f03e740002215514644c83697bf455393ce4e04c951123d466ca6ff",
+        "source_processing": {
+          "original_size": [
+            6240,
+            4160
+          ],
+          "original_mode": "RGB",
+          "exif_orientation": 1,
+          "max_edge": 800,
+          "color_policy": "no ICC; assumed sRGB",
+          "oriented_size": [
+            6240,
+            4160
+          ],
+          "working_size": [
+            800,
+            533
+          ],
+          "resampling": "LANCZOS; preserve aspect ratio; no upscaling"
+        },
+        "reference_index": 4,
+        "reference": "data/KIRINOMA/微信图片_20261213181256_108_34.jpg",
+        "reference_sha256": "f9e0beb514b6a571061d8743992e1a8038f5c377b19f12544807b146d107d423",
+        "reference_processing": {
+          "original_size": [
+            872,
+            1164
+          ],
+          "original_mode": "RGB",
+          "exif_orientation": null,
+          "max_edge": 800,
+          "color_policy": "no ICC; assumed sRGB",
+          "oriented_size": [
+            872,
+            1164
+          ],
+          "working_size": [
+            599,
+            800
+          ],
+          "resampling": "LANCZOS; preserve aspect ratio; no upscaling"
+        },
+        "mask": {
+          "normalized_boxes": [
+            [
+              0.7,
+              0.92,
+              1.0,
+              1.0
+            ]
+          ],
+          "pixel_boxes_exclusive_end": [
+            [
+              419,
+              736,
+              599,
+              800
+            ]
+          ],
+          "included_pixels": 467680,
+          "excluded_pixels": 11520,
+          "excluded_fraction": 0.02404006677796322,
+          "policy": "binary 255 included/0 excluded; normalized working image after resize; no pixel replacement"
+        }
+      }
+    ]
+  },
+  {
+    "id": "F20",
+    "title": "固定映射跨图复用",
+    "file": "figures/F20-heldout-ref04.png",
+    "experiment": "cross",
+    "original_path": "outputs/color-research-review-20261213-01/heldout-ref04.png",
+    "original_sha256": "b557c4bb89000babe9e37691801d0545940c862e7b49982f112c00a8a1c2ac57",
+    "file_sha256": "b557c4bb89000babe9e37691801d0545940c862e7b49982f112c00a8a1c2ac57",
+    "inputs_references": "coffee→chair / chair→river / river→coffee；KIRINOMA04",
+    "parameters": "四种E07固定LUT；不重拟合；α.7；含新图自适应RGB-HM控制",
+    "selection_reason": "结构局部保留与红墙/红树失败同列",
+    "research_question": "结构局部保留与红墙/红树失败同列",
+    "limitations": "证明可应用，不证明跨场景风格成功",
+    "operation": "byte-identical copy",
+    "context": [
+      {
+        "stage_run": "outputs/e03-20261213-02/run.json"
+      },
+      {
+        "stage_run": "outputs/e04-20261213-01/run.json"
+      },
+      {
+        "stage_run": "outputs/e05-20261213-01/run.json"
+      },
+      {
+        "stage_run": "outputs/e06-20261213-01/run.json"
+      },
+      {
+        "stage_run": "outputs/e07-20261213-01/run.json"
+      }
+    ]
+  }
+]

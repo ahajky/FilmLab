@@ -32,3 +32,6 @@ data/archive/
 # User-provided reference collections; retain locally
 data/KIRINOMA/
 data/日系复古/
+
+# Phase-1 report: third-party image derivatives remain local
+/reports/phase1-color-transfer/figures/*.png

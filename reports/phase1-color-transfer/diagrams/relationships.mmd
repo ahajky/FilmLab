@@ -1,0 +1,13 @@
+flowchart TD
+ A[颜色响应研究 E01–E07] --> B[边缘分布：灰度/RGB/Lab HM]
+ A --> C[局部处理：CLAHE与局部HM]
+ A --> D[低阶统计：Reinhard与MKL]
+ A --> E[联合分布：IDT与OT]
+ A --> F[显式映射优化：SW仿射与3D LUT]
+ F --> G[identity与网格smooth正则]
+ B --> H[共同边界：内容统计与调色混合；不定义空间随机纹理]
+ C --> H
+ D --> H
+ E --> H
+ G --> H
+ H -. 待研究，不是已有结论 .-> I[高频残差规定化与颗粒生成]

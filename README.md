@@ -77,3 +77,7 @@ MPLCONFIGDIR=/tmp/filmlab-mpl PYTHONPATH=src python experiments/color_compare.py
 可选研究依赖不影响历史标准库/Pillow路径。NumPy解析梯度已实现SW优化，无需安装PyTorch。第三方原图及完整实验产物继续仅留本地。
 
 本轮实际结果见 [E03–E07总报告](experiments/color-research-report.md)：576张强度对照与36张跨图映射已完成，分布匹配改善伴随视觉/结构取舍，尚无跨场景稳定优胜算法。
+
+## 阶段成果整理
+
+[E01–E07阶段成果索引](reports/phase1-color-transfer/README.md)整理研究过程、数学依据、课程联系、20张核心对照图、五类量化图和下一阶段颗粒动机；仅提取已有证据，第三方图片留本地。
