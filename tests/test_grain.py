@@ -74,3 +74,37 @@ class GrainTests(unittest.TestCase):
             with self.assertRaises(ValueError):apply_grain(self.ref,self.model,strength=v)
         with self.assertRaises(ValueError):residual(self.ref,0)
         with self.assertRaises(ValueError):apply_grain(np.full((3,3,3),np.nan),self.model)
+
+    def test_spatial_on_uniform_image(self):
+        x = np.full((256, 256, 3), .5)
+        model = dict(self.model, spatial_sigma=.6)
+        for method in ('spatial_gaussian', 'spatial_histogram'):
+            args = dict(method=method, seed=18, target_rms=1.4)
+            out, diag = apply_grain(x, model, return_diagnostics=True, **args)
+            np.testing.assert_array_equal(out, apply_grain(x, model, **args))
+            np.testing.assert_array_equal(x, apply_grain(x, model, strength=0, **args))
+            self.assertTrue(np.isfinite(out).all())
+            self.assertGreater(out[..., 0].std(), 0)
+            g = diag['field']
+            self.assertAlmostEqual(g.std(), 1.4)
+            for a in (g, g.T):
+                self.assertGreater(np.mean(a[1:] * a[:-1]) / g.var(), .2)
+
+    def test_spatial_quantiles_and_model(self):
+        model = fit_grain(self.ref, [[0,0,96,64]], 'spatial_histogram',
+                          {'spatial_sigma': .55})
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / 'model.json'
+            save_grain(model, path)
+            model = load_grain(path)
+        self.assertEqual(model['spatial_sigma'], .55)
+        model['pooled'] = (np.linspace(0, 1, 2049)**3 - .25).tolist()
+        light = np.full((400, 400), 50)
+        g, z = generate_grain(light, model)
+        target = np.linspace(0, 1, g.size)**3 - .25
+        self.assertLess(wasserstein_distance(g.ravel(), target), .004)
+        _, raw = generate_grain(light, self.model)
+        np.testing.assert_array_equal(z, raw)
+        for scale in (0, -1, np.nan, np.inf):
+            with self.assertRaises(ValueError):
+                generate_grain(light, dict(model, spatial_sigma=scale))

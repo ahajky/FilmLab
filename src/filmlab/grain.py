@@ -1,7 +1,7 @@
 """Empirical signed Lab-L residual synthesis; not a physical film model.
 
 RGB arrays are floating encoded sRGB [0,1]. ROI coordinates are integer,
-exclusive (x0,y0,x1,y1) in the original reference pixel grid.
+exclusive (x0,y0,x1,y1) in the supplied reference pixel grid.
 """
 import json
 from pathlib import Path
@@ -26,9 +26,18 @@ def residual(image, sigma=1.5):
     return base, light-base
 
 
+SPATIAL = ('spatial_gaussian', 'spatial_histogram')
+
+
+def _scale(value):
+    if not np.isfinite(value) or value <= 0:
+        raise ValueError('Positive spatial sigma required')
+    return float(value)
+
+
 def fit_grain(reference, rois, method='histogram', config=None):
     cfg = dict(config or {})
-    if method not in ('gaussian','histogram','conditional'): raise ValueError('Unknown method')
+    if method not in ('gaussian','histogram','conditional',*SPATIAL): raise ValueError('Unknown method')
     sigma = cfg.get('sigma',1.5)
     edges = np.asarray(cfg.get('edges',[25.,60.]),dtype=float)
     minimum = cfg.get('min_samples',256)
@@ -61,11 +70,15 @@ def fit_grain(reference, rois, method='histogram', config=None):
             fallback[str(i)]=j if j is not None else 'pooled'
     nominal=[edges[0]/2,float(edges.mean()),(edges[1]+100)/2]
     centers=[centers[i] if centers[i] is not None else nominal[i] for i in range(3)]
-    return dict(schema=1,method=method,sigma=sigma,rois=rois,edges=edges.tolist(),
+    model = dict(schema=1,method=method,sigma=sigma,rois=rois,edges=edges.tolist(),
                 quantiles=p.tolist(),pooled=np.quantile(values,p).tolist(),std=float(values.std()),
                 conditional=tables,centers=centers,counts=counts,fallback=fallback,
                 reference_size=list(base.shape),samples=int(mask.sum()),
                 interpretation='Empirical digital residual; scene texture/compression may remain')
+
+    if method in SPATIAL or 'spatial_sigma' in cfg:
+        model['spatial_sigma'] = _scale(cfg.get('spatial_sigma', np.nan))
+    return model
 
 
 def generate_grain(light, model, seed=42, method=None, target_rms=None):
@@ -77,9 +90,18 @@ def generate_grain(light, model, seed=42, method=None, target_rms=None):
     light=np.asarray(light,float)
     if light.ndim!=2 or not light.size or not np.isfinite(light).all(): raise ValueError('Invalid lightness')
     method=method or model['method']
-    z=np.random.default_rng(seed).normal(size=light.shape); u=ndtr(z)
+    z=np.random.default_rng(seed).normal(size=light.shape)
+    field = z
+    if method in SPATIAL:
+        sigma = _scale(model.get('spatial_sigma', np.nan))
+        field = gaussian_filter(z, sigma, mode='reflect')
+        field -= field.mean()
+        if field.std() > 0:
+            field /= field.std()
+        method = method.removeprefix('spatial_')
+    u = ndtr(field)
     p=model['quantiles']
-    if method=='gaussian': g=z*model['std']
+    if method=='gaussian': g=field*model['std']
     elif method=='histogram': g=np.interp(u,p,model['pooled'])
     elif method=='conditional':
         tables=np.asarray(model['conditional']); tables=tables-np.trapezoid(tables,np.asarray(p),axis=1)[:,None]

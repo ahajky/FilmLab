@@ -2,7 +2,7 @@
 
 图像处理与内容分析课程项目。依据第六讲第 45 页选题，以参考图的 RGB 通道累积分布生成色调模板，通过直方图规定化和强度混合迁移色调。
 
-E01 数值实现、RGB/黑白处理与本地交互网页已完成；已开展有限照片对照、CLAHE 与局部 RGB-HM 扩展实验，最近一次全套 80 项测试通过。当前视觉效果尚未达到用户预期，研究与评价继续进行。
+E01 数值实现、RGB/黑白处理与本地交互网页已完成；已开展有限照片对照、CLAHE 与局部 RGB-HM 扩展实验，E11 离线研究完成，89 项测试通过。请从[视觉审查包](outputs/final-visual-review-20261214-01/README.md)查看七图，另有[单图审阅](outputs/rio-ref01-review-20261214-01/index.html)对照参考 01 下的咖啡与 RIO。
 
 ## 开始
 
@@ -85,3 +85,7 @@ MPLCONFIGDIR=/tmp/filmlab-mpl PYTHONPATH=src python experiments/color_compare.py
 ## E08–E10 参考驱动颗粒（离线）
 
 新增独立Lab-L颗粒模型与18张颜色对照、8张颗粒对照、6张联合展示（复用基线）。[E09研究报告](experiments/E09-report.md)记录规定化、条件统计、视觉观察与限制；[E08](experiments/E08-report.md)/[E10](experiments/E10-report.md)记录固定颜色和联合效果。本地汇报入口 `outputs/grain-research-20261213-01/presentation/README.md`。87项测试通过；分布匹配有效，审美优势未确认，空间相关尚未复现。Web与默认滤镜保持原实现。复跑参见[任务](experiments/E08.md)。
+
+## E11 空间相关颗粒
+
+[实验与复跑](experiments/E11.md) · [研究报告](experiments/E11-report.md)。G04-B 保留了残差幅度匹配并改善一阶空间相关，低频能量仍偏高。未调整 Web 默认值。审查包仅在本地生成。

@@ -1,0 +1,54 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FilmLab · RIO / 01</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#151615;color:#e7e7df;font:14px system-ui;display:flex;flex-direction:column;height:100dvh}
+nav,footer,header{display:flex;gap:6px;align-items:center;flex-wrap:wrap;justify-content:center;padding:7px}
+header{border-bottom:1px solid #343633;padding:12px}strong{letter-spacing:2px;margin-right:16px;color:#ebca93}
+button,select,a{background:#282a28;color:inherit;border:1px solid transparent;text-decoration:none;padding:7px 11px;border-radius:6px;font:inherit;cursor:pointer}button:hover,a:hover{border-color:#d5c298}
+.on{background:#ebcf9e;color:#181a18}main{flex:1;overflow:auto;min-height:0;background:#101110;display:flex}
+img{margin:auto;display:block;flex:none}#caption{padding:8px;text-align:center;font-weight:600}footer{font-size:13px;color:#bbbdb6;padding-bottom:14px}
+@media(max-width:700px){button,select,a{padding:5px;font-size:12px}header,footer,nav{padding:5px}strong{display:none}}
+</style>
+<header><strong>FILMLAB　/　01</strong>
+<select id="scene" aria-label="照片"><option value="rio">My RIO</option><option value="coffee">雨窗咖啡</option><option value="rio-original-size">My RIO · 原尺寸配色</option></select>
+<button id="ref">参考图 R</button><button id="fit">适应窗口</button><button id="one">100%</button><button id="two">200%</button><a id="file" target="_blank">打开 PNG ↗</a></header>
+<nav></nav><main><img alt="当前照片" draggable="false"></main><div id="caption"></div>
+<footer><button id="prev">← 上一张</button><button id="next">下一张 →</button>　按住空格对比基线　·　R 切换参考图　·　数字键 0–9 切换版本</footer>
+<script>
+const $=s=>document.querySelector(s), scene=$('#scene'), pic=$('img'), area=$('main');
+const ids=['original','rgb-hm','idt','sw-lut','G01','G02','G03','G04-A','G04-B','G04-B-x2','rgb-hm-G04-B','sw-lut-G04-B'];
+const names=['原图','RGB-HM','RGB-IDT','SW-LUT','白噪声','残差 HM','亮度自适应','相关高斯','相关残差 HM','相关残差 HM ×2','RGB-HM + G04-B','SW-LUT + G04-B'];
+let i=3, reference=false, hold=false, zoom=0, n=12;
+function size(){
+ if(!pic.naturalWidth)return;
+ const ratio=reference||!zoom?Math.min(area.clientWidth/pic.naturalWidth,area.clientHeight/pic.naturalHeight):zoom;
+ pic.style.width=Math.floor(pic.naturalWidth*ratio)+'px';
+}
+function show(){
+ const j=hold?(i===10?1:i===11?3:i>=4?2:0):i;
+ const url=reference?'reference.png':scene.value+'/'+String(j).padStart(2,'0')+'-'+ids[j]+'.png';
+ pic.src=url;$('#file').href=url;
+ $('#caption').textContent=reference?'参考 01 · 再按 R 返回':scene.selectedOptions[0].text+'　/　'+(j>=4&&j<10?'RGB-IDT + '+ids[j]+'　':'')+names[j]+(hold?'　·　基线':'');
+ $('#ref').classList.toggle('on',reference);
+ document.querySelectorAll('nav button').forEach((b,k)=>{b.hidden=k>=n;b.classList.toggle('on',!reference&&k===j)});
+ ['fit','one','two'].forEach((v,k)=>$('#'+v).classList.toggle('on',k===zoom&&!reference));
+}
+function go(k){i=(k+n)%n;reference=hold=false;show()}
+names.forEach((name,k)=>{let b=document.createElement('button');b.textContent=k+'  '+(k>=4&&k<10?ids[k].replace('-x2','')+' ':'')+name;b.onclick=()=>go(k);$('nav').append(b)});
+scene.onchange=()=>{n=scene.value==='rio-original-size'?4:12;go(i>=n?2:i)};
+$('#prev').onclick=()=>go(i-1);$('#next').onclick=()=>go(i+1);
+$('#ref').onclick=()=>{reference=!reference;hold=false;show()};
+pic.onload=size;new ResizeObserver(size).observe(area);
+['fit','one','two'].forEach((v,k)=>$('#'+v).onclick=()=>{zoom=k;reference=false;show();size();area.scrollTo((area.scrollWidth-area.clientWidth)/2,(area.scrollHeight-area.clientHeight)/2)});
+window.onkeydown=e=>{
+ if(e.metaKey||e.altKey||e.ctrlKey)return;
+ if(e.code==='Space'){e.preventDefault();if(!hold&&!reference){hold=true;show()}return}
+ if(e.target===scene&&e.key.startsWith('Arrow')&&document.activeElement===scene)return;
+ if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();go(i+(e.key==='ArrowRight'?1:-1))}
+ if(e.key.toLowerCase()==='r'&&!e.repeat)$('#ref').click();
+ if(/^\d$/.test(e.key)&&+e.key<n)go(+e.key)
+};
+scene.addEventListener('change',()=>scene.blur());
+function release(){if(hold){hold=false;show()}}
+window.onkeyup=e=>{if(e.code==='Space')release()};window.onblur=release;show();
+</script></html>
