@@ -81,3 +81,7 @@ MPLCONFIGDIR=/tmp/filmlab-mpl PYTHONPATH=src python experiments/color_compare.py
 ## 阶段成果整理
 
 [E01–E07阶段成果索引](reports/phase1-color-transfer/README.md)整理研究过程、数学依据、课程联系、20张核心对照图、五类量化图和下一阶段颗粒动机；仅提取已有证据，第三方图片留本地。
+
+## E08–E10 参考驱动颗粒（离线）
+
+新增独立Lab-L颗粒模型与18张颜色对照、8张颗粒对照、6张联合展示（复用基线）。[E09研究报告](experiments/E09-report.md)记录规定化、条件统计、视觉观察与限制；[E08](experiments/E08-report.md)/[E10](experiments/E10-report.md)记录固定颜色和联合效果。本地汇报入口 `outputs/grain-research-20261213-01/presentation/README.md`。87项测试通过；分布匹配有效，审美优势未确认，空间相关尚未复现。Web与默认滤镜保持原实现。复跑参见[任务](experiments/E08.md)。

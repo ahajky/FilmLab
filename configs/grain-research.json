@@ -1,0 +1,9 @@
+{
+  "max_edge": 800, "alpha": 0.7, "seed": 42,
+  "reference_indices": [1,3,6], "reference_exclusion": [0,0.92,1,1],
+  "grain_reference": 6, "sigma": 1.5, "edges": [25,60], "min_samples": 256,
+  "rois": [[100,1060,300,1150],[600,30,880,180],[770,530,880,680]],
+  "idt_iterations": 20, "sw_identity": 0, "sw_smooth": 0.1,
+  "strength": 1.0, "rms_cap_L": 1.5,
+  "note": "ROI at native 928x1232 pixels; no resizing after adding grain. Global RMS capped to avoid overwhelming existing input texture."
+}

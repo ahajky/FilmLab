@@ -1,0 +1,135 @@
+{
+  "assets": [
+    {
+      "index": 1,
+      "file": "data/casper_jade/微信图片_20261213215610_123_34.jpg",
+      "sha256": "12211929be863a50eaf6f06b9e1c8571383e55c46591277b09098bf20c36dda1",
+      "size": [
+        928,
+        1232
+      ],
+      "source": "user provided local reference; original page/author/license unverified",
+      "interpretation": "film-style digital reference; real film origin unconfirmed",
+      "used": true,
+      "modification": "none"
+    },
+    {
+      "index": 2,
+      "file": "data/casper_jade/微信图片_20261213215611_124_34.jpg",
+      "sha256": "382c50dc3ab0f8bbe1b772c887540d03f74d495bd648d708b80f4d4be009c84a",
+      "size": [
+        928,
+        1232
+      ],
+      "source": "user provided local reference; original page/author/license unverified",
+      "interpretation": "film-style digital reference; real film origin unconfirmed",
+      "used": false,
+      "modification": "none"
+    },
+    {
+      "index": 3,
+      "file": "data/casper_jade/微信图片_20261213215613_125_34.jpg",
+      "sha256": "ba7f64f874f2fe692214d28feceaf98dd0d67183520c3d9e74b57b9dbb29b1db",
+      "size": [
+        928,
+        1232
+      ],
+      "source": "user provided local reference; original page/author/license unverified",
+      "interpretation": "film-style digital reference; real film origin unconfirmed",
+      "used": true,
+      "modification": "none"
+    },
+    {
+      "index": 4,
+      "file": "data/casper_jade/微信图片_20261213215613_126_34.jpg",
+      "sha256": "8f30c6ca8cd9de176227cd599a76673cef521416e6440b9f7e6b604bf1970238",
+      "size": [
+        928,
+        1232
+      ],
+      "source": "user provided local reference; original page/author/license unverified",
+      "interpretation": "film-style digital reference; real film origin unconfirmed",
+      "used": false,
+      "modification": "none"
+    },
+    {
+      "index": 5,
+      "file": "data/casper_jade/微信图片_20261213215614_127_34.jpg",
+      "sha256": "f246ccb3e2e673221aefcf9194b12824a9b636ebea84623c1ee0c9c9ed7d44eb",
+      "size": [
+        928,
+        1232
+      ],
+      "source": "user provided local reference; original page/author/license unverified",
+      "interpretation": "film-style digital reference; real film origin unconfirmed",
+      "used": false,
+      "modification": "none"
+    },
+    {
+      "index": 6,
+      "file": "data/casper_jade/微信图片_20261213215616_128_34.jpg",
+      "sha256": "44bf6f4d957ee2c841f07d366e4807f5c59dd01fcf4ff37a92a99cbcfce54be2",
+      "size": [
+        928,
+        1232
+      ],
+      "source": "user provided local reference; original page/author/license unverified",
+      "interpretation": "film-style digital reference; real film origin unconfirmed",
+      "used": true,
+      "modification": "none"
+    },
+    {
+      "index": 7,
+      "file": "data/casper_jade/微信图片_20261213215616_129_34.jpg",
+      "sha256": "b8b8028ec15886d2630970d176e0483b90f84bc047c3b9a96cdbb3e0665cd43f",
+      "size": [
+        928,
+        1232
+      ],
+      "source": "user provided local reference; original page/author/license unverified",
+      "interpretation": "film-style digital reference; real film origin unconfirmed",
+      "used": false,
+      "modification": "none"
+    },
+    {
+      "index": 8,
+      "file": "data/casper_jade/微信图片_20261213215618_130_34.jpg",
+      "sha256": "021474016372a189bd6c799afc0da7a1ca5d3c6989f0344d3cd9c15047f1ea67",
+      "size": [
+        928,
+        1232
+      ],
+      "source": "user provided local reference; original page/author/license unverified",
+      "interpretation": "film-style digital reference; real film origin unconfirmed",
+      "used": false,
+      "modification": "none"
+    },
+    {
+      "index": 9,
+      "file": "data/casper_jade/微信图片_20261213215619_131_34.jpg",
+      "sha256": "9d0c6ac2017be16d5d10dea999e6cb6d3eefff84e8f0b9c13924737e7e754a51",
+      "size": [
+        928,
+        1232
+      ],
+      "source": "user provided local reference; original page/author/license unverified",
+      "interpretation": "film-style digital reference; real film origin unconfirmed",
+      "used": false,
+      "modification": "none"
+    },
+    {
+      "index": 10,
+      "file": "data/casper_jade/微信图片_20261213215620_132_34.jpg",
+      "sha256": "c402e197da60d0725c8c0da0e54e5146a3a8c5795c62505deb58ebfdd136443f",
+      "size": [
+        928,
+        1232
+      ],
+      "source": "user provided local reference; original page/author/license unverified",
+      "interpretation": "film-style digital reference; real film origin unconfirmed",
+      "used": false,
+      "modification": "none"
+    }
+  ],
+  "policy": "Originals and derivatives local only; do not upload."
+}

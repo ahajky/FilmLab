@@ -75,7 +75,6 @@
     "platform": "macOS-14.6.1-arm64-arm-64bit-Mach-O"
   },
   "git_commit": null,
-  "git_branch": "codex/20261213-e02-rgb",
   "git_status": "?? .gitignore\n?? README.md\n?? STATUS.md\n?? configs/\n?? data/\n?? docs/\n?? experiments/\n?? outputs/\n?? pyproject.toml\n?? src/\n?? templates/\n?? tests/",
   "source_sha256": {
     "src/filmlab/__init__.py": "4a6728ba9e396aea6dafd82361aa7c9a5eb6a67ebae29bd4701c2c8f96d104a4",
